@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Infrastructure",
+  "sub_category": "model serving",
+  "summary": "ff-android: offline face swap for Android, running on the phone's NPU, GPU or CPU. Qualcomm Hexagon (v68 to v81), Vulkan fallback, no server and no upload. An independent port of FaceFusion's pipeline.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -2,41 +2,6 @@
   "full_name": "rtk-ai/rtk",
   "snapshots": [
     {
-      "timestamp": "2026-11-18T22:48:06.004407+00:00",
-      "stars": 87090,
-      "forks": 5593,
-      "open_issues": 939,
-      "contributors": 202
-    },
-    {
-      "timestamp": "2026-11-19T02:54:12.122767+00:00",
-      "stars": 87114,
-      "forks": 5597,
-      "open_issues": 943,
-      "contributors": 202
-    },
-    {
-      "timestamp": "2026-11-19T12:38:06.122172+00:00",
-      "stars": 87153,
-      "forks": 5598,
-      "open_issues": 944,
-      "contributors": 202
-    },
-    {
-      "timestamp": "2026-11-19T18:55:47.335415+00:00",
-      "stars": 87176,
-      "forks": 5601,
-      "open_issues": 944,
-      "contributors": 203
-    },
-    {
-      "timestamp": "2026-11-19T22:50:47.896873+00:00",
-      "stars": 87192,
-      "forks": 5606,
-      "open_issues": 946,
-      "contributors": 204
-    },
-    {
       "timestamp": "2026-11-20T02:46:53.961868+00:00",
       "stars": 87208,
       "forks": 5608,
@@ -628,6 +593,41 @@
       "timestamp": "2026-12-12T11:38:43.023171+00:00",
       "stars": 89631,
       "forks": 5798,
+      "open_issues": 971,
+      "contributors": 230
+    },
+    {
+      "timestamp": "2026-12-12T19:23:15.400145+00:00",
+      "stars": 89672,
+      "forks": 5802,
+      "open_issues": 972,
+      "contributors": 230
+    },
+    {
+      "timestamp": "2026-12-13T01:53:14.111000+00:00",
+      "stars": 89707,
+      "forks": 5805,
+      "open_issues": 972,
+      "contributors": 230
+    },
+    {
+      "timestamp": "2026-12-13T06:10:22.865965+00:00",
+      "stars": 89722,
+      "forks": 5808,
+      "open_issues": 972,
+      "contributors": 230
+    },
+    {
+      "timestamp": "2026-12-13T09:23:10.699869+00:00",
+      "stars": 89736,
+      "forks": 5808,
+      "open_issues": 972,
+      "contributors": 230
+    },
+    {
+      "timestamp": "2026-12-13T18:55:35.693923+00:00",
+      "stars": 89761,
+      "forks": 5814,
       "open_issues": 971,
       "contributors": 230
     }
@@ -1528,6 +1528,41 @@
       "impact": 97.68,
       "velocity": 69.44,
       "health": 63.38
+    },
+    {
+      "timestamp": "2026-12-12T19:33:10.716583+00:00",
+      "radar_score": 78.61,
+      "impact": 97.68,
+      "velocity": 67.94,
+      "health": 63.01
+    },
+    {
+      "timestamp": "2026-12-13T02:03:13.656580+00:00",
+      "radar_score": 78.61,
+      "impact": 97.69,
+      "velocity": 67.94,
+      "health": 63.01
+    },
+    {
+      "timestamp": "2026-12-13T06:20:05.914858+00:00",
+      "radar_score": 78.61,
+      "impact": 97.69,
+      "velocity": 67.94,
+      "health": 63.01
+    },
+    {
+      "timestamp": "2026-12-13T09:34:07.805022+00:00",
+      "radar_score": 78.61,
+      "impact": 97.69,
+      "velocity": 67.94,
+      "health": 63.01
+    },
+    {
+      "timestamp": "2026-12-13T19:06:05.784965+00:00",
+      "radar_score": 79.32,
+      "impact": 97.69,
+      "velocity": 69.44,
+      "health": 63.75
     }
   ],
   "growth": [
@@ -2682,6 +2717,51 @@
       "star_growth_rate_7d": 119.28571428571429,
       "star_growth_rate_30d": 111.69565217391305,
       "freshness_score": 0.9900498337491681
+    },
+    {
+      "timestamp": "2026-12-12T19:23:15.400145+00:00",
+      "stars_7d": 864,
+      "stars_30d": 2582,
+      "stars_90d": 2582,
+      "star_growth_rate_7d": 123.42857142857143,
+      "star_growth_rate_30d": 112.26086956521739,
+      "freshness_score": 0.9801986733067553
+    },
+    {
+      "timestamp": "2026-12-13T01:53:14.111000+00:00",
+      "stars_7d": 883,
+      "stars_30d": 2593,
+      "stars_90d": 2593,
+      "star_growth_rate_7d": 126.14285714285714,
+      "star_growth_rate_30d": 112.73913043478261,
+      "freshness_score": 0.9801986733067553
+    },
+    {
+      "timestamp": "2026-12-13T06:10:22.865965+00:00",
+      "stars_7d": 874,
+      "stars_30d": 2569,
+      "stars_90d": 2569,
+      "star_growth_rate_7d": 124.85714285714286,
+      "star_growth_rate_30d": 111.69565217391305,
+      "freshness_score": 0.9801986733067553
+    },
+    {
+      "timestamp": "2026-12-13T09:23:10.699869+00:00",
+      "stars_7d": 888,
+      "stars_30d": 2560,
+      "stars_90d": 2560,
+      "star_growth_rate_7d": 126.85714285714286,
+      "star_growth_rate_30d": 111.30434782608695,
+      "freshness_score": 0.9801986733067553
+    },
+    {
+      "timestamp": "2026-12-13T18:55:35.693923+00:00",
+      "stars_7d": 880,
+      "stars_30d": 2569,
+      "stars_90d": 2569,
+      "star_growth_rate_7d": 125.71428571428571,
+      "star_growth_rate_30d": 111.69565217391305,
+      "freshness_score": 1.0
     }
   ]
 }

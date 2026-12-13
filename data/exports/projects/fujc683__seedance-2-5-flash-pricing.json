@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "Seedance 2.5 Flash cost per second of video, with comparisons.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "inference engine",
+  "summary": "Experimental OS with a language model and an embedding model running in ring 0 as part of the kernel: Rust no_std, assembly inference engine (llm.asm), Qwen3.5 + Qwen3-Embedding",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

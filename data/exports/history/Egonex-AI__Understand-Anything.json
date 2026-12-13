@@ -2,13 +2,6 @@
   "full_name": "Egonex-AI/Understand-Anything",
   "snapshots": [
     {
-      "timestamp": "2026-11-20T02:46:46.447005+00:00",
-      "stars": 93332,
-      "forks": 7964,
-      "open_issues": 135,
-      "contributors": 65
-    },
-    {
       "timestamp": "2026-11-20T12:37:36.575848+00:00",
       "stars": 93401,
       "forks": 7969,
@@ -628,6 +621,13 @@
       "timestamp": "2026-12-13T09:23:02.472061+00:00",
       "stars": 96296,
       "forks": 8190,
+      "open_issues": 140,
+      "contributors": 66
+    },
+    {
+      "timestamp": "2026-12-13T18:55:25.981279+00:00",
+      "stars": 96328,
+      "forks": 8195,
       "open_issues": 140,
       "contributors": 66
     }
@@ -1563,6 +1563,13 @@
       "impact": 98.39,
       "velocity": 68.96,
       "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-13T19:06:05.784965+00:00",
+      "radar_score": 79.34,
+      "impact": 98.4,
+      "velocity": 68.96,
+      "health": 63.38
     }
   ],
   "growth": [
@@ -2762,6 +2769,15 @@
       "star_growth_rate_7d": 112.14285714285714,
       "star_growth_rate_30d": 129.52173913043478,
       "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-13T18:55:25.981279+00:00",
+      "stars_7d": 781,
+      "stars_30d": 2996,
+      "stars_90d": 2996,
+      "star_growth_rate_7d": 111.57142857142857,
+      "star_growth_rate_30d": 130.2608695652174,
+      "freshness_score": 0.9900498337491681
     }
   ]
 }
