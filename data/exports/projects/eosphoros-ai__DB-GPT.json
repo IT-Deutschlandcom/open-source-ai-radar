@@ -30,7 +30,7 @@
   "impact": 93.13,
   "velocity": 63.83,
   "health": 63.75,
-  "global_percentile": 62.29,
+  "global_percentile": 69.43,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "open-source agentic AI data assistant for the next generation of AI + Data products.",
@@ -45,5 +45,5 @@
   "forks_30d": 49,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 96
+  "snapshot_count": 97
 }

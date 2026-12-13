@@ -24,7 +24,7 @@
   "impact": 92.77,
   "velocity": 46.05,
   "health": 33.71,
-  "global_percentile": 1.57,
+  "global_percentile": 6.43,
   "category": "LLM Frameworks",
   "sub_category": "fine-tuning",
   "summary": "The official repo of Qwen (通义千问) chat & pretrained large language model proposed by Alibaba Cloud.",
@@ -39,5 +39,5 @@
   "forks_30d": 14,
   "days_since_last_push": 282,
   "freshness_score": 0.05960594270893937,
-  "snapshot_count": 88
+  "snapshot_count": 89
 }

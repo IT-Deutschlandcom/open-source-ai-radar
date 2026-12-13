@@ -2,13 +2,6 @@
   "full_name": "vllm-project/vllm",
   "snapshots": [
     {
-      "timestamp": "2026-11-19T18:55:33.315951+00:00",
-      "stars": 97219,
-      "forks": 25036,
-      "open_issues": 2952,
-      "contributors": 4062
-    },
-    {
       "timestamp": "2026-11-19T22:50:33.236644+00:00",
       "stars": 97220,
       "forks": 25041,
@@ -630,6 +623,13 @@
       "forks": 26117,
       "open_issues": 3244,
       "contributors": 4306
+    },
+    {
+      "timestamp": "2026-12-13T09:22:58.389747+00:00",
+      "stars": 98765,
+      "forks": 26126,
+      "open_issues": 3244,
+      "contributors": 4308
     }
   ],
   "scores": [
@@ -1545,6 +1545,13 @@
     },
     {
       "timestamp": "2026-12-13T06:20:05.914858+00:00",
+      "radar_score": 80.19,
+      "impact": 99.22,
+      "velocity": 72.05,
+      "health": 61.15
+    },
+    {
+      "timestamp": "2026-12-13T09:34:07.805022+00:00",
       "radar_score": 80.19,
       "impact": 99.22,
       "velocity": 72.05,
@@ -2729,6 +2736,15 @@
       "stars_90d": 1550,
       "star_growth_rate_7d": 72.0,
       "star_growth_rate_30d": 67.3913043478261,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-13T09:22:58.389747+00:00",
+      "stars_7d": 515,
+      "stars_30d": 1546,
+      "stars_90d": 1546,
+      "star_growth_rate_7d": 73.57142857142857,
+      "star_growth_rate_30d": 67.21739130434783,
       "freshness_score": 1.0
     }
   ]
