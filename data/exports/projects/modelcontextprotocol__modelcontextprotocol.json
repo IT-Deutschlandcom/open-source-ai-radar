@@ -4,13 +4,8 @@
   "description": "Specification and documentation for the Model Context Protocol",
   "language": "TypeScript",
   "license": "NOASSERTION",
-  "topics": [
-    "specification",
-    "standard",
-    "mcp",
-    "docs"
-  ],
-  "stars": 9898,
+  "topics": [],
+  "stars": 9899,
   "forks": 1965,
   "open_issues": 71,
   "watchers": 187,

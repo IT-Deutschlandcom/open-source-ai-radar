@@ -4,12 +4,8 @@
   "description": "Beads - A memory upgrade for your coding agent",
   "language": "Go",
   "license": "MIT",
-  "topics": [
-    "agents",
-    "claude-code",
-    "coding"
-  ],
-  "stars": 29608,
+  "topics": [],
+  "stars": 29610,
   "forks": 1996,
   "open_issues": 1081,
   "watchers": 91,

@@ -5,7 +5,7 @@
     <link>https://erbharatmalhotra.github.io/open-source-ai-radar/</link>
     <description>Trending open-source AI projects ranked by velocity</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 02:03:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:35:55 +0000</lastBuildDate>
     <atom:link href="https://erbharatmalhotra.github.io/open-source-ai-radar/api/feed.xml"
                rel="self" type="application/rss+xml"/>
     <item>
@@ -13,7 +13,7 @@
       <link>https://github.com/ZhuLinsen/daily_stock_analysis</link>
       <description>LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-f</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-13T01:48:51Z</pubDate>
+      <pubDate>2026-12-13T03:09:48Z</pubDate>
       <guid>https://github.com/ZhuLinsen/daily_stock_analysis</guid>
     </item>
     <item>
@@ -53,7 +53,7 @@
       <link>https://github.com/microsoft/FreeHand</link>
       <description>The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itsel</description>
       <category>AI Coding Tools</category>
-      <pubDate>2026-12-12T02:03:42Z</pubDate>
+      <pubDate>2026-12-13T02:04:09Z</pubDate>
       <guid>https://github.com/microsoft/FreeHand</guid>
     </item>
     <item>
@@ -61,7 +61,7 @@
       <link>https://github.com/rocketride-org/rocketride-server</link>
       <description>RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.</description>
       <category>AI Agents</category>
-      <pubDate>2026-12-13T01:52:11Z</pubDate>
+      <pubDate>2026-12-13T04:42:20Z</pubDate>
       <guid>https://github.com/rocketride-org/rocketride-server</guid>
     </item>
     <item>
@@ -93,7 +93,7 @@
       <link>https://github.com/tangency-labs/solidcraft</link>
       <description>SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.</description>
       <category>MCP</category>
-      <pubDate>2026-12-13T01:53:23Z</pubDate>
+      <pubDate>2026-12-13T05:29:23Z</pubDate>
       <guid>https://github.com/tangency-labs/solidcraft</guid>
     </item>
     <item>
@@ -109,7 +109,7 @@
       <link>https://github.com/wangzan101/Mika</link>
       <description>An on-device AI agent for Android that operates apps and the web to get things done for you.</description>
       <category>Local AI</category>
-      <pubDate>2026-12-12T19:52:10Z</pubDate>
+      <pubDate>2026-12-13T03:56:19Z</pubDate>
       <guid>https://github.com/wangzan101/Mika</guid>
     </item>
     <item>
@@ -117,7 +117,7 @@
       <link>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</link>
       <description>A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-12T22:53:09Z</pubDate>
+      <pubDate>2026-12-13T03:34:07Z</pubDate>
       <guid>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</guid>
     </item>
     <item>
@@ -133,7 +133,7 @@
       <link>https://github.com/Fei-Craft/DS-Bot</link>
       <description>A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-12T23:31:02Z</pubDate>
+      <pubDate>2026-12-13T02:14:35Z</pubDate>
       <guid>https://github.com/Fei-Craft/DS-Bot</guid>
     </item>
     <item>
@@ -165,7 +165,7 @@
       <link>https://github.com/ccch1mneyyy/dsh-Go</link>
       <description>dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-13T01:51:40Z</pubDate>
+      <pubDate>2026-12-13T05:25:52Z</pubDate>
       <guid>https://github.com/ccch1mneyyy/dsh-Go</guid>
     </item>
   </channel>
