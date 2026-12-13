@@ -4,7 +4,17 @@
   "description": "A self hosted virtual browser that runs in docker and uses WebRTC.",
   "language": "Go",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "docker",
+    "virtual-browser",
+    "golang",
+    "webrtc",
+    "self-hosted",
+    "remote-control",
+    "remote-desktop",
+    "vue",
+    "media-streaming"
+  ],
   "stars": 22803,
   "forks": 1685,
   "open_issues": 130,
@@ -13,11 +23,11 @@
   "pushed_at": "2026-12-10T10:35:22Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/m1k1o.png",
-  "radar_score": 71.82,
-  "impact": 91.77,
-  "velocity": 55.31,
+  "radar_score": 71.83,
+  "impact": 91.79,
+  "velocity": 55.32,
   "health": 63.01,
-  "global_percentile": 34.0,
+  "global_percentile": 31.29,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "A self hosted virtual browser that runs in docker and uses WebRTC.",
@@ -32,5 +42,5 @@
   "forks_30d": 26,
   "days_since_last_push": 2,
   "freshness_score": 0.9801986733067553,
-  "snapshot_count": 89
+  "snapshot_count": 90
 }

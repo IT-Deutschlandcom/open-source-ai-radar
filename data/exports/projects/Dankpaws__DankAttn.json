@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "Fast local inference for Qwen4-35B-A3B and Hy4-flash on Apple Silicon. A Metal 4 engine with an OpenAI-compatible API, measured quantization quality and reproducible benchmarks.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -2302,6 +2302,7 @@
 "DeepSeek-V4-Flash-0731  284B inference in ~25 GB of RAM / Qwen3.8-Next-Flash inference in ~15 GB of RAM on any M-series MacBook": "DeepSeek-V4-Flash-0731 在任何 M 系列 MacBook 上约 25 GB RAM 中进行 284B 推理 / Qwen3.8-Next-Flash 在约 15 GB RAM 中进行推理",
 "DeepSeek-v4-Flash 0731 recipe for 2x DGX Sparks": "DeepSeek-v4-Flash 0731 2x DGX Sparks 配方",
 "DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.": "DeepSpeed 是一个深度学习优化库，使分布式训练和推理变得简单、高效、有效。",
+"DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info": "DeepTutor：终身个性化辅导。开源文档：https://deeptutor.info",
 "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.": "DeepTutor：终身个性化辅导。开源文档：https://deeptutor.info；适合所有人的产品：https://deeptutor.studio/。",
 "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.": "DeepTutor：终身个性化辅导。 https://deeptutor.info/。",
 "Deepdive skill for Claude Code — 12-phase research pipeline: plan-review gate, parallel sub-agent search, claims-ledger triangulation with dissent protection, relevance × authority evidence filter, mu": "Claude Code 的深入技能 — 12 阶段研究流程：计划审查门、并行子代理搜索、具有异议保护的索赔账本三角测量、相关性 × 权威证据过滤器、mu",
