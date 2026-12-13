@@ -1,11 +1,11 @@
 {
   "full_name": "NVlabs/nanolize",
   "url": "https://github.com/NVlabs/nanolize",
-  "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+  "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com/invite/dfVuTAB4GD",
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 1022,
+  "stars": 1048,
   "forks": 62,
   "open_issues": 10,
   "watchers": 6,

@@ -4,16 +4,8 @@
   "description": "High-performance In-browser LLM Inference Engine ",
   "language": "TypeScript",
   "license": "Apache-2.0",
-  "topics": [
-    "deep-learning",
-    "llm",
-    "tvm",
-    "webgpu",
-    "webml",
-    "chatgpt",
-    "language-model"
-  ],
-  "stars": 19462,
+  "topics": [],
+  "stars": 19463,
   "forks": 1431,
   "open_issues": 141,
   "watchers": 135,

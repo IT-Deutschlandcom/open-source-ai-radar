@@ -4,13 +4,10 @@
   "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [
-    "artificial-intelligence",
-    "large-language-model"
-  ],
-  "stars": 76754,
-  "forks": 10019,
-  "open_issues": 35,
+  "topics": [],
+  "stars": 76784,
+  "forks": 10023,
+  "open_issues": 34,
   "watchers": 336,
   "created_at": "2024-07-27T04:34:12Z",
   "pushed_at": "2026-12-13T08:56:54Z",

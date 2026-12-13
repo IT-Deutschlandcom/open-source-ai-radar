@@ -4,16 +4,8 @@
   "description": "The Triton Inference Server provides an optimized cloud and edge inferencing solution. ",
   "language": "Python",
   "license": "BSD-3-Clause",
-  "topics": [
-    "inference",
-    "gpu",
-    "machine-learning",
-    "deep-learning",
-    "cloud",
-    "datacenter",
-    "edge"
-  ],
-  "stars": 11199,
+  "topics": [],
+  "stars": 11202,
   "forks": 1883,
   "open_issues": 769,
   "watchers": 145,

@@ -4,14 +4,8 @@
   "description": "the LLM vulnerability scanner",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [
-    "ai",
-    "llm-evaluation",
-    "llm-security",
-    "security-scanners",
-    "vulnerability-assessment"
-  ],
-  "stars": 10414,
+  "topics": [],
+  "stars": 10419,
   "forks": 1609,
   "open_issues": 349,
   "watchers": 68,

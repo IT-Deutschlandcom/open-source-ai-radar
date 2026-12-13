@@ -4,15 +4,8 @@
   "description": "Desktop Companion for Hermes Agent",
   "language": "TypeScript",
   "license": "MIT",
-  "topics": [
-    "ai",
-    "ai-agent",
-    "autonomous-agents",
-    "chatbot",
-    "hermes",
-    "llm"
-  ],
-  "stars": 14690,
+  "topics": [],
+  "stars": 14689,
   "forks": 1644,
   "open_issues": 268,
   "watchers": 77,
