@@ -5,7 +5,7 @@
     <link>https://erbharatmalhotra.github.io/open-source-ai-radar/</link>
     <description>Trending open-source AI projects ranked by velocity</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 04:52:49 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:11:19 +0000</lastBuildDate>
     <atom:link href="https://erbharatmalhotra.github.io/open-source-ai-radar/api/feed.xml"
                rel="self" type="application/rss+xml"/>
     <item>
@@ -25,12 +25,12 @@
       <guid>https://github.com/ZhuLinsen/daily_stock_analysis</guid>
     </item>
     <item>
-      <title>Kuberwastaken/claurst</title>
-      <link>https://github.com/Kuberwastaken/claurst</link>
-      <description>Agentic Coding for Builders who Ship</description>
+      <title>NanmiCoder/cc-haha</title>
+      <link>https://github.com/NanmiCoder/cc-haha</link>
+      <description>本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi-agent teams, Git wo</description>
       <category>AI Coding Tools</category>
-      <pubDate>2026-12-10T06:39:19Z</pubDate>
-      <guid>https://github.com/Kuberwastaken/claurst</guid>
+      <pubDate>2026-12-12T11:43:29Z</pubDate>
+      <guid>https://github.com/NanmiCoder/cc-haha</guid>
     </item>
     <item>
       <title>BaaRai/ARTEX</title>
@@ -61,7 +61,7 @@
       <link>https://github.com/rocketride-org/rocketride-server</link>
       <description>RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.</description>
       <category>AI Agents</category>
-      <pubDate>2026-12-14T04:39:36Z</pubDate>
+      <pubDate>2026-12-14T06:01:23Z</pubDate>
       <guid>https://github.com/rocketride-org/rocketride-server</guid>
     </item>
     <item>
@@ -85,7 +85,7 @@
       <link>https://github.com/tangency-labs/solidcraft</link>
       <description>SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.</description>
       <category>MCP</category>
-      <pubDate>2026-12-14T04:47:30Z</pubDate>
+      <pubDate>2026-12-14T06:02:56Z</pubDate>
       <guid>https://github.com/tangency-labs/solidcraft</guid>
     </item>
     <item>
@@ -117,24 +117,8 @@
       <link>https://github.com/yetone/magpie</link>
       <description>Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.</description>
       <category>AI Coding Tools</category>
-      <pubDate>2026-12-14T04:42:50Z</pubDate>
+      <pubDate>2026-12-14T05:51:21Z</pubDate>
       <guid>https://github.com/yetone/magpie</guid>
-    </item>
-    <item>
-      <title>Fei-Craft/DS-Bot</title>
-      <link>https://github.com/Fei-Craft/DS-Bot</link>
-      <description>A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.</description>
-      <category>LLM Frameworks</category>
-      <pubDate>2026-12-14T02:17:12Z</pubDate>
-      <guid>https://github.com/Fei-Craft/DS-Bot</guid>
-    </item>
-    <item>
-      <title>rddmwmddr/android-ad-cleaner</title>
-      <link>https://github.com/rddmwmddr/android-ad-cleaner</link>
-      <description>关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。</description>
-      <category>Uncategorized</category>
-      <pubDate>2026-12-12T04:35:14Z</pubDate>
-      <guid>https://github.com/rddmwmddr/android-ad-cleaner</guid>
     </item>
     <item>
       <title>Gathin23/cleanyourtv</title>
@@ -149,7 +133,7 @@
       <link>https://github.com/morluto/rea</link>
       <description>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-14T04:43:51Z</pubDate>
+      <pubDate>2026-12-14T05:58:25Z</pubDate>
       <guid>https://github.com/morluto/rea</guid>
     </item>
     <item>
@@ -157,7 +141,7 @@
       <link>https://github.com/ccch1mneyyy/dsh-Go</link>
       <description>dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-14T04:43:16Z</pubDate>
+      <pubDate>2026-12-14T06:01:31Z</pubDate>
       <guid>https://github.com/ccch1mneyyy/dsh-Go</guid>
     </item>
     <item>
@@ -165,8 +149,24 @@
       <link>https://github.com/Wei-Shaw/sub2api</link>
       <description>Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-13T12:04:03Z</pubDate>
+      <pubDate>2026-12-14T05:04:18Z</pubDate>
       <guid>https://github.com/Wei-Shaw/sub2api</guid>
+    </item>
+    <item>
+      <title>decolua/9router</title>
+      <link>https://github.com/decolua/9router</link>
+      <description>Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-12-13T10:48:16Z</pubDate>
+      <guid>https://github.com/decolua/9router</guid>
+    </item>
+    <item>
+      <title>sgl-project/sglang</title>
+      <link>https://github.com/sgl-project/sglang</link>
+      <description>SGLang is a high-performance serving framework for large language models and multimodal models.</description>
+      <category>Multimodal AI</category>
+      <pubDate>2026-12-14T05:53:48Z</pubDate>
+      <guid>https://github.com/sgl-project/sglang</guid>
     </item>
   </channel>
 </rss>

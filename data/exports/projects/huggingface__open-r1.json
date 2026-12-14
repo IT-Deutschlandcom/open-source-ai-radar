@@ -14,10 +14,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/huggingface.png",
   "radar_score": 63.28,
-  "impact": 94.15,
+  "impact": 94.17,
   "velocity": 40.67,
   "health": 45.52,
-  "global_percentile": 3.86,
+  "global_percentile": 3.71,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "Fully open reproduction of DeepSeek-R1",
@@ -32,5 +32,5 @@
   "forks_30d": -2,
   "days_since_last_push": 48,
   "freshness_score": 0.6187833918061408,
-  "snapshot_count": 63
+  "snapshot_count": 64
 }
