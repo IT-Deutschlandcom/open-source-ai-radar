@@ -4,10 +4,8 @@
   "description": "Examples in the MLX framework",
   "language": "Python",
   "license": "MIT",
-  "topics": [
-    "mlx"
-  ],
-  "stars": 9105,
+  "topics": [],
+  "stars": 9106,
   "forks": 1235,
   "open_issues": 147,
   "watchers": 98,
