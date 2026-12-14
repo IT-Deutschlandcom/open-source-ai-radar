@@ -34,11 +34,11 @@
   "pushed_at": "2026-07-18T06:23:28Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Evolink-AI.png",
-  "radar_score": 62.36,
-  "impact": 90.03,
+  "radar_score": 62.35,
+  "impact": 90.02,
   "velocity": 49.53,
-  "health": 36.07,
-  "global_percentile": 2.0,
+  "health": 36.02,
+  "global_percentile": 5.0,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "GPT-Image-2 API and Prompts",
@@ -51,7 +51,7 @@
   "star_growth_acceleration": 1.6571428571428573,
   "forks_7d": -3,
   "forks_30d": 8,
-  "days_since_last_push": 148,
-  "freshness_score": 0.22763768838381274,
-  "snapshot_count": 81
+  "days_since_last_push": 149,
+  "freshness_score": 0.22537265553943872,
+  "snapshot_count": 82
 }

@@ -4536,6 +4536,7 @@
 "Open-source local AI workspace — advancing on-device inference.": "开源本地人工智能工作区——推进设备上推理。",
 "Open-source local secrets manager on a KeePass (KDBX) file: run apps without .env files, and AI agents get a secret only when you approve it or a rule you set allows it.": "KeePass (KDBX) 文件上的开源本地机密管理器：运行没有 .env 文件的应用程序，并且 AI 代理仅在您批准或您设置的规则允许时才获取机密。",
 "Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate cloud phone fleets at scale. Automate app workflows, test ap": "适用于 Android 和 iOS 的开源移动自动化框架。使用 Python、CLI 或 MCP 控制本地设备和模拟器或大规模自动化云电话群。自动化应用程序工作流程，测试应用程序",
+"Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate workflows across cloud phone fleets. Run mobile tests and ph": "适用于 Android 和 iOS 的开源移动自动化框架。使用 Python、CLI 或 MCP 控制本地设备和模拟器或跨云电话机群自动化工作流程。运行移动测试和 ph",
 "Open-source multi-agent harness for multi-hour engineering, research, and verified delivery. MIT & self-hosted.": "用于多小时工程、研究和验证交付的开源多代理工具。麻省理工学院和自托管。",
 "Open-source native iOS, iPadOS & macOS LLM client for LiteLLM, Ollama and OpenAI-compatible APIs. Built with SwiftUI.": "适用于 LiteLLM、Ollama 和 OpenAI 兼容 API 的开源原生 iOS、iPadOS 和 macOS LLM 客户端。使用 SwiftUI 构建。",
 "Open-source native macOS menu bar app that frosts your screen when you look away with AirPods.": "开源原生 macOS 菜单栏应用程序，当您将 AirPods 移开视线时，屏幕会结霜。",

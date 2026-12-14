@@ -26,7 +26,7 @@
   "impact": 89.41,
   "velocity": 47.54,
   "health": 49.22,
-  "global_percentile": 5.86,
+  "global_percentile": 8.14,
   "category": "LLM Frameworks",
   "sub_category": "fine-tuning",
   "summary": "Gorilla: Training and Evaluating LLMs for Function Calls (Tool Calls)",
@@ -41,5 +41,5 @@
   "forks_30d": 15,
   "days_since_last_push": 58,
   "freshness_score": 0.559898366565402,
-  "snapshot_count": 57
+  "snapshot_count": 58
 }

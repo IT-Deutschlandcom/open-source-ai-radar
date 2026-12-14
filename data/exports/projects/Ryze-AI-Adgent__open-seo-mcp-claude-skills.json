@@ -38,7 +38,7 @@
   "impact": 79.77,
   "velocity": 54.64,
   "health": 50.0,
-  "global_percentile": 4.29,
+  "global_percentile": 6.86,
   "category": "MCP",
   "sub_category": "server",
   "summary": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
@@ -53,5 +53,5 @@
   "forks_30d": 11,
   "days_since_last_push": 11,
   "freshness_score": 0.8958341352965282,
-  "snapshot_count": 32
+  "snapshot_count": 33
 }
