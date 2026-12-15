@@ -24,17 +24,17 @@
   ],
   "stars": 21830,
   "forks": 2962,
-  "open_issues": 1432,
+  "open_issues": 1431,
   "watchers": 279,
   "created_at": "2017-02-24T14:42:05Z",
-  "pushed_at": "2026-12-15T11:28:25Z",
+  "pushed_at": "2026-12-15T14:27:37Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/eclipse-theia.png",
   "radar_score": 72.59,
   "impact": 94.04,
-  "velocity": 56.96,
+  "velocity": 56.95,
   "health": 60.15,
-  "global_percentile": 36.57,
+  "global_percentile": 39.29,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "Eclipse Theia is an open-source platform for building custom IDEs and tools for browser and desktop. It includes Theia AI, the vendor-neutral AI harness platform, and powers the AI-native Theia IDE.",
@@ -49,5 +49,5 @@
   "forks_30d": 15,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 79
+  "snapshot_count": 80
 }

@@ -26,7 +26,7 @@
     "mcp",
     "deepseek"
   ],
-  "stars": 20662,
+  "stars": 20666,
   "forks": 1994,
   "open_issues": 9,
   "watchers": 69,
@@ -43,15 +43,15 @@
   "sub_category": "code review",
   "summary": "💻  Vibe Coding 101｜Your First Course For AI Product Builders.",
   "maturity": "Unknown",
-  "stars_7d": 68,
-  "stars_30d": 239,
-  "stars_90d": 239,
-  "star_growth_rate_7d": 9.714285714285714,
-  "star_growth_rate_30d": 7.966666666666667,
-  "star_growth_acceleration": 1.2193664076509263,
+  "stars_7d": 69,
+  "stars_30d": 238,
+  "stars_90d": 238,
+  "star_growth_rate_7d": 9.857142857142858,
+  "star_growth_rate_30d": 7.933333333333334,
+  "star_growth_acceleration": 1.2424969987995198,
   "forks_7d": 11,
-  "forks_30d": 22,
+  "forks_30d": 21,
   "days_since_last_push": 18,
   "freshness_score": 0.835270211411272,
-  "snapshot_count": 108
+  "snapshot_count": 109
 }

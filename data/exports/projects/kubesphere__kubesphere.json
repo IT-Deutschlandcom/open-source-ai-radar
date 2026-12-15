@@ -32,10 +32,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/kubesphere.png",
   "radar_score": 61.95,
-  "impact": 92.97,
+  "impact": 92.96,
   "velocity": 43.41,
   "health": 38.27,
-  "global_percentile": 2.43,
+  "global_percentile": 3.86,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "The container platform tailored for Kubernetes multi-cloud, datacenter, and edge management ⎈ 🖥 ☁️",
@@ -50,5 +50,5 @@
   "forks_30d": -5,
   "days_since_last_push": 153,
   "freshness_score": 0.21653566731600707,
-  "snapshot_count": 58
+  "snapshot_count": 59
 }

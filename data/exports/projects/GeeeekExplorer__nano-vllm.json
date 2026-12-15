@@ -12,7 +12,7 @@
     "deep-learning",
     "nlp"
   ],
-  "stars": 16858,
+  "stars": 16859,
   "forks": 2967,
   "open_issues": 32,
   "watchers": 88,
@@ -21,10 +21,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/GeeeekExplorer.png",
   "radar_score": 64.84,
-  "impact": 91.68,
+  "impact": 91.67,
   "velocity": 52.28,
   "health": 39.51,
-  "global_percentile": 7.43,
+  "global_percentile": 9.29,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "Nano vLLM",
@@ -36,8 +36,8 @@
   "star_growth_rate_30d": 14.555555555555555,
   "star_growth_acceleration": 1.099236641221374,
   "forks_7d": 25,
-  "forks_30d": 101,
+  "forks_30d": 98,
   "days_since_last_push": 233,
   "freshness_score": 0.09729574708953276,
-  "snapshot_count": 116
+  "snapshot_count": 117
 }
