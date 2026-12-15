@@ -2,13 +2,6 @@
   "full_name": "microsoft/vscode",
   "snapshots": [
     {
-      "timestamp": "2026-11-21T12:16:30.402289+00:00",
-      "stars": 195696,
-      "forks": 44030,
-      "open_issues": 18547,
-      "contributors": 2633
-    },
-    {
       "timestamp": "2026-11-21T17:10:50.640401+00:00",
       "stars": 195703,
       "forks": 44208,
@@ -630,6 +623,13 @@
       "forks": 43816,
       "open_issues": 18579,
       "contributors": 2646
+    },
+    {
+      "timestamp": "2026-12-15T07:25:18.671969+00:00",
+      "stars": 194352,
+      "forks": 43807,
+      "open_issues": 18577,
+      "contributors": 2647
     }
   ],
   "scores": [
@@ -1597,6 +1597,13 @@
       "radar_score": 79.77,
       "impact": 99.83,
       "velocity": 70.86,
+      "health": 60.15
+    },
+    {
+      "timestamp": "2026-12-15T07:36:40.374046+00:00",
+      "radar_score": 79.79,
+      "impact": 99.83,
+      "velocity": 70.91,
       "health": 60.15
     }
   ],
@@ -2841,6 +2848,15 @@
       "stars_90d": -97,
       "star_growth_rate_7d": 9.0,
       "star_growth_rate_30d": -4.217391304347826,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-15T07:25:18.671969+00:00",
+      "stars_7d": -1403,
+      "stars_30d": -1344,
+      "stars_90d": -1344,
+      "star_growth_rate_7d": -200.42857142857142,
+      "star_growth_rate_30d": -58.43478260869565,
       "freshness_score": 1.0
     }
   ]

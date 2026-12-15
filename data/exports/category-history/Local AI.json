@@ -1337,16 +1337,16 @@
       "momentum_score": 0.0
     },
     {
-      "id": 2489,
+      "id": 2490,
       "category": "Local AI",
-      "timestamp": "2026-12-15T04:19:34.385147+00:00",
+      "timestamp": "2026-12-15T07:36:55.221764+00:00",
       "total_tracked": 613,
       "new_this_period": 0,
-      "avg_stars": 3867.0,
+      "avg_stars": 3868.0,
       "avg_growth_rate": 0.0,
       "avg_velocity": 60.7,
-      "avg_health": 59.6,
-      "total_stars": 2370761,
+      "avg_health": 59.7,
+      "total_stars": 2370998,
       "top_project": "ollama/ollama",
       "trend": "declining",
       "momentum_score": 0.0
