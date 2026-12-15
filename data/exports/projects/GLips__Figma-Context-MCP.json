@@ -4,14 +4,8 @@
   "description": "MCP server to provide Figma layout information to AI coding agents like Cursor",
   "language": "TypeScript",
   "license": "MIT",
-  "topics": [
-    "ai",
-    "cursor",
-    "figma",
-    "mcp",
-    "typescript"
-  ],
-  "stars": 16441,
+  "topics": [],
+  "stars": 16445,
   "forks": 1313,
   "open_issues": 9,
   "watchers": 61,

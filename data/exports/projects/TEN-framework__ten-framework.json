@@ -4,14 +4,8 @@
   "description": " Open-source framework for conversational voice AI agents",
   "language": "Python",
   "license": "NOASSERTION",
-  "topics": [
-    "ai",
-    "multi-modal",
-    "real-time",
-    "video",
-    "voice"
-  ],
-  "stars": 11273,
+  "topics": [],
+  "stars": 11272,
   "forks": 1393,
   "open_issues": 169,
   "watchers": 67,
