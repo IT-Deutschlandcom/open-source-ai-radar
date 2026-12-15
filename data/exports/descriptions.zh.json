@@ -2029,6 +2029,7 @@
 "Codex代理：一键兼容 DeepSeek/MiMo/OpenAI，支持1M上下文，Web 管理界面 + 桌面应用，API Key 加密存储，": "Codex代理：一键兼容 DeepSeek/MiMo/OpenAI，支持1M上下文，Web 管理界面 + 桌面应用，API Key 加密存储，",
 "Coding Agents skills for Synalinks OSS": "Synalinks OSS 的编码代理技能",
 "Coding agent that orchestrates an entire dev team in under 5GB VRAM. Solve complex tasks with a single prompt, left running overnight in a rootless container. Define your own team roles in Markdown.": "在 5GB VRAM 下协调整个开发团队的编码代理。通过单个提示解决复杂的任务，并在无根容器中运行过夜。在 Markdown 中定义您自己的团队角色。",
+"Coding agent that runs in your terminal": "在您的终端中运行的编码代理",
 "Coding articles to level up your development skills": "编写文章以提高您的开发技能",
 "Coding exercises": "编码练习",
 "Coding2Anything: a survey of code as an interface for generation and control across seven application domains.": "Coding2Anything：对代码作为跨七个应用程序域的生成和控制的接口的调查。",
