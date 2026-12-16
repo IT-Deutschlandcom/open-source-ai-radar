@@ -2,13 +2,6 @@
   "full_name": "decolua/9router",
   "snapshots": [
     {
-      "timestamp": "2026-11-22T17:44:27.108011+00:00",
-      "stars": 32740,
-      "forks": 6419,
-      "open_issues": 1546,
-      "contributors": 380
-    },
-    {
       "timestamp": "2026-11-22T21:29:15.836224+00:00",
       "stars": 32746,
       "forks": 6420,
@@ -628,6 +621,13 @@
       "timestamp": "2026-12-16T15:14:59.117859+00:00",
       "stars": 33478,
       "forks": 6536,
+      "open_issues": 1625,
+      "contributors": 417
+    },
+    {
+      "timestamp": "2026-12-16T19:53:41.772112+00:00",
+      "stars": 33482,
+      "forks": 6535,
       "open_issues": 1625,
       "contributors": 417
     }
@@ -1622,6 +1622,13 @@
     },
     {
       "timestamp": "2026-12-16T15:22:02.795298+00:00",
+      "radar_score": 79.71,
+      "impact": 95.43,
+      "velocity": 73.42,
+      "health": 63.38
+    },
+    {
+      "timestamp": "2026-12-16T20:00:59.067774+00:00",
       "radar_score": 79.71,
       "impact": 95.43,
       "velocity": 73.42,
@@ -2905,6 +2912,15 @@
       "stars_90d": 751,
       "star_growth_rate_7d": 30.0,
       "star_growth_rate_30d": 31.291666666666668,
+      "freshness_score": 0.9900498337491681
+    },
+    {
+      "timestamp": "2026-12-16T19:53:41.772112+00:00",
+      "stars_7d": 206,
+      "stars_30d": 742,
+      "stars_90d": 742,
+      "star_growth_rate_7d": 29.428571428571427,
+      "star_growth_rate_30d": 30.916666666666668,
       "freshness_score": 0.9900498337491681
     }
   ]

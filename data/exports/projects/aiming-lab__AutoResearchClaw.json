@@ -27,14 +27,14 @@
   "impact": 89.46,
   "velocity": 52.18,
   "health": 37.54,
-  "global_percentile": 4.14,
+  "global_percentile": 3.86,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "Fully autonomous & self-evolving research from idea to paper. Chat an Idea. Get a Paper. 🦞",
   "maturity": "Unknown",
   "stars_7d": 37,
   "stars_30d": 213,
-  "stars_90d": 229,
+  "stars_90d": 226,
   "star_growth_rate_7d": 5.285714285714286,
   "star_growth_rate_30d": 7.1,
   "star_growth_acceleration": 0.744466800804829,
@@ -42,5 +42,5 @@
   "forks_30d": 23,
   "days_since_last_push": 119,
   "freshness_score": 0.3042212640667041,
-  "snapshot_count": 102
+  "snapshot_count": 103
 }
