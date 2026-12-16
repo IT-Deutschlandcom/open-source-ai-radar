@@ -1,6 +1,6 @@
 {
   "api_version": "1.0",
-  "generated_at": "2026-12-16T22:09:10.853716+00:00",
+  "generated_at": "2026-12-16T23:01:51.754119+00:00",
   "total": 6922,
   "repos": [
     {
@@ -9,11 +9,11 @@
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 501733,
+      "stars": 501754,
       "forks": 120240,
       "open_issues": 601,
       "created_at": "2026-04-14T00:51:32Z",
-      "pushed_at": "2026-12-16T21:59:18Z"
+      "pushed_at": "2026-12-16T22:47:52Z"
     },
     {
       "full_name": "openclaw/openclaw",
@@ -21,11 +21,11 @@
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e ",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 396319,
-      "forks": 83228,
-      "open_issues": 6195,
+      "stars": 396323,
+      "forks": 83229,
+      "open_issues": 6203,
       "created_at": "2025-11-24T10:16:47Z",
-      "pushed_at": "2026-12-16T22:03:47Z"
+      "pushed_at": "2026-12-16T22:49:27Z"
     },
     {
       "full_name": "jwasham/coding-interview-university",
@@ -33,7 +33,7 @@
       "description": "A complete computer science study plan to become a software engineer.",
       "language": null,
       "license": "CC-BY-SA-4.0",
-      "stars": 365804,
+      "stars": 365807,
       "forks": 85222,
       "open_issues": 23,
       "created_at": "2016-06-06T02:34:12Z",
@@ -45,8 +45,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "license": "MIT",
-      "stars": 339173,
-      "forks": 30253,
+      "stars": 339186,
+      "forks": 30254,
       "open_issues": 167,
       "created_at": "2025-10-09T19:45:18Z",
       "pushed_at": "2026-12-16T18:56:55Z"
@@ -57,8 +57,8 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 323909,
-      "forks": 47376,
+      "stars": 323925,
+      "forks": 47378,
       "open_issues": 125,
       "created_at": "2026-01-18T00:51:51Z",
       "pushed_at": "2026-12-16T02:51:03Z"
@@ -69,7 +69,7 @@
       "description": "DeepSeek Harness: Everything is a Plugin.",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 296058,
+      "stars": 296074,
       "forks": 37253,
       "open_issues": 0,
       "created_at": "2026-08-13T11:56:32Z",
@@ -81,11 +81,11 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "license": "NOASSERTION",
-      "stars": 273523,
-      "forks": 62701,
-      "open_issues": 21519,
+      "stars": 273535,
+      "forks": 62707,
+      "open_issues": 21529,
       "created_at": "2025-07-22T22:22:28Z",
-      "pushed_at": "2026-12-16T21:58:19Z"
+      "pushed_at": "2026-12-16T22:49:09Z"
     },
     {
       "full_name": "anomalyco/opencode",
@@ -93,11 +93,11 @@
       "description": "The open source coding agent.",
       "language": "Rust",
       "license": "MIT",
-      "stars": 233593,
-      "forks": 32090,
-      "open_issues": 3116,
+      "stars": 233596,
+      "forks": 32091,
+      "open_issues": 3122,
       "created_at": "2025-04-30T20:08:00Z",
-      "pushed_at": "2026-12-16T21:59:23Z"
+      "pushed_at": "2026-12-16T22:47:38Z"
     },
     {
       "full_name": "firecrawl/firecrawl",
@@ -105,11 +105,11 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "license": "AGPL-3.0",
-      "stars": 221093,
-      "forks": 11645,
+      "stars": 221100,
+      "forks": 11647,
       "open_issues": 191,
       "created_at": "2024-04-15T21:02:29Z",
-      "pushed_at": "2026-12-16T20:39:32Z"
+      "pushed_at": "2026-12-16T22:47:49Z"
     },
     {
       "full_name": "DietrichGebert/ponytail",
@@ -117,8 +117,8 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 214657,
-      "forks": 12759,
+      "stars": 214673,
+      "forks": 12760,
       "open_issues": 165,
       "created_at": "2026-06-12T00:52:37Z",
       "pushed_at": "2026-12-14T17:44:57Z"
@@ -129,11 +129,11 @@
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "language": "TypeScript",
       "license": "NOASSERTION",
-      "stars": 214362,
+      "stars": 214364,
       "forks": 61877,
       "open_issues": 324,
       "created_at": "2019-06-22T09:24:21Z",
-      "pushed_at": "2026-12-16T21:45:41Z"
+      "pushed_at": "2026-12-16T22:45:04Z"
     },
     {
       "full_name": "anthropics/skills",
@@ -141,7 +141,7 @@
       "description": "Public repository for Agent Skills",
       "language": "Python",
       "license": null,
-      "stars": 208714,
+      "stars": 208721,
       "forks": 24442,
       "open_issues": 490,
       "created_at": "2025-09-22T15:53:31Z",
@@ -153,8 +153,8 @@
       "description": "Python tool for converting files and office documents to Markdown.",
       "language": "Python",
       "license": "MIT",
-      "stars": 202326,
-      "forks": 15515,
+      "stars": 202332,
+      "forks": 15514,
       "open_issues": 365,
       "created_at": "2024-11-13T19:56:40Z",
       "pushed_at": "2026-12-14T08:12:46Z"
@@ -165,11 +165,11 @@
       "description": "Visual Studio Code",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 194424,
-      "forks": 43818,
-      "open_issues": 18156,
+      "stars": 194426,
+      "forks": 43817,
+      "open_issues": 18143,
       "created_at": "2015-09-03T20:23:38Z",
-      "pushed_at": "2026-12-16T22:04:25Z"
+      "pushed_at": "2026-12-16T22:49:27Z"
     },
     {
       "full_name": "ollama/ollama",
@@ -177,11 +177,11 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "license": "MIT",
-      "stars": 190398,
-      "forks": 19644,
-      "open_issues": 2794,
+      "stars": 190399,
+      "forks": 19648,
+      "open_issues": 2795,
       "created_at": "2023-06-26T19:39:32Z",
-      "pushed_at": "2026-12-16T21:54:28Z"
+      "pushed_at": "2026-12-16T22:47:37Z"
     },
     {
       "full_name": "stablyai/orca",
@@ -189,11 +189,11 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 188640,
-      "forks": 12178,
-      "open_issues": 8019,
+      "stars": 188683,
+      "forks": 12181,
+      "open_issues": 8015,
       "created_at": "2026-03-17T03:28:57Z",
-      "pushed_at": "2026-12-16T21:57:38Z"
+      "pushed_at": "2026-12-16T22:48:40Z"
     },
     {
       "full_name": "Significant-Gravitas/AutoGPT",
@@ -205,7 +205,7 @@
       "forks": 45778,
       "open_issues": 295,
       "created_at": "2023-03-16T09:21:07Z",
-      "pushed_at": "2026-12-16T21:32:00Z"
+      "pushed_at": "2026-12-16T22:42:42Z"
     },
     {
       "full_name": "f/prompts.chat",
@@ -213,7 +213,7 @@
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source \u2014 self-host for your organization with complete privacy.",
       "language": "MDX",
       "license": "NOASSERTION",
-      "stars": 180155,
+      "stars": 180158,
       "forks": 22872,
       "open_issues": 30,
       "created_at": "2022-12-05T13:54:13Z",
@@ -225,11 +225,11 @@
       "description": "\ud83e\udd17 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 169916,
-      "forks": 35516,
+      "stars": 169914,
+      "forks": 35517,
       "open_issues": 347,
       "created_at": "2018-10-29T13:56:00Z",
-      "pushed_at": "2026-12-16T19:52:50Z"
+      "pushed_at": "2026-12-16T22:41:43Z"
     },
     {
       "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -237,11 +237,11 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "license": "MIT",
-      "stars": 164531,
-      "forks": 17266,
+      "stars": 164538,
+      "forks": 17269,
       "open_issues": 52,
       "created_at": "2025-11-30T11:36:31Z",
-      "pushed_at": "2026-12-16T19:04:43Z"
+      "pushed_at": "2026-12-16T22:04:40Z"
     },
     {
       "full_name": "langgenius/dify",
@@ -249,7 +249,7 @@
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "language": "Python",
       "license": "NOASSERTION",
-      "stars": 163171,
+      "stars": 163170,
       "forks": 25857,
       "open_issues": 707,
       "created_at": "2023-04-12T07:40:24Z",
@@ -262,7 +262,7 @@
       "language": "Rust",
       "license": "MIT",
       "stars": 161847,
-      "forks": 10514,
+      "forks": 10513,
       "open_issues": 511,
       "created_at": "2025-08-04T14:16:16Z",
       "pushed_at": "2026-12-15T15:16:29Z"
@@ -273,8 +273,8 @@
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 161743,
-      "forks": 15617,
+      "stars": 161758,
+      "forks": 15620,
       "open_issues": 923,
       "created_at": "2026-04-03T15:49:07Z",
       "pushed_at": "2026-12-16T20:09:00Z"
@@ -285,11 +285,11 @@
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
       "language": "Svelte",
       "license": "NOASSERTION",
-      "stars": 161265,
-      "forks": 23379,
-      "open_issues": 179,
+      "stars": 161268,
+      "forks": 23380,
+      "open_issues": 182,
       "created_at": "2023-10-06T22:08:27Z",
-      "pushed_at": "2026-12-16T21:58:47Z"
+      "pushed_at": "2026-12-16T22:25:59Z"
     },
     {
       "full_name": "Snailclimb/JavaGuide",
@@ -297,7 +297,7 @@
       "description": "Java \u9762\u8bd5 & \u540e\u7aef\u901a\u7528\u9762\u8bd5\u6307\u5357\uff0c\u8986\u76d6\u8ba1\u7b97\u673a\u57fa\u7840\u3001\u6570\u636e\u5e93\u3001\u5206\u5e03\u5f0f\u3001\u9ad8\u5e76\u53d1\u3001\u7cfb\u7edf\u8bbe\u8ba1\u4e0e AI \u5e94\u7528\u5f00\u53d1",
       "language": "JavaScript",
       "license": "Apache-2.0",
-      "stars": 159900,
+      "stars": 159899,
       "forks": 46058,
       "open_issues": 19,
       "created_at": "2018-05-07T13:27:00Z",
@@ -310,8 +310,8 @@
       "language": "TypeScript",
       "license": null,
       "stars": 159494,
-      "forks": 25175,
-      "open_issues": 11829,
+      "forks": 25176,
+      "open_issues": 11764,
       "created_at": "2025-02-22T17:41:21Z",
       "pushed_at": "2026-12-16T19:45:08Z"
     },
@@ -323,9 +323,9 @@
       "license": "MIT",
       "stars": 157337,
       "forks": 10507,
-      "open_issues": 217,
+      "open_issues": 218,
       "created_at": "2023-02-08T22:28:03Z",
-      "pushed_at": "2026-12-16T21:32:02Z"
+      "pushed_at": "2026-12-16T22:26:03Z"
     },
     {
       "full_name": "github/spec-kit",
@@ -333,11 +333,11 @@
       "description": "\ud83d\udcab Toolkit to help you get started with SDD or any other process!",
       "language": "Python",
       "license": "MIT",
-      "stars": 155887,
+      "stars": 155894,
       "forks": 13990,
       "open_issues": 118,
       "created_at": "2025-08-21T22:54:31Z",
-      "pushed_at": "2026-12-16T21:43:36Z"
+      "pushed_at": "2026-12-16T22:13:50Z"
     },
     {
       "full_name": "Comfy-Org/ComfyUI",
@@ -346,10 +346,10 @@
       "language": "Python",
       "license": "GPL-3.0",
       "stars": 151617,
-      "forks": 18241,
+      "forks": 18243,
       "open_issues": 4636,
       "created_at": "2023-01-17T03:15:56Z",
-      "pushed_at": "2026-12-16T21:54:58Z"
+      "pushed_at": "2026-12-16T22:30:45Z"
     },
     {
       "full_name": "langchain-ai/langchain",
@@ -357,7 +357,7 @@
       "description": "The agent engineering platform.",
       "language": "Python",
       "license": "MIT",
-      "stars": 150880,
+      "stars": 150879,
       "forks": 25316,
       "open_issues": 699,
       "created_at": "2022-10-17T02:58:36Z",
@@ -369,8 +369,8 @@
       "description": "\u5229\u7528 AI \u5927\u6a21\u578b\u548c\u81ea\u52a8\u5316\u5de5\u4f5c\u6d41\uff0c\u6839\u636e\u4e3b\u9898\u6216\u5173\u952e\u8bcd\u4e00\u952e\u751f\u6210\u9ad8\u6e05\u77ed\u89c6\u9891\u3002Generate HD short videos from a topic or keyword with an automated AI workflow.",
       "language": "Python",
       "license": "MIT",
-      "stars": 149430,
-      "forks": 24132,
+      "stars": 149432,
+      "forks": 24134,
       "open_issues": 17,
       "created_at": "2024-03-11T02:57:34Z",
       "pushed_at": "2026-12-16T04:41:06Z"
@@ -381,7 +381,7 @@
       "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 148276,
+      "stars": 148278,
       "forks": 21901,
       "open_issues": 5,
       "created_at": "2024-04-29T05:30:25Z",
@@ -393,7 +393,7 @@
       "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
       "language": null,
       "license": "GPL-3.0",
-      "stars": 145198,
+      "stars": 145199,
       "forks": 34560,
       "open_issues": 91,
       "created_at": "2025-03-05T16:38:29Z",
@@ -405,11 +405,11 @@
       "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 144377,
+      "stars": 144387,
       "forks": 21434,
       "open_issues": 43,
       "created_at": "2026-03-11T21:22:45Z",
-      "pushed_at": "2026-12-16T21:58:46Z"
+      "pushed_at": "2026-12-16T22:48:12Z"
     },
     {
       "full_name": "VoltAgent/awesome-design-md",
@@ -417,8 +417,8 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": null,
       "license": "MIT",
-      "stars": 141478,
-      "forks": 15308,
+      "stars": 141489,
+      "forks": 15309,
       "open_issues": 310,
       "created_at": "2026-03-31T16:37:01Z",
       "pushed_at": "2026-12-11T11:18:58Z"
@@ -429,9 +429,9 @@
       "description": "LLM inference in C/C++",
       "language": "C++",
       "license": "MIT",
-      "stars": 139437,
-      "forks": 27303,
-      "open_issues": 842,
+      "stars": 139441,
+      "forks": 27307,
+      "open_issues": 844,
       "created_at": "2023-03-10T18:58:00Z",
       "pushed_at": "2026-12-16T21:46:30Z"
     },
@@ -443,9 +443,9 @@
       "license": "Apache-2.0",
       "stars": 138807,
       "forks": 21970,
-      "open_issues": 31107,
+      "open_issues": 31114,
       "created_at": "2025-04-13T05:37:54Z",
-      "pushed_at": "2026-12-16T21:56:08Z"
+      "pushed_at": "2026-12-16T22:45:44Z"
     },
     {
       "full_name": "rustdesk/rustdesk",
@@ -453,8 +453,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "license": "AGPL-3.0",
-      "stars": 135812,
-      "forks": 22391,
+      "stars": 135816,
+      "forks": 22392,
       "open_issues": 149,
       "created_at": "2020-09-28T15:36:08Z",
       "pushed_at": "2026-12-16T15:55:50Z"
@@ -465,7 +465,7 @@
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 129989,
+      "stars": 129997,
       "forks": 8818,
       "open_issues": 26,
       "created_at": "2026-02-19T21:44:05Z",
@@ -477,7 +477,7 @@
       "description": "Coding articles to level up your development skills",
       "language": "JavaScript",
       "license": "CC-BY-4.0",
-      "stars": 129761,
+      "stars": 129760,
       "forks": 12499,
       "open_issues": 0,
       "created_at": "2017-11-29T17:35:03Z",
@@ -489,8 +489,8 @@
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative \u2014 voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
       "license": "AGPL-3.0",
-      "stars": 129010,
-      "forks": 14521,
+      "stars": 129018,
+      "forks": 14523,
       "open_issues": 47,
       "created_at": "2026-04-09T21:40:26Z",
       "pushed_at": "2026-12-16T12:46:49Z"
@@ -501,11 +501,11 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 127406,
-      "forks": 16562,
+      "stars": 127410,
+      "forks": 16563,
       "open_issues": 274,
       "created_at": "2025-08-09T14:03:50Z",
-      "pushed_at": "2026-12-16T21:59:55Z"
+      "pushed_at": "2026-12-16T22:41:58Z"
     },
     {
       "full_name": "pbakaus/impeccable",
@@ -513,11 +513,11 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 127321,
-      "forks": 7784,
+      "stars": 127337,
+      "forks": 7785,
       "open_issues": 30,
       "created_at": "2025-11-16T01:52:04Z",
-      "pushed_at": "2026-12-16T21:36:42Z"
+      "pushed_at": "2026-12-16T22:45:27Z"
     },
     {
       "full_name": "JuliusBrussee/caveman",
@@ -525,7 +525,7 @@
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "language": "Go",
       "license": "Apache-2.0",
-      "stars": 127081,
+      "stars": 127085,
       "forks": 7445,
       "open_issues": 82,
       "created_at": "2026-04-04T10:03:00Z",
@@ -549,7 +549,7 @@
       "description": "21 Lessons, Get Started Building with Generative AI ",
       "language": "Jupyter Notebook",
       "license": "MIT",
-      "stars": 125532,
+      "stars": 125531,
       "forks": 67847,
       "open_issues": 1,
       "created_at": "2023-06-19T16:28:59Z",
@@ -561,7 +561,7 @@
       "description": "Production-grade engineering skills for AI coding agents.",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 125291,
+      "stars": 125300,
       "forks": 13066,
       "open_issues": 57,
       "created_at": "2026-02-15T20:20:26Z",
@@ -573,7 +573,7 @@
       "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
       "language": "Python",
       "license": "MIT",
-      "stars": 123689,
+      "stars": 123693,
       "forks": 13869,
       "open_issues": 167,
       "created_at": "2024-10-31T16:00:56Z",
@@ -585,11 +585,11 @@
       "description": "Persistent Context Across Sessions for Every Agent \u2013  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 123137,
+      "stars": 123141,
       "forks": 10804,
       "open_issues": 50,
       "created_at": "2025-08-31T20:50:03Z",
-      "pushed_at": "2026-12-16T21:37:37Z"
+      "pushed_at": "2026-12-16T22:15:54Z"
     },
     {
       "full_name": "paperclipai/paperclip",
@@ -597,11 +597,11 @@
       "description": "The open-source app everyone uses to manage agents at work",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 122414,
-      "forks": 20457,
-      "open_issues": 4329,
+      "stars": 122419,
+      "forks": 20458,
+      "open_issues": 4330,
       "created_at": "2026-03-02T15:01:51Z",
-      "pushed_at": "2026-12-16T21:58:38Z"
+      "pushed_at": "2026-12-16T22:49:47Z"
     },
     {
       "full_name": "immich-app/immich",
@@ -609,9 +609,9 @@
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
       "license": "AGPL-3.0",
-      "stars": 121630,
+      "stars": 121631,
       "forks": 7895,
-      "open_issues": 471,
+      "open_issues": 473,
       "created_at": "2022-02-03T15:56:27Z",
       "pushed_at": "2026-12-16T20:51:36Z"
     },
@@ -621,8 +621,8 @@
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CLI, zero API fees.",
       "language": "Python",
       "license": "MIT",
-      "stars": 121370,
-      "forks": 11008,
+      "stars": 121380,
+      "forks": 11009,
       "open_issues": 99,
       "created_at": "2026-02-24T02:10:24Z",
       "pushed_at": "2026-12-12T07:17:28Z"
@@ -633,11 +633,11 @@
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 116045,
-      "forks": 15085,
+      "stars": 116046,
+      "forks": 15086,
       "open_issues": 375,
       "created_at": "2019-10-12T05:56:49Z",
-      "pushed_at": "2026-12-16T21:25:29Z"
+      "pushed_at": "2026-12-16T22:41:06Z"
     },
     {
       "full_name": "nexu-io/open-design",
@@ -645,8 +645,8 @@
       "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 112480,
-      "forks": 12627,
+      "stars": 112484,
+      "forks": 12628,
       "open_issues": 595,
       "created_at": "2026-04-28T04:25:20Z",
       "pushed_at": "2026-12-16T18:04:46Z"
@@ -657,7 +657,7 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "license": "Apache-2.0",
-      "stars": 111452,
+      "stars": 111457,
       "forks": 7652,
       "open_issues": 184,
       "created_at": "2026-04-15T05:27:37Z",
@@ -669,7 +669,7 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "license": "NOASSERTION",
-      "stars": 110071,
+      "stars": 110072,
       "forks": 17025,
       "open_issues": 2,
       "created_at": "2023-07-23T18:15:57Z",
@@ -685,7 +685,7 @@
       "forks": 15171,
       "open_issues": 524,
       "created_at": "2025-04-17T17:04:31Z",
-      "pushed_at": "2026-12-16T21:51:03Z"
+      "pushed_at": "2026-12-16T22:40:42Z"
     },
     {
       "full_name": "D4Vinci/Scrapling",
@@ -693,7 +693,7 @@
       "description": "\ud83d\udd77\ufe0f The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
       "language": "Python",
       "license": "BSD-3-Clause",
-      "stars": 109658,
+      "stars": 109663,
       "forks": 11562,
       "open_issues": 3,
       "created_at": "2024-10-13T20:29:53Z",
@@ -705,11 +705,11 @@
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 108443,
-      "forks": 10211,
+      "stars": 108484,
+      "forks": 10212,
       "open_issues": 101,
       "created_at": "2026-03-10T01:51:06Z",
-      "pushed_at": "2026-12-16T21:58:33Z"
+      "pushed_at": "2026-12-16T22:41:59Z"
     },
     {
       "full_name": "ruvnet/RuView",
@@ -729,11 +729,11 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 102881,
-      "forks": 17281,
-      "open_issues": 2058,
+      "stars": 102913,
+      "forks": 17283,
+      "open_issues": 2053,
       "created_at": "2026-02-08T23:46:22Z",
-      "pushed_at": "2026-12-16T21:59:09Z"
+      "pushed_at": "2026-12-16T22:50:22Z"
     },
     {
       "full_name": "punkpeye/awesome-mcp-servers",
@@ -741,8 +741,8 @@
       "description": "A collection of MCP servers.",
       "language": null,
       "license": "MIT",
-      "stars": 99267,
-      "forks": 22894,
+      "stars": 99268,
+      "forks": 22896,
       "open_issues": 0,
       "created_at": "2024-11-30T04:49:10Z",
       "pushed_at": "2026-12-16T21:59:06Z"
@@ -766,10 +766,10 @@
       "language": "Python",
       "license": "Apache-2.0",
       "stars": 98962,
-      "forks": 26335,
+      "forks": 26338,
       "open_issues": 3361,
       "created_at": "2023-02-09T11:23:20Z",
-      "pushed_at": "2026-12-16T22:00:30Z"
+      "pushed_at": "2026-12-16T22:09:13Z"
     },
     {
       "full_name": "KnowifyLab/Understand-Anything",
@@ -777,8 +777,8 @@
       "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 96671,
-      "forks": 8213,
+      "stars": 96676,
+      "forks": 8214,
       "open_issues": 137,
       "created_at": "2026-03-15T02:30:51Z",
       "pushed_at": "2026-12-16T16:19:16Z"
@@ -801,7 +801,7 @@
       "description": "Self-hosted AI workspace. ",
       "language": "Python",
       "license": "AGPL-3.0",
-      "stars": 96459,
+      "stars": 96461,
       "forks": 2109,
       "open_issues": 1174,
       "created_at": "2026-05-31T14:05:51Z",
@@ -814,10 +814,10 @@
       "language": "TypeScript",
       "license": "MIT",
       "stars": 95690,
-      "forks": 12858,
-      "open_issues": 734,
+      "forks": 12859,
+      "open_issues": 733,
       "created_at": "2024-03-13T03:33:31Z",
-      "pushed_at": "2026-12-16T19:57:30Z"
+      "pushed_at": "2026-12-16T22:44:02Z"
     },
     {
       "full_name": "louislam/uptime-kuma",
@@ -825,7 +825,7 @@
       "description": "A fancy self-hosted monitoring tool",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 95641,
+      "stars": 95643,
       "forks": 8968,
       "open_issues": 751,
       "created_at": "2021-07-03T01:02:42Z",
@@ -849,11 +849,11 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "license": "AGPL-3.0",
-      "stars": 95201,
+      "stars": 95209,
       "forks": 14791,
       "open_issues": 269,
       "created_at": "2026-01-08T17:26:06Z",
-      "pushed_at": "2026-12-16T21:36:25Z"
+      "pushed_at": "2026-12-16T22:23:58Z"
     },
     {
       "full_name": "PaddlePaddle/PaddleOCR",
@@ -873,11 +873,11 @@
       "description": "~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 94483,
-      "forks": 15025,
-      "open_issues": 385,
+      "stars": 94486,
+      "forks": 15028,
+      "open_issues": 383,
       "created_at": "2026-02-13T12:38:31Z",
-      "pushed_at": "2026-12-16T21:51:30Z"
+      "pushed_at": "2026-12-16T22:48:10Z"
     },
     {
       "full_name": "modelcontextprotocol/servers",
@@ -886,7 +886,7 @@
       "language": "TypeScript",
       "license": "NOASSERTION",
       "stars": 92942,
-      "forks": 12082,
+      "forks": 12083,
       "open_issues": 11,
       "created_at": "2024-11-19T01:10:17Z",
       "pushed_at": "2026-12-13T09:08:17Z"
@@ -897,9 +897,9 @@
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 90113,
+      "stars": 90114,
       "forks": 5851,
-      "open_issues": 954,
+      "open_issues": 955,
       "created_at": "2026-01-22T16:54:16Z",
       "pushed_at": "2026-12-16T13:15:31Z"
     },
@@ -909,8 +909,8 @@
       "description": "\ud83d\udcda \u300a\u4ece\u96f6\u5f00\u59cb\u6784\u5efa\u667a\u80fd\u4f53\u300b\u2014\u2014\u4ece\u96f6\u5f00\u59cb\u7684\u667a\u80fd\u4f53\u539f\u7406\u4e0e\u5b9e\u8df5\u6559\u7a0b",
       "language": "Python",
       "license": "NOASSERTION",
-      "stars": 90066,
-      "forks": 11255,
+      "stars": 90067,
+      "forks": 11254,
       "open_issues": 92,
       "created_at": "2025-09-07T09:50:24Z",
       "pushed_at": "2026-12-16T08:31:49Z"
@@ -933,8 +933,8 @@
       "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
       "language": "Python",
       "license": "AGPL-3.0",
-      "stars": 89018,
-      "forks": 12169,
+      "stars": 89028,
+      "forks": 12172,
       "open_issues": 104,
       "created_at": "2026-03-29T15:23:22Z",
       "pushed_at": "2026-12-16T17:25:28Z"
@@ -945,11 +945,11 @@
       "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 88992,
+      "stars": 88995,
       "forks": 16149,
       "open_issues": 437,
       "created_at": "2026-04-04T18:21:18Z",
-      "pushed_at": "2026-12-16T19:44:19Z"
+      "pushed_at": "2026-12-16T22:17:48Z"
     },
     {
       "full_name": "ChatGPTNextWeb/NextChat",
@@ -957,23 +957,11 @@
       "description": "\u2728 Zero-config AI chat assistant. No API key needed \u2014 sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, macOS, Android, Linux, Windows.",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 88975,
+      "stars": 88976,
       "forks": 58218,
       "open_issues": 706,
       "created_at": "2023-03-10T18:27:54Z",
       "pushed_at": "2026-10-20T10:19:31Z"
-    },
-    {
-      "full_name": "666ghj/MiroFish",
-      "url": "https://github.com/666ghj/MiroFish",
-      "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. \u7b80\u6d01\u901a\u7528\u7684\u7fa4\u4f53\u667a\u80fd\u5f15\u64ce\uff0c\u9884\u6d4b\u4e07\u7269",
-      "language": "Python",
-      "license": "AGPL-3.0",
-      "stars": 88297,
-      "forks": 13365,
-      "open_issues": 117,
-      "created_at": "2025-11-26T04:23:02Z",
-      "pushed_at": "2026-10-16T03:32:19Z"
     },
     {
       "full_name": "cloudflare/security-audit-skill",
@@ -981,11 +969,23 @@
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 88293,
+      "stars": 88300,
       "forks": 6269,
       "open_issues": 24,
       "created_at": "2026-06-18T14:08:44Z",
       "pushed_at": "2026-12-16T14:10:45Z"
+    },
+    {
+      "full_name": "666ghj/MiroFish",
+      "url": "https://github.com/666ghj/MiroFish",
+      "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. \u7b80\u6d01\u901a\u7528\u7684\u7fa4\u4f53\u667a\u80fd\u5f15\u64ce\uff0c\u9884\u6d4b\u4e07\u7269",
+      "language": "Python",
+      "license": "AGPL-3.0",
+      "stars": 88295,
+      "forks": 13366,
+      "open_issues": 117,
+      "created_at": "2025-11-26T04:23:02Z",
+      "pushed_at": "2026-10-16T03:32:19Z"
     },
     {
       "full_name": "lobehub/lobehub",
@@ -993,9 +993,9 @@
       "description": "\ud83e\udd2f LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
       "language": "TypeScript",
       "license": "NOASSERTION",
-      "stars": 86725,
+      "stars": 86724,
       "forks": 16430,
-      "open_issues": 479,
+      "open_issues": 480,
       "created_at": "2023-05-21T07:19:12Z",
       "pushed_at": "2026-12-16T21:45:45Z"
     },
@@ -1006,7 +1006,7 @@
       "language": "Python",
       "license": "MIT",
       "stars": 86536,
-      "forks": 12274,
+      "forks": 12276,
       "open_issues": 634,
       "created_at": "2025-05-07T02:50:19Z",
       "pushed_at": "2026-12-16T07:06:52Z"
@@ -1030,7 +1030,7 @@
       "language": "Python",
       "license": "MIT",
       "stars": 85083,
-      "forks": 6567,
+      "forks": 6568,
       "open_issues": 1,
       "created_at": "2025-12-10T06:54:33Z",
       "pushed_at": "2026-12-16T12:30:16Z"
@@ -1041,8 +1041,8 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "license": "MIT",
-      "stars": 85060,
-      "forks": 7717,
+      "stars": 85069,
+      "forks": 7718,
       "open_issues": 20,
       "created_at": "2026-01-23T20:37:37Z",
       "pushed_at": "2026-12-16T06:26:29Z"
@@ -1053,7 +1053,7 @@
       "description": "\ud83c\udf0a The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 84507,
+      "stars": 84515,
       "forks": 9949,
       "open_issues": 334,
       "created_at": "2025-06-02T21:24:20Z",
@@ -1065,11 +1065,11 @@
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 84369,
-      "forks": 7960,
+      "stars": 84374,
+      "forks": 7961,
       "open_issues": 430,
       "created_at": "2023-11-29T16:50:09Z",
-      "pushed_at": "2026-12-16T21:58:28Z"
+      "pushed_at": "2026-12-16T22:47:45Z"
     },
     {
       "full_name": "rohitg00/ai-engineering-from-scratch",
@@ -1089,8 +1089,8 @@
       "description": "18 Lessons to Get Started Building AI Agents",
       "language": "Jupyter Notebook",
       "license": "MIT",
-      "stars": 83345,
-      "forks": 27298,
+      "stars": 83346,
+      "forks": 27300,
       "open_issues": 0,
       "created_at": "2024-11-28T10:42:52Z",
       "pushed_at": "2026-12-13T01:00:35Z"
@@ -1101,11 +1101,11 @@
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [\u0259\u2018fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
       "language": "TypeScript",
       "license": "NOASSERTION",
-      "stars": 82996,
+      "stars": 82997,
       "forks": 6131,
       "open_issues": 617,
       "created_at": "2022-07-31T18:45:21Z",
-      "pushed_at": "2026-12-16T21:48:56Z"
+      "pushed_at": "2026-12-16T22:36:56Z"
     },
     {
       "full_name": "cathrynlavery/diagram-design",
@@ -1113,8 +1113,8 @@
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
       "license": "MIT",
-      "stars": 82513,
-      "forks": 5693,
+      "stars": 82517,
+      "forks": 5694,
       "open_issues": 15,
       "created_at": "2026-04-16T18:01:16Z",
       "pushed_at": "2026-12-16T00:51:18Z"
@@ -1125,11 +1125,11 @@
       "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 82177,
+      "stars": 82180,
       "forks": 6515,
-      "open_issues": 125,
+      "open_issues": 127,
       "created_at": "2026-01-07T19:58:51Z",
-      "pushed_at": "2026-12-16T21:53:54Z"
+      "pushed_at": "2026-12-16T22:08:30Z"
     },
     {
       "full_name": "netdata/netdata",
@@ -1161,7 +1161,7 @@
       "description": "Bash is all you need -  A nano claude code\u2013like \u300cagent harness\u300d, built from 0 to 1",
       "language": "Python",
       "license": "MIT",
-      "stars": 81749,
+      "stars": 81750,
       "forks": 12990,
       "open_issues": 67,
       "created_at": "2025-06-29T15:34:15Z",
@@ -1173,8 +1173,8 @@
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "language": "Python",
       "license": "MIT",
-      "stars": 81474,
-      "forks": 6483,
+      "stars": 81480,
+      "forks": 6484,
       "open_issues": 2,
       "created_at": "2026-01-18T05:30:15Z",
       "pushed_at": "2026-12-13T07:49:04Z"
@@ -1185,7 +1185,7 @@
       "description": "\ud83d\udc19 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
       "language": "MDX",
       "license": "MIT",
-      "stars": 80854,
+      "stars": 80855,
       "forks": 8834,
       "open_issues": 193,
       "created_at": "2022-12-16T16:04:50Z",
@@ -1197,7 +1197,7 @@
       "description": "Open-source AI penetration testing tool to find and fix your app\u2019s vulnerabilities.",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 80734,
+      "stars": 80739,
       "forks": 9443,
       "open_issues": 293,
       "created_at": "2025-08-05T21:28:30Z",
@@ -1209,8 +1209,8 @@
       "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
       "language": "Python",
       "license": "NOASSERTION",
-      "stars": 80669,
-      "forks": 12510,
+      "stars": 80672,
+      "forks": 12512,
       "open_issues": 382,
       "created_at": "2026-01-28T19:02:30Z",
       "pushed_at": "2026-12-16T19:36:08Z"
@@ -1223,9 +1223,9 @@
       "license": "MIT",
       "stars": 78385,
       "forks": 13270,
-      "open_issues": 85,
+      "open_issues": 86,
       "created_at": "2022-03-11T02:08:53Z",
-      "pushed_at": "2026-12-16T20:44:08Z"
+      "pushed_at": "2026-12-16T22:13:06Z"
     },
     {
       "full_name": "ZhuLinsen/daily_stock_analysis",
@@ -1233,8 +1233,8 @@
       "description": "LLM \u9a71\u52a8\u7684\u591a\u5e02\u573a\u80a1\u7968\u667a\u80fd\u5206\u6790\u7cfb\u7edf\uff1a\u591a\u6e90\u884c\u60c5\u3001\u5b9e\u65f6\u65b0\u95fb\u3001\u51b3\u7b56\u770b\u677f\u4e0e\u81ea\u52a8\u63a8\u9001\uff0c\u652f\u6301\u96f6\u6210\u672c\u5b9a\u65f6\u8fd0\u884c\u3002  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "language": "Python",
       "license": "MIT",
-      "stars": 77424,
-      "forks": 60061,
+      "stars": 77425,
+      "forks": 60062,
       "open_issues": 29,
       "created_at": "2026-01-10T06:43:20Z",
       "pushed_at": "2026-12-16T15:20:37Z"
@@ -1257,8 +1257,8 @@
       "description": "Spec-driven development (SDD) for AI coding assistants.",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 77230,
-      "forks": 5287,
+      "stars": 77233,
+      "forks": 5286,
       "open_issues": 181,
       "created_at": "2025-08-05T10:37:45Z",
       "pushed_at": "2026-12-16T17:05:42Z"
@@ -1269,7 +1269,7 @@
       "description": "\ud83e\udde0 \u4e24\u5c0f\u65f6\u4ece 0 \u8bad\u51fa\u4f60\u7684 64M \u5927\u6a21\u578b\u3002Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 77218,
+      "stars": 77219,
       "forks": 10069,
       "open_issues": 35,
       "created_at": "2024-07-27T04:34:12Z",
@@ -1293,7 +1293,7 @@
       "description": "Open Data Platform for analysts, quants and AI agents.",
       "language": "Python",
       "license": "NOASSERTION",
-      "stars": 76405,
+      "stars": 76406,
       "forks": 8008,
       "open_issues": 59,
       "created_at": "2020-12-20T10:46:38Z",
@@ -1305,8 +1305,8 @@
       "description": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
       "language": "Python",
       "license": "MIT",
-      "stars": 76305,
-      "forks": 24069,
+      "stars": 76309,
+      "forks": 24070,
       "open_issues": 5,
       "created_at": "2026-03-18T14:33:04Z",
       "pushed_at": "2026-12-16T05:49:06Z"
@@ -1317,7 +1317,7 @@
       "description": "\ud83d\uddc2 The essential checklist for modern web development, for humans and AI agents",
       "language": "MDX",
       "license": "MIT",
-      "stars": 75034,
+      "stars": 75033,
       "forks": 6769,
       "open_issues": 7,
       "created_at": "2017-10-16T10:12:36Z",
@@ -1329,7 +1329,7 @@
       "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
       "language": "JavaScript",
       "license": "CC0-1.0",
-      "stars": 74772,
+      "stars": 74774,
       "forks": 12205,
       "open_issues": 4,
       "created_at": "2025-05-03T02:43:56Z",
@@ -1341,9 +1341,9 @@
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
       "license": "MIT",
-      "stars": 74018,
+      "stars": 74025,
       "forks": 9165,
-      "open_issues": 177,
+      "open_issues": 178,
       "created_at": "2025-10-30T11:49:48Z",
       "pushed_at": "2026-12-16T18:01:54Z"
     },
@@ -1366,7 +1366,7 @@
       "language": "TypeScript",
       "license": "Apache-2.0",
       "stars": 72217,
-      "forks": 8126,
+      "forks": 8127,
       "open_issues": 938,
       "created_at": "2024-07-06T07:28:10Z",
       "pushed_at": "2026-12-16T20:55:43Z"
@@ -1377,7 +1377,7 @@
       "description": "\u4e3aGPT/GLM\u7b49LLM\u5927\u8bed\u8a00\u6a21\u578b\u63d0\u4f9b\u5b9e\u7528\u5316\u4ea4\u4e92\u63a5\u53e3\uff0c\u7279\u522b\u4f18\u5316\u8bba\u6587\u9605\u8bfb/\u6da6\u8272/\u5199\u4f5c\u4f53\u9a8c\uff0c\u6a21\u5757\u5316\u8bbe\u8ba1\uff0c\u652f\u6301\u81ea\u5b9a\u4e49\u5feb\u6377\u6309\u94ae&\u51fd\u6570\u63d2\u4ef6\uff0c\u652f\u6301Python\u548cC++\u7b49\u9879\u76ee\u5256\u6790&\u81ea\u8bd1\u89e3\u529f\u80fd\uff0cPDF/LaTex\u8bba\u6587\u7ffb\u8bd1&\u603b\u7ed3\u529f\u80fd\uff0c\u652f\u6301\u5e76\u884c\u95ee\u8be2\u591a\u79cdLLM\u6a21\u578b\uff0c\u652f\u6301chatglm3\u7b49\u672c\u5730\u6a21\u578b\u3002\u63a5\u5165\u901a\u4e49\u5343\u95ee, deepseekcoder, \u8baf\u98de\u661f\u706b, \u6587\u5fc3\u4e00\u8a00, llama2, rwkv, claude2, moss\u7b49\u3002",
       "language": "Python",
       "license": "GPL-3.0",
-      "stars": 71790,
+      "stars": 71789,
       "forks": 8263,
       "open_issues": 298,
       "created_at": "2023-03-20T09:05:13Z",
@@ -1389,7 +1389,7 @@
       "description": "\ud83c\udf1f The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
       "language": "Python",
       "license": "MIT",
-      "stars": 71776,
+      "stars": 71775,
       "forks": 9165,
       "open_issues": 17,
       "created_at": "2023-06-30T09:04:55Z",
@@ -1401,11 +1401,11 @@
       "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
       "language": "TypeScript",
       "license": "NOASSERTION",
-      "stars": 71543,
+      "stars": 71544,
       "forks": 5870,
-      "open_issues": 1915,
+      "open_issues": 1913,
       "created_at": "2025-12-03T01:40:05Z",
-      "pushed_at": "2026-12-16T21:42:43Z"
+      "pushed_at": "2026-12-16T22:49:12Z"
     },
     {
       "full_name": "shanraisshan/claude-code-best-practice",
@@ -1413,8 +1413,8 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
       "license": "MIT",
-      "stars": 71188,
-      "forks": 7015,
+      "stars": 71213,
+      "forks": 7018,
       "open_issues": 9,
       "created_at": "2025-10-31T14:15:28Z",
       "pushed_at": "2026-12-16T06:33:30Z"
@@ -1425,7 +1425,7 @@
       "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
       "language": "CSS",
       "license": "MIT",
-      "stars": 70824,
+      "stars": 70831,
       "forks": 4046,
       "open_issues": 36,
       "created_at": "2026-04-27T20:47:10Z",
@@ -1439,7 +1439,7 @@
       "license": "Apache-2.0",
       "stars": 70591,
       "forks": 8449,
-      "open_issues": 648,
+      "open_issues": 649,
       "created_at": "2023-06-20T08:58:36Z",
       "pushed_at": "2026-12-16T11:30:24Z"
     },
@@ -1461,8 +1461,8 @@
       "description": "A coding agent for open models like Kimi K3.1 and GLM 5.3",
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 69090,
-      "forks": 5951,
+      "stars": 69088,
+      "forks": 5952,
       "open_issues": 31,
       "created_at": "2023-07-14T07:10:44Z",
       "pushed_at": "2026-12-14T07:46:15Z"
@@ -1485,8 +1485,8 @@
       "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 67843,
-      "forks": 8198,
+      "stars": 67844,
+      "forks": 8199,
       "open_issues": 212,
       "created_at": "2025-12-28T15:35:54Z",
       "pushed_at": "2026-12-16T15:29:45Z"
@@ -1497,7 +1497,7 @@
       "description": "The official gpt4free repository | various collection of powerful language models | opus 4.6 gpt 5.3 kimi 2.5 deepseek v3.2 gemini 3",
       "language": "Python",
       "license": "GPL-3.0",
-      "stars": 67219,
+      "stars": 67217,
       "forks": 13408,
       "open_issues": 3,
       "created_at": "2023-03-29T17:00:43Z",
@@ -1509,7 +1509,7 @@
       "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
       "language": "Python",
       "license": "MIT",
-      "stars": 66764,
+      "stars": 66768,
       "forks": 3942,
       "open_issues": 21,
       "created_at": "2026-05-13T20:42:06Z",
@@ -1521,8 +1521,8 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 66733,
-      "forks": 9977,
+      "stars": 66738,
+      "forks": 9978,
       "open_issues": 19,
       "created_at": "2026-01-15T19:45:23Z",
       "pushed_at": "2026-12-16T00:16:16Z"
@@ -1533,7 +1533,7 @@
       "description": "Context7 Platform -- Up-to-date docs for AI agents",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 66511,
+      "stars": 66515,
       "forks": 3383,
       "open_issues": 17,
       "created_at": "2025-03-26T23:40:39Z",
@@ -1557,8 +1557,8 @@
       "description": "Skills for Designers and Engineers.",
       "language": "Markdown",
       "license": "MIT",
-      "stars": 66058,
-      "forks": 4008,
+      "stars": 66068,
+      "forks": 4010,
       "open_issues": 6,
       "created_at": "2026-03-16T13:52:31Z",
       "pushed_at": "2026-12-16T18:13:35Z"
@@ -1571,7 +1571,7 @@
       "license": "NOASSERTION",
       "stars": 65749,
       "forks": 5156,
-      "open_issues": 135,
+      "open_issues": 137,
       "created_at": "2017-10-29T18:51:48Z",
       "pushed_at": "2026-12-16T05:14:51Z"
     },
@@ -1582,10 +1582,10 @@
       "language": "Python",
       "license": "NOASSERTION",
       "stars": 65157,
-      "forks": 14145,
-      "open_issues": 1353,
+      "forks": 14146,
+      "open_issues": 1351,
       "created_at": "2023-07-27T00:09:52Z",
-      "pushed_at": "2026-12-16T21:59:13Z"
+      "pushed_at": "2026-12-16T22:51:35Z"
     },
     {
       "full_name": "Gathin23/cleanyourtv",
@@ -1593,7 +1593,7 @@
       "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
       "language": "Python",
       "license": "NOASSERTION",
-      "stars": 65129,
+      "stars": 65131,
       "forks": 8659,
       "open_issues": 60,
       "created_at": "2026-10-17T08:12:35Z",
@@ -1617,7 +1617,7 @@
       "description": "\u2b50AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.\ud83c\udfaf \u544a\u522b\u4fe1\u606f\u8fc7\u8f7d\uff0c\u4f60\u7684 AI     \u8206\u60c5\u76d1\u63a7\u52a9\u624b\u4e0e\u70ed\u70b9\u7b5b\u9009\u5de5\u5177\uff01\u805a\u5408\u591a\u5e73\u53f0\u70ed\u70b9 + RSS \u8ba2\u9605 + \u5b9a\u65f6\u8054\u7f51\u641c\u7d22\uff0c\u652f\u6301\u5173\u952e\u8bcd\u4e0e AI \u667a\u80fd\u7b5b\u9009\u3002AI \u7ffb\u8bd1 + AI \u5206\u6790\u7b80\u62a5\u76f4\u63a8\u624b\u673a\uff0c\u652f\u6301\u63a5\u5165 MCP     \u67b6\u6784\uff0c\u8d4b\u80fd AI \u81ea\u7136\u8bed\u8a00\u5bf9\u8bdd\u5206\u6790\u3001\u5b9e\u65f6\u68c0\u7d22\u3001\u60c5\u611f\u6d1e\u5bdf\u4e0e\u8d8b\u52bf\u9884\u6d4b\u3002\u652f\u6301 Docker\uff0c\u6570\u636e\u672c\u5730/\u4e91\u7aef\u81ea\u6301\u3002\u96c6\u6210\u5fae\u4fe1/\u98de\u4e66/\u9489\u9489/Telegram/\u90ae\u4ef6/ntfy/Bark/Slack     \u7b49\u6e20\u9053\u667a\u80fd\u63a8\u9001\u3002",
       "language": "TypeScript",
       "license": "GPL-3.0",
-      "stars": 64437,
+      "stars": 64438,
       "forks": 24992,
       "open_issues": 33,
       "created_at": "2025-04-28T11:42:16Z",
@@ -1641,7 +1641,7 @@
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
       "license": "BSD-3-Clause",
-      "stars": 63805,
+      "stars": 63807,
       "forks": 5037,
       "open_issues": 0,
       "created_at": "2025-09-11T10:39:55Z",
@@ -1653,8 +1653,8 @@
       "description": "The open-source AI voice studio. Clone, dictate, create.",
       "language": "Python",
       "license": "MIT",
-      "stars": 63027,
-      "forks": 8011,
+      "stars": 63030,
+      "forks": 8012,
       "open_issues": 412,
       "created_at": "2026-01-25T12:27:03Z",
       "pushed_at": "2026-12-16T05:30:15Z"
@@ -1737,7 +1737,7 @@
       "description": "Academic Research Skills for Claude Code: research \u2192 write \u2192 review \u2192 revise \u2192 finalize",
       "language": "Python",
       "license": "NOASSERTION",
-      "stars": 60954,
+      "stars": 60958,
       "forks": 4622,
       "open_issues": 53,
       "created_at": "2026-02-26T06:31:01Z",
@@ -1749,8 +1749,8 @@
       "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
       "language": "Go",
       "license": "MIT",
-      "stars": 60792,
-      "forks": 9311,
+      "stars": 60793,
+      "forks": 9310,
       "open_issues": 48,
       "created_at": "2025-07-01T19:43:27Z",
       "pushed_at": "2026-12-16T18:35:38Z"
@@ -1761,7 +1761,7 @@
       "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
       "language": "Python",
       "license": "MIT",
-      "stars": 60749,
+      "stars": 60751,
       "forks": 5283,
       "open_issues": 17,
       "created_at": "2025-10-19T20:54:15Z",
@@ -1773,7 +1773,7 @@
       "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "language": "Go",
       "license": "NOASSERTION",
-      "stars": 60678,
+      "stars": 60677,
       "forks": 7981,
       "open_issues": 1261,
       "created_at": "2026-01-13T17:59:46Z",
@@ -1785,7 +1785,7 @@
       "description": "A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.",
       "language": "Rust",
       "license": "NOASSERTION",
-      "stars": 60233,
+      "stars": 60232,
       "forks": 2822,
       "open_issues": 268,
       "created_at": "2018-04-23T11:45:28Z",
@@ -1797,9 +1797,9 @@
       "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
       "language": "Python",
       "license": "NOASSERTION",
-      "stars": 60157,
+      "stars": 60160,
       "forks": 5096,
-      "open_issues": 1634,
+      "open_issues": 1635,
       "created_at": "2025-04-19T20:55:59Z",
       "pushed_at": "2026-12-16T21:05:55Z"
     },
@@ -1821,8 +1821,8 @@
       "description": "dsh-go \u2014 DeepSeek Harness \u88c5\u8fdb\u53e3\u888b\uff1a\u624b\u673a\u672c\u673a\u8fd0\u884c\uff0c\u4e5f\u80fd\u9065\u63a7\u4f60\u7684\u7535\u8111\u3002",
       "language": "Dart",
       "license": "AGPL-3.0",
-      "stars": 59226,
-      "forks": 2315,
+      "stars": 59249,
+      "forks": 2317,
       "open_issues": 1672,
       "created_at": "2026-10-25T08:09:52Z",
       "pushed_at": "2026-12-16T14:15:51Z"
@@ -1833,7 +1833,7 @@
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
       "license": "MIT",
-      "stars": 59062,
+      "stars": 59064,
       "forks": 4102,
       "open_issues": 0,
       "created_at": "2026-01-02T21:45:11Z",
@@ -1857,7 +1857,7 @@
       "description": "Ultralytics YOLOv5 in PyTorch for object detection, instance segmentation, classification, training, and export.",
       "language": "Python",
       "license": "AGPL-3.0",
-      "stars": 58381,
+      "stars": 58380,
       "forks": 17425,
       "open_issues": 17,
       "created_at": "2020-05-18T03:45:11Z",
@@ -1873,7 +1873,7 @@
       "forks": 6784,
       "open_issues": 453,
       "created_at": "2024-08-23T19:03:36Z",
-      "pushed_at": "2026-12-16T21:28:19Z"
+      "pushed_at": "2026-12-16T22:31:48Z"
     },
     {
       "full_name": "zylon-ai/private-gpt",
@@ -1881,7 +1881,7 @@
       "description": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 57683,
+      "stars": 57682,
       "forks": 7636,
       "open_issues": 2,
       "created_at": "2023-05-02T09:15:31Z",
@@ -1893,11 +1893,11 @@
       "description": "Browser automation CLI for AI agents",
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 56397,
+      "stars": 56398,
       "forks": 3943,
-      "open_issues": 100,
+      "open_issues": 101,
       "created_at": "2026-01-11T05:38:15Z",
-      "pushed_at": "2026-12-16T21:41:42Z"
+      "pushed_at": "2026-12-16T22:50:10Z"
     },
     {
       "full_name": "ggml-org/whisper.cpp",
@@ -1905,8 +1905,8 @@
       "description": "Port of OpenAI's Whisper model in C/C++",
       "language": "C++",
       "license": "MIT",
-      "stars": 56175,
-      "forks": 6420,
+      "stars": 56177,
+      "forks": 6421,
       "open_issues": 193,
       "created_at": "2022-09-25T18:26:37Z",
       "pushed_at": "2026-12-11T11:43:49Z"
@@ -1917,7 +1917,7 @@
       "description": "the runtime your coding agents live on",
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 55658,
+      "stars": 55663,
       "forks": 4479,
       "open_issues": 566,
       "created_at": "2026-03-27T17:54:33Z",
@@ -1943,9 +1943,9 @@
       "license": "AGPL-3.0",
       "stars": 54480,
       "forks": 5398,
-      "open_issues": 2332,
+      "open_issues": 2325,
       "created_at": "2024-05-24T01:56:26Z",
-      "pushed_at": "2026-12-16T21:47:23Z"
+      "pushed_at": "2026-12-16T22:50:57Z"
     },
     {
       "full_name": "VoltAgent/awesome-openclaw-skills",
@@ -1965,7 +1965,7 @@
       "description": "LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE! - AI SYSTEMS TRANSPARENCY FOR ALL! \ud83d\udc50",
       "language": null,
       "license": "AGPL-3.0",
-      "stars": 54103,
+      "stars": 54104,
       "forks": 11243,
       "open_issues": 70,
       "created_at": "2025-03-04T20:03:16Z",
@@ -1989,11 +1989,11 @@
       "description": "LlamaIndex is the document processing platform for AI",
       "language": "Python",
       "license": "MIT",
-      "stars": 53275,
-      "forks": 8825,
+      "stars": 53274,
+      "forks": 8826,
       "open_issues": 517,
       "created_at": "2022-11-02T04:24:54Z",
-      "pushed_at": "2026-12-15T23:17:35Z"
+      "pushed_at": "2026-12-16T22:48:37Z"
     },
     {
       "full_name": "moeru-ai/airi",
@@ -2003,7 +2003,7 @@
       "license": "MIT",
       "stars": 52397,
       "forks": 5300,
-      "open_issues": 134,
+      "open_issues": 132,
       "created_at": "2024-12-01T16:33:36Z",
       "pushed_at": "2026-12-16T19:42:11Z"
     },
@@ -2025,11 +2025,11 @@
       "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "license": "MIT",
-      "stars": 51613,
+      "stars": 51614,
       "forks": 7523,
       "open_issues": 0,
       "created_at": "2026-01-14T17:48:09Z",
-      "pushed_at": "2026-12-16T21:23:22Z"
+      "pushed_at": "2026-12-16T22:17:07Z"
     },
     {
       "full_name": "mudler/LocalAI",
@@ -2037,11 +2037,11 @@
       "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
       "language": "Go",
       "license": "MIT",
-      "stars": 50911,
+      "stars": 50910,
       "forks": 4705,
       "open_issues": 102,
       "created_at": "2023-03-18T22:58:02Z",
-      "pushed_at": "2026-12-16T21:49:04Z"
+      "pushed_at": "2026-12-16T22:42:54Z"
     },
     {
       "full_name": "HKUDS/nanobot",
@@ -2075,7 +2075,7 @@
       "license": "AGPL-3.0",
       "stars": 50684,
       "forks": 7566,
-      "open_issues": 4447,
+      "open_issues": 4448,
       "created_at": "2016-02-22T15:01:25Z",
       "pushed_at": "2026-12-16T15:59:45Z"
     },
@@ -2085,7 +2085,7 @@
       "description": "aider is AI pair programming in your terminal",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 50490,
+      "stars": 50489,
       "forks": 5186,
       "open_issues": 1447,
       "created_at": "2023-05-09T18:57:49Z",
@@ -2097,7 +2097,7 @@
       "description": "Learn how to develop, deploy and iterate on production-grade ML applications.",
       "language": "Jupyter Notebook",
       "license": "MIT",
-      "stars": 50440,
+      "stars": 50438,
       "forks": 7852,
       "open_issues": 18,
       "created_at": "2018-11-05T03:44:27Z",
@@ -2121,7 +2121,7 @@
       "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 50022,
+      "stars": 50030,
       "forks": 5323,
       "open_issues": 1145,
       "created_at": "2025-11-20T18:36:20Z",
@@ -2137,7 +2137,7 @@
       "forks": 4656,
       "open_issues": 7070,
       "created_at": "2026-09-23T16:22:35Z",
-      "pushed_at": "2026-12-16T21:45:54Z"
+      "pushed_at": "2026-12-16T22:11:11Z"
     },
     {
       "full_name": "paperless-ngx/paperless-ngx",
@@ -2169,7 +2169,7 @@
       "description": "\u4e00\u6b3e\u514d\u8d39\u5f00\u6e90\u7684 AI \u4f4e\u4ee3\u7801\u5e73\u53f0\uff0c\u4e5f\u662f AI \u65f6\u4ee3\u6784\u5efa\u590d\u6742\u4e1a\u52a1\u7cfb\u7edf\u7684\u5f00\u6e90\u57fa\u5ea7\uff01\u6743\u9650\u3001\u591a\u79df\u6237\u3001\u5de5\u4f5c\u6d41\u3001\u62a5\u8868\u3001\u5927\u5c4f\u3001AI \u77e5\u8bc6\u5e93\u7b49\u901a\u7528\u80fd\u529b\u5f00\u7bb1\u5373\u7528\uff0cAI \u53ea\u9700\u751f\u6210\u4e1a\u52a1\u5dee\u5f02\u90e8\u5206\u3002AI Skills \u4e00\u53e5\u8bdd\u751f\u6210\u5b8c\u6574\u7cfb\u7edf\u2014\u2014\u5efa\u8868\u3001\u524d\u540e\u7aef\u4ee3\u7801\u3001\u83dc\u5355\u6743\u9650\u3001BPM \u6d41\u7a0b\u3001\u8868\u5355\u3001\u62a5\u8868\u3001\u5927\u5c4f\u5168\u81ea\u52a8\u3002\u5185\u7f6e AI \u5e94\u7528\u5e73\u53f0\uff08\u804a\u5929\u3001\u77e5\u8bc6\u5e93\u3001\u6d41\u7a0b\u7f16\u6392\u3001MCP\uff09\uff0c\u517c\u5bb9\u4e3b\u6d41\u5927\u6a21\u578b",
       "language": "Java",
       "license": "Apache-2.0",
-      "stars": 48811,
+      "stars": 48812,
       "forks": 16220,
       "open_issues": 16,
       "created_at": "2018-11-26T10:40:00Z",
@@ -2205,11 +2205,11 @@
       "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 48284,
+      "stars": 48285,
       "forks": 9969,
-      "open_issues": 592,
+      "open_issues": 593,
       "created_at": "2023-02-12T01:06:52Z",
-      "pushed_at": "2026-12-16T21:51:26Z"
+      "pushed_at": "2026-12-16T22:52:05Z"
     },
     {
       "full_name": "gogs/gogs",
@@ -2219,7 +2219,7 @@
       "license": "MIT",
       "stars": 48049,
       "forks": 5076,
-      "open_issues": 667,
+      "open_issues": 668,
       "created_at": "2014-02-12T01:57:08Z",
       "pushed_at": "2026-12-15T14:10:02Z"
     },
@@ -2229,7 +2229,7 @@
       "description": "A visual, example-driven guide to Claude Code \u2014 from basic concepts to advanced agents, with copy-paste templates that bring immediate value.",
       "language": "Python",
       "license": "MIT",
-      "stars": 48043,
+      "stars": 48042,
       "forks": 5810,
       "open_issues": 32,
       "created_at": "2025-11-07T22:59:34Z",
@@ -2241,7 +2241,7 @@
       "description": "\u514d\u8d39\u5927\u6a21\u578bAPI\uff0c\u652f\u6301\u514d\u8d39\u8c03\u7528GPT\u3001DeepSeek\u7b49\u4e3b\u6d41\u6a21\u578b\uff0c\u514d\u8d39\u989d\u5ea610000\u70b9\uff0c\u6bcf\u65e5\u5237\u65b0\uff01\u53e6\u4ed8\u8d39\u4ef7\u683c\u6700\u4f4e\u5b98\u65b91-2\u6298\uff01",
       "language": null,
       "license": "MIT",
-      "stars": 47754,
+      "stars": 47755,
       "forks": 2784,
       "open_issues": 2,
       "created_at": "2023-04-23T12:42:08Z",
@@ -2265,8 +2265,8 @@
       "description": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together \u5f00\u6e90\u3001\u9690\u79c1\u4f18\u5148\u3001\u81ea\u6258\u7ba1\u7684\u77e5\u8bc6\u5de5\u4f5c\u7a7a\u95f4\uff0c\u8ba9\u4eba\u4e0e\u667a\u80fd\u4f53\u5728\u6b64\u534f\u4f5c",
       "language": "TypeScript",
       "license": "AGPL-3.0",
-      "stars": 47723,
-      "forks": 3164,
+      "stars": 47724,
+      "forks": 3165,
       "open_issues": 7,
       "created_at": "2020-08-30T09:21:35Z",
       "pushed_at": "2026-12-16T17:03:23Z"
@@ -2289,8 +2289,8 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "license": "AGPL-3.0",
-      "stars": 47394,
-      "forks": 9984,
+      "stars": 47410,
+      "forks": 9989,
       "open_issues": 40,
       "created_at": "2025-09-21T05:46:16Z",
       "pushed_at": "2026-11-28T10:32:25Z"
@@ -2301,7 +2301,7 @@
       "description": "An open source, self-hosted implementation of the Tailscale control server",
       "language": "Go",
       "license": "BSD-3-Clause",
-      "stars": 46941,
+      "stars": 46942,
       "forks": 2696,
       "open_issues": 47,
       "created_at": "2020-06-21T09:21:05Z",
@@ -2313,7 +2313,7 @@
       "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
       "language": "Go",
       "license": "Apache-2.0",
-      "stars": 46889,
+      "stars": 46890,
       "forks": 4376,
       "open_issues": 1147,
       "created_at": "2019-09-16T06:43:43Z",
@@ -2329,7 +2329,7 @@
       "forks": 4481,
       "open_issues": 1009,
       "created_at": "2019-08-24T00:14:52Z",
-      "pushed_at": "2026-12-16T21:53:29Z"
+      "pushed_at": "2026-12-16T22:26:44Z"
     },
     {
       "full_name": "janhq/jan",
@@ -2337,7 +2337,7 @@
       "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
       "language": "Rust",
       "license": "NOASSERTION",
-      "stars": 46692,
+      "stars": 46691,
       "forks": 3358,
       "open_issues": 407,
       "created_at": "2023-08-17T02:17:10Z",
@@ -2349,7 +2349,7 @@
       "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 46663,
+      "stars": 46664,
       "forks": 5039,
       "open_issues": 27,
       "created_at": "2020-03-25T14:08:22Z",
@@ -2373,11 +2373,11 @@
       "description": "Self-hosted game stream host for Moonlight.",
       "language": "C++",
       "license": "GPL-3.0",
-      "stars": 44981,
+      "stars": 44983,
       "forks": 2582,
       "open_issues": 103,
       "created_at": "2021-12-15T23:38:57Z",
-      "pushed_at": "2026-12-16T22:00:40Z"
+      "pushed_at": "2026-12-16T22:49:33Z"
     },
     {
       "full_name": "ray-project/ray",
@@ -2389,7 +2389,7 @@
       "forks": 8403,
       "open_issues": 2916,
       "created_at": "2016-10-25T19:38:30Z",
-      "pushed_at": "2026-12-16T21:47:54Z"
+      "pushed_at": "2026-12-16T22:10:28Z"
     },
     {
       "full_name": "Kong/kong",
@@ -2409,7 +2409,7 @@
       "description": "AirLLM 2.8T LLM inference with single 4GB GPU",
       "language": "Jupyter Notebook",
       "license": "Apache-2.0",
-      "stars": 44418,
+      "stars": 44419,
       "forks": 4602,
       "open_issues": 112,
       "created_at": "2023-06-12T16:28:41Z",
@@ -2421,11 +2421,11 @@
       "description": "\ud83c\udf10 The Internet Computer! Free, Open-Source, and Self-Hostable.",
       "language": "TypeScript",
       "license": "AGPL-3.0",
-      "stars": 44390,
+      "stars": 44391,
       "forks": 4171,
       "open_issues": 12,
       "created_at": "2024-03-03T01:44:32Z",
-      "pushed_at": "2026-12-16T21:54:56Z"
+      "pushed_at": "2026-12-16T22:47:27Z"
     },
     {
       "full_name": "BaaRai/ARTEX",
@@ -2433,11 +2433,11 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "license": "AGPL-3.0",
-      "stars": 43958,
-      "forks": 15816,
-      "open_issues": 95,
+      "stars": 43995,
+      "forks": 15830,
+      "open_issues": 88,
       "created_at": "2026-10-08T21:14:39Z",
-      "pushed_at": "2026-12-16T21:47:26Z"
+      "pushed_at": "2026-12-16T22:40:58Z"
     },
     {
       "full_name": "vercel-labs/skills",
@@ -2445,7 +2445,7 @@
       "description": "The open agent skills tool - npx skills",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 43933,
+      "stars": 43936,
       "forks": 3950,
       "open_issues": 692,
       "created_at": "2026-01-14T21:31:18Z",
@@ -2457,8 +2457,8 @@
       "description": "\ud83d\udce8 The ultimate agentic social media scheduling tool \ud83e\udd16",
       "language": "TypeScript",
       "license": "AGPL-3.0",
-      "stars": 43910,
-      "forks": 8516,
+      "stars": 43913,
+      "forks": 8517,
       "open_issues": 162,
       "created_at": "2023-07-08T17:24:22Z",
       "pushed_at": "2026-12-16T03:40:47Z"
@@ -2469,7 +2469,7 @@
       "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
       "language": "Python",
       "license": "MIT",
-      "stars": 43833,
+      "stars": 43839,
       "forks": 4641,
       "open_issues": 6,
       "created_at": "2025-07-24T23:28:14Z",
@@ -2493,7 +2493,7 @@
       "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
       "language": "Python",
       "license": "AGPL-3.0",
-      "stars": 43747,
+      "stars": 43748,
       "forks": 3705,
       "open_issues": 587,
       "created_at": "2026-01-05T07:11:17Z",
@@ -2505,11 +2505,11 @@
       "description": "The proactive agent platform",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 43526,
+      "stars": 43525,
       "forks": 6463,
       "open_issues": 1136,
       "created_at": "2022-05-04T15:23:02Z",
-      "pushed_at": "2026-12-16T21:56:42Z"
+      "pushed_at": "2026-12-16T22:53:11Z"
     },
     {
       "full_name": "deepspeedai/DeepSpeed",
@@ -2521,7 +2521,7 @@
       "forks": 5129,
       "open_issues": 1247,
       "created_at": "2020-01-23T18:35:18Z",
-      "pushed_at": "2026-12-16T21:40:15Z"
+      "pushed_at": "2026-12-16T22:43:49Z"
     },
     {
       "full_name": "Donchitos/Claude-Code-Game-Studios",
@@ -2530,7 +2530,7 @@
       "language": "Shell",
       "license": "MIT",
       "stars": 43443,
-      "forks": 5745,
+      "forks": 5746,
       "open_issues": 54,
       "created_at": "2026-02-12T05:21:38Z",
       "pushed_at": "2026-11-09T23:33:14Z"
@@ -2565,7 +2565,7 @@
       "description": "\u5fae\u8206\uff1a\u4eba\u4eba\u53ef\u7528\u7684\u591aAgent\u8206\u60c5\u5206\u6790\u52a9\u624b\uff0c\u6253\u7834\u4fe1\u606f\u8327\u623f\uff0c\u8fd8\u539f\u8206\u60c5\u539f\u8c8c\uff0c\u9884\u6d4b\u672a\u6765\u8d70\u5411\uff0c\u8f85\u52a9\u51b3\u7b56\uff01\u4ece0\u5b9e\u73b0\uff0c\u4e0d\u4f9d\u8d56\u4efb\u4f55\u6846\u67b6\u3002",
       "language": "Python",
       "license": null,
-      "stars": 42904,
+      "stars": 42905,
       "forks": 7662,
       "open_issues": 0,
       "created_at": "2024-07-01T13:11:38Z",
@@ -2613,9 +2613,9 @@
       "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 42182,
+      "stars": 42183,
       "forks": 5594,
-      "open_issues": 57,
+      "open_issues": 58,
       "created_at": "2025-06-11T16:57:39Z",
       "pushed_at": "2026-12-16T20:43:00Z"
     },
@@ -2625,11 +2625,23 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "license": "NOASSERTION",
-      "stars": 41731,
-      "forks": 2771,
+      "stars": 41743,
+      "forks": 2772,
       "open_issues": 23,
       "created_at": "2026-02-23T05:56:28Z",
       "pushed_at": "2026-12-16T13:05:44Z"
+    },
+    {
+      "full_name": "h4ckf0r0day/obscura",
+      "url": "https://github.com/h4ckf0r0day/obscura",
+      "description": "The headless browser for AI agents and web scraping",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "stars": 41593,
+      "forks": 3386,
+      "open_issues": 194,
+      "created_at": "2026-04-13T10:31:41Z",
+      "pushed_at": "2026-12-16T21:36:42Z"
     },
     {
       "full_name": "outline/outline",
@@ -2644,24 +2656,12 @@
       "pushed_at": "2026-12-16T19:22:56Z"
     },
     {
-      "full_name": "h4ckf0r0day/obscura",
-      "url": "https://github.com/h4ckf0r0day/obscura",
-      "description": "The headless browser for AI agents and web scraping",
-      "language": "Rust",
-      "license": "Apache-2.0",
-      "stars": 41591,
-      "forks": 3385,
-      "open_issues": 194,
-      "created_at": "2026-04-13T10:31:41Z",
-      "pushed_at": "2026-12-16T21:36:42Z"
-    },
-    {
       "full_name": "hpcaitech/ColossalAI",
       "url": "https://github.com/hpcaitech/ColossalAI",
       "description": "Making large AI models cheaper, faster and more accessible",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 41425,
+      "stars": 41426,
       "forks": 4488,
       "open_issues": 289,
       "created_at": "2021-10-28T16:19:44Z",
@@ -2673,7 +2673,7 @@
       "description": "Teams-first Multi-agent orchestration for Claude Code",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 41377,
+      "stars": 41380,
       "forks": 3685,
       "open_issues": 11,
       "created_at": "2026-01-09T03:36:29Z",
@@ -2698,7 +2698,7 @@
       "language": "Python",
       "license": "MIT",
       "stars": 41347,
-      "forks": 3549,
+      "forks": 3550,
       "open_issues": 60,
       "created_at": "2025-04-01T10:53:54Z",
       "pushed_at": "2026-12-16T18:51:04Z"
@@ -2709,8 +2709,8 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "license": "MIT",
-      "stars": 41337,
-      "forks": 2975,
+      "stars": 41343,
+      "forks": 2976,
       "open_issues": 43,
       "created_at": "2026-02-15T16:11:31Z",
       "pushed_at": "2026-12-16T19:39:33Z"
@@ -2721,7 +2721,7 @@
       "description": "Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.",
       "language": "Rust",
       "license": "MIT",
-      "stars": 41272,
+      "stars": 41273,
       "forks": 3592,
       "open_issues": 70,
       "created_at": "2026-01-19T18:21:01Z",
@@ -2733,11 +2733,11 @@
       "description": "\u2325 Coding agent with the IDE wired in. Built by Stencil Labs.",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 41268,
-      "forks": 4919,
-      "open_issues": 566,
+      "stars": 41272,
+      "forks": 4921,
+      "open_issues": 568,
       "created_at": "2025-12-31T14:01:28Z",
-      "pushed_at": "2026-12-16T20:39:19Z"
+      "pushed_at": "2026-12-16T22:23:21Z"
     },
     {
       "full_name": "JCodesMore/ai-website-cloner-template",
@@ -2745,7 +2745,7 @@
       "description": "Clone any website with one command using AI coding agents",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 41205,
+      "stars": 41209,
       "forks": 6067,
       "open_issues": 4,
       "created_at": "2026-03-13T11:14:39Z",
@@ -2757,7 +2757,7 @@
       "description": "[EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation",
       "language": "Python",
       "license": "MIT",
-      "stars": 41202,
+      "stars": 41204,
       "forks": 5919,
       "open_issues": 200,
       "created_at": "2024-10-02T11:57:54Z",
@@ -2769,7 +2769,7 @@
       "description": "Playwright MCP server",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 41136,
+      "stars": 41137,
       "forks": 3625,
       "open_issues": 3,
       "created_at": "2025-03-21T17:48:36Z",
@@ -2805,7 +2805,7 @@
       "description": "\u4f60\u60f3\u84b8\u998f\u7684\u4e0b\u4e00\u4e2a\u5458\u5de5\uff0c\u4f55\u5fc5\u662f\u540c\u4e8b\u3002\u84b8\u998f\u4efb\u4f55\u4eba\u7684\u601d\u7ef4\u65b9\u5f0f\u2014\u2014\u5fc3\u667a\u6a21\u578b\u3001\u51b3\u7b56\u542f\u53d1\u5f0f\u3001\u8868\u8fbeDNA\u3002Distill how anyone thinks.",
       "language": "Python",
       "license": "MIT",
-      "stars": 40598,
+      "stars": 40599,
       "forks": 5110,
       "open_issues": 1,
       "created_at": "2026-04-05T04:33:04Z",
@@ -2817,7 +2817,7 @@
       "description": "The open-source communication infrastructure for agents and products",
       "language": "TypeScript",
       "license": "NOASSERTION",
-      "stars": 40520,
+      "stars": 40519,
       "forks": 4593,
       "open_issues": 62,
       "created_at": "2021-08-26T15:22:44Z",
@@ -2841,7 +2841,7 @@
       "description": "Turn books and documents into structured, on-demand Agent Skills \u2014 ready to study, reference, and apply knowledge across AI agents.",
       "language": "Python",
       "license": "MIT",
-      "stars": 40458,
+      "stars": 40459,
       "forks": 4350,
       "open_issues": 20,
       "created_at": "2026-05-01T02:09:39Z",
@@ -2865,8 +2865,8 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "license": "MIT",
-      "stars": 40129,
-      "forks": 6511,
+      "stars": 40130,
+      "forks": 6510,
       "open_issues": 15,
       "created_at": "2026-04-01T09:52:20Z",
       "pushed_at": "2026-12-16T11:56:25Z"
@@ -2884,6 +2884,18 @@
       "pushed_at": "2026-04-10T16:33:48Z"
     },
     {
+      "full_name": "sgl-project/sglang",
+      "url": "https://github.com/sgl-project/sglang",
+      "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "stars": 39916,
+      "forks": 11642,
+      "open_issues": 1184,
+      "created_at": "2024-01-08T04:15:52Z",
+      "pushed_at": "2026-12-16T22:51:45Z"
+    },
+    {
       "full_name": "mindsdb/mindshub",
       "url": "https://github.com/mindsdb/mindshub",
       "description": "The unified workspace where open-source models get things done for you.",
@@ -2894,18 +2906,6 @@
       "open_issues": 3,
       "created_at": "2018-08-02T17:56:45Z",
       "pushed_at": "2026-11-25T22:13:45Z"
-    },
-    {
-      "full_name": "sgl-project/sglang",
-      "url": "https://github.com/sgl-project/sglang",
-      "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
-      "language": "Python",
-      "license": "Apache-2.0",
-      "stars": 39913,
-      "forks": 11640,
-      "open_issues": 1184,
-      "created_at": "2024-01-08T04:15:52Z",
-      "pushed_at": "2026-12-16T21:55:19Z"
     },
     {
       "full_name": "google/langextract",
@@ -2973,7 +2973,7 @@
       "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
       "language": "Python",
       "license": "GPL-3.0",
-      "stars": 39479,
+      "stars": 39481,
       "forks": 3688,
       "open_issues": 28,
       "created_at": "2025-03-07T09:58:58Z",
@@ -2985,7 +2985,7 @@
       "description": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 39304,
+      "stars": 39305,
       "forks": 4915,
       "open_issues": 125,
       "created_at": "2023-06-19T04:08:31Z",
@@ -2999,7 +2999,7 @@
       "license": "NOASSERTION",
       "stars": 39101,
       "forks": 3274,
-      "open_issues": 438,
+      "open_issues": 439,
       "created_at": "2024-04-19T07:49:30Z",
       "pushed_at": "2026-12-16T21:53:49Z"
     },
@@ -3021,7 +3021,7 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "license": "MIT",
-      "stars": 38964,
+      "stars": 38975,
       "forks": 3632,
       "open_issues": 8,
       "created_at": "2026-05-05T11:22:32Z",
@@ -3045,7 +3045,7 @@
       "description": "The Reliable USB Formatting Utility",
       "language": "C",
       "license": "GPL-3.0",
-      "stars": 38718,
+      "stars": 38717,
       "forks": 3231,
       "open_issues": 10,
       "created_at": "2011-11-19T19:12:05Z",
@@ -3061,7 +3061,7 @@
       "forks": 4484,
       "open_issues": 390,
       "created_at": "2023-05-18T17:47:09Z",
-      "pushed_at": "2026-12-16T21:57:23Z"
+      "pushed_at": "2026-12-16T22:28:32Z"
     },
     {
       "full_name": "glanceapp/glance",
@@ -3093,7 +3093,7 @@
       "description": "Vane is an AI-powered answering engine.",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 38556,
+      "stars": 38557,
       "forks": 4345,
       "open_issues": 250,
       "created_at": "2024-04-09T10:51:32Z",
@@ -3107,7 +3107,7 @@
       "license": "AGPL-3.0",
       "stars": 38456,
       "forks": 2595,
-      "open_issues": 114,
+      "open_issues": 115,
       "created_at": "2021-08-16T01:48:44Z",
       "pushed_at": "2026-08-02T01:55:40Z"
     },
@@ -3117,7 +3117,7 @@
       "description": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 38420,
+      "stars": 38421,
       "forks": 3373,
       "open_issues": 797,
       "created_at": "2026-02-24T03:42:56Z",
@@ -3145,7 +3145,7 @@
       "forks": 6278,
       "open_issues": 147,
       "created_at": "2019-06-13T19:16:41Z",
-      "pushed_at": "2026-12-16T19:44:33Z"
+      "pushed_at": "2026-12-16T22:48:50Z"
     },
     {
       "full_name": "VoltAgent/claude-code-skills",
@@ -3153,7 +3153,7 @@
       "description": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
       "language": null,
       "license": "MIT",
-      "stars": 38154,
+      "stars": 38155,
       "forks": 4500,
       "open_issues": 0,
       "created_at": "2025-10-28T08:55:32Z",
@@ -3177,7 +3177,7 @@
       "description": "\u4e3a DeepSeek Harness (DSH) \u63d2\u4ef6\u751f\u6001\u6253\u9020\u7684\u73b0\u4ee3\u5316\u684c\u9762\u7aef\u89e3\u51b3\u65b9\u6848\u3002\u4e07\u7269\u7686\u300c\u63d2\u4ef6\u300d\uff0c\u684c\u9762\u672c\u8eab\u4e5f\u662f\u300c\u63d2\u4ef6\u300d\u3002",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 37830,
+      "stars": 37829,
       "forks": 1704,
       "open_issues": 298,
       "created_at": "2026-08-13T16:30:50Z",
@@ -3237,7 +3237,7 @@
       "description": "LLM API \u7ba1\u7406 & \u5206\u53d1\u7cfb\u7edf\uff0c\u652f\u6301 OpenAI\u3001Azure\u3001Anthropic Claude\u3001Google Gemini\u3001DeepSeek\u3001\u5b57\u8282\u8c46\u5305\u3001ChatGLM\u3001\u6587\u5fc3\u4e00\u8a00\u3001\u8baf\u98de\u661f\u706b\u3001\u901a\u4e49\u5343\u95ee\u3001360 \u667a\u8111\u3001\u817e\u8baf\u6df7\u5143\u7b49\u4e3b\u6d41\u6a21\u578b\uff0c\u7edf\u4e00 API \u9002\u914d\uff0c\u53ef\u7528\u4e8e key \u7ba1\u7406\u4e0e\u4e8c\u6b21\u5206\u53d1\u3002\u5355\u53ef\u6267\u884c\u6587\u4ef6\uff0c\u63d0\u4f9b Docker \u955c\u50cf\uff0c\u4e00\u952e\u90e8\u7f72\uff0c\u5f00\u7bb1\u5373\u7528\u3002LLM API management & key redistribution system, unifying multiple providers under a single API. Single binary, Docker-ready, with an English UI.",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 37578,
+      "stars": 37580,
       "forks": 6879,
       "open_issues": 941,
       "created_at": "2023-04-22T12:39:24Z",
@@ -3261,7 +3261,7 @@
       "description": "A modular graph-based Retrieval-Augmented Generation (RAG) system",
       "language": "Python",
       "license": "MIT",
-      "stars": 37103,
+      "stars": 37104,
       "forks": 3941,
       "open_issues": 42,
       "created_at": "2024-03-27T17:57:52Z",
@@ -3273,7 +3273,7 @@
       "description": "LLM Frontend for Power Users.",
       "language": "JavaScript",
       "license": "AGPL-3.0",
-      "stars": 36829,
+      "stars": 36830,
       "forks": 6864,
       "open_issues": 367,
       "created_at": "2023-02-09T10:19:24Z",
@@ -3285,7 +3285,7 @@
       "description": "Prompt as Code | GPT Image 2 / 2.5 \u63d0\u793a\u8bcd\u4e0e\u6848\u4f8b\u5e93\uff0c530+ \u4e2a\u6848\u4f8b\u300120+ \u5957\u5de5\u4e1a\u7ea7\u6a21\u677f\u4e0e\u53ef\u590d\u7528 Skills\uff0c\u65b0\u589e 2.5 \u540c\u63d0\u793a\u8bcd\u5bf9\u6bd4\u4e13\u533a\uff0c\u9644\u5b8c\u6574\u63d0\u793a\u8bcd\u4e0e\u751f\u6210\u8bb0\u5f55\uff0c\u6301\u7eed\u66f4\u65b0\u3002",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 36721,
+      "stars": 36722,
       "forks": 3463,
       "open_issues": 11,
       "created_at": "2026-04-25T09:19:13Z",
@@ -3309,7 +3309,7 @@
       "description": "This repository contains the Hugging Face Agents Course. ",
       "language": "MDX",
       "license": "Apache-2.0",
-      "stars": 36587,
+      "stars": 36590,
       "forks": 2638,
       "open_issues": 117,
       "created_at": "2025-01-16T19:50:22Z",
@@ -3321,7 +3321,7 @@
       "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
       "language": "Go",
       "license": "MIT",
-      "stars": 36344,
+      "stars": 36354,
       "forks": 6000,
       "open_issues": 42,
       "created_at": "2025-01-06T22:22:48Z",
@@ -3345,11 +3345,11 @@
       "description": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/",
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 36063,
+      "stars": 36064,
       "forks": 2927,
       "open_issues": 538,
       "created_at": "2020-05-30T21:37:01Z",
-      "pushed_at": "2026-12-16T21:44:34Z"
+      "pushed_at": "2026-12-16T22:49:11Z"
     },
     {
       "full_name": "trycua/cua",
@@ -3357,11 +3357,11 @@
       "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
       "language": "Rust",
       "license": "MIT",
-      "stars": 36042,
+      "stars": 36048,
       "forks": 2714,
       "open_issues": 761,
       "created_at": "2025-01-31T15:02:49Z",
-      "pushed_at": "2026-12-16T21:48:58Z"
+      "pushed_at": "2026-12-16T22:52:45Z"
     },
     {
       "full_name": "vercel-labs/agent-skills",
@@ -3369,7 +3369,7 @@
       "description": "Vercel's official collection of agent skills",
       "language": "JavaScript",
       "license": null,
-      "stars": 36008,
+      "stars": 36010,
       "forks": 3163,
       "open_issues": 84,
       "created_at": "2025-12-08T19:10:06Z",
@@ -3405,8 +3405,8 @@
       "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
       "language": "Python",
       "license": "MIT",
-      "stars": 35059,
-      "forks": 4393,
+      "stars": 35060,
+      "forks": 4394,
       "open_issues": 110,
       "created_at": "2025-07-04T01:26:26Z",
       "pushed_at": "2026-12-16T18:05:53Z"
@@ -3429,7 +3429,7 @@
       "description": "Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up\uff5cStar if you like it!",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 34885,
+      "stars": 34886,
       "forks": 3662,
       "open_issues": 747,
       "created_at": "2025-08-07T10:29:51Z",
@@ -3453,8 +3453,8 @@
       "description": "FinceptTerminal is a modern finance application offering advanced market analytics, investment research, and economic data tools, designed for interactive exploration and data-driven decision-making in a user-friendly environment.",
       "language": "C++",
       "license": "AGPL-3.0",
-      "stars": 34811,
-      "forks": 4977,
+      "stars": 34812,
+      "forks": 4979,
       "open_issues": 11,
       "created_at": "2024-08-29T14:38:08Z",
       "pushed_at": "2026-12-10T08:09:22Z"
@@ -3477,7 +3477,7 @@
       "description": "Create beautiful slides on the web using a coding agent's frontend skills",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 34611,
+      "stars": 34613,
       "forks": 2616,
       "open_issues": 27,
       "created_at": "2026-01-28T00:42:34Z",
@@ -3493,7 +3493,7 @@
       "forks": 2812,
       "open_issues": 286,
       "created_at": "2022-08-05T13:50:00Z",
-      "pushed_at": "2026-12-16T21:57:43Z"
+      "pushed_at": "2026-12-16T22:53:29Z"
     },
     {
       "full_name": "iOfficeAI/OfficeCLI",
@@ -3501,7 +3501,7 @@
       "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
       "language": "C#",
       "license": "Apache-2.0",
-      "stars": 34087,
+      "stars": 34089,
       "forks": 2344,
       "open_issues": 21,
       "created_at": "2026-03-15T07:39:12Z",
@@ -3514,10 +3514,10 @@
       "language": "Python",
       "license": "Apache-2.0",
       "stars": 34045,
-      "forks": 3620,
+      "forks": 3621,
       "open_issues": 193,
       "created_at": "2023-08-16T16:16:33Z",
-      "pushed_at": "2026-12-16T21:58:47Z"
+      "pushed_at": "2026-12-16T22:32:18Z"
     },
     {
       "full_name": "Yeachan-Heo/oh-my-codex",
@@ -3529,7 +3529,7 @@
       "forks": 2549,
       "open_issues": 7,
       "created_at": "2026-02-02T14:21:18Z",
-      "pushed_at": "2026-12-16T21:58:49Z"
+      "pushed_at": "2026-12-16T22:32:29Z"
     },
     {
       "full_name": "TabbyML/tabby",
@@ -3553,7 +3553,7 @@
       "forks": 4824,
       "open_issues": 189,
       "created_at": "2023-04-27T06:04:01Z",
-      "pushed_at": "2026-12-16T21:57:41Z"
+      "pushed_at": "2026-12-16T22:51:54Z"
     },
     {
       "full_name": "zeroclaw-labs/zeroclaw",
@@ -3561,7 +3561,7 @@
       "description": "Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform \u2014 deploy anywhere, swap anything \ud83e\udd80",
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 33798,
+      "stars": 33800,
       "forks": 5093,
       "open_issues": 779,
       "created_at": "2026-02-13T08:56:04Z",
@@ -3574,7 +3574,7 @@
       "language": "Rust",
       "license": "AGPL-3.0",
       "stars": 33745,
-      "forks": 2224,
+      "forks": 2223,
       "open_issues": 21,
       "created_at": "2026-05-06T09:32:49Z",
       "pushed_at": "2026-12-16T21:18:50Z"
@@ -3601,7 +3601,7 @@
       "forks": 13281,
       "open_issues": 185,
       "created_at": "2018-06-15T06:49:27Z",
-      "pushed_at": "2026-12-16T11:06:26Z"
+      "pushed_at": "2026-12-16T22:43:37Z"
     },
     {
       "full_name": "jackwener/OpenCLI",
@@ -3609,7 +3609,7 @@
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "language": "JavaScript",
       "license": "Apache-2.0",
-      "stars": 33544,
+      "stars": 33545,
       "forks": 3278,
       "open_issues": 39,
       "created_at": "2026-03-14T22:10:23Z",
@@ -3633,7 +3633,7 @@
       "description": "Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 33484,
+      "stars": 33485,
       "forks": 6535,
       "open_issues": 1625,
       "created_at": "2026-01-05T02:59:30Z",
@@ -3646,7 +3646,7 @@
       "language": "Go",
       "license": "MIT",
       "stars": 33473,
-      "forks": 4339,
+      "forks": 4340,
       "open_issues": 93,
       "created_at": "2020-08-07T15:37:57Z",
       "pushed_at": "2026-12-16T19:52:16Z"
@@ -3693,7 +3693,7 @@
       "description": "\u300a\u5f00\u6e90\u5927\u6a21\u578b\u98df\u7528\u6307\u5357\u300b\u9488\u5bf9\u4e2d\u56fd\u5b9d\u5b9d\u91cf\u8eab\u6253\u9020\u7684\u57fa\u4e8eLinux\u73af\u5883\u5feb\u901f\u5fae\u8c03\uff08\u5168\u53c2\u6570/Lora\uff09\u3001\u90e8\u7f72\u56fd\u5185\u5916\u5f00\u6e90\u5927\u6a21\u578b\uff08LLM\uff09/\u591a\u6a21\u6001\u5927\u6a21\u578b\uff08MLLM\uff09\u6559\u7a0b",
       "language": "Jupyter Notebook",
       "license": "Apache-2.0",
-      "stars": 32996,
+      "stars": 32997,
       "forks": 3194,
       "open_issues": 154,
       "created_at": "2023-11-16T02:31:29Z",
@@ -3709,7 +3709,7 @@
       "forks": 1100,
       "open_issues": 286,
       "created_at": "2020-10-04T23:01:58Z",
-      "pushed_at": "2026-12-16T21:32:12Z"
+      "pushed_at": "2026-12-16T22:50:56Z"
     },
     {
       "full_name": "feder-cr/Jobs_Applier_AI_Agent",
@@ -3717,7 +3717,7 @@
       "description": "AIHawk: AI job application bot, automated job search, job hunting, auto-apply to resume-matching jobs while you sleep.",
       "language": "Python",
       "license": "MIT",
-      "stars": 32864,
+      "stars": 32865,
       "forks": 4795,
       "open_issues": 1,
       "created_at": "2024-08-04T12:15:06Z",
@@ -3729,9 +3729,9 @@
       "description": " Community CLI for Google Workspace APIs.",
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 32798,
+      "stars": 32799,
       "forks": 2048,
-      "open_issues": 135,
+      "open_issues": 134,
       "created_at": "2026-03-02T19:46:06Z",
       "pushed_at": "2026-12-15T16:08:39Z"
     },
@@ -3741,11 +3741,11 @@
       "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 32587,
+      "stars": 32588,
       "forks": 4713,
-      "open_issues": 1224,
+      "open_issues": 1223,
       "created_at": "2026-08-11T18:58:55Z",
-      "pushed_at": "2026-12-16T21:53:48Z"
+      "pushed_at": "2026-12-16T22:10:48Z"
     },
     {
       "full_name": "conductor-oss/conductor",
@@ -3753,7 +3753,7 @@
       "description": "Durable workflow and agent orchestration. Open-source durable execution for workflows, microservices, and AI agents. Created at Netflix.",
       "language": "Java",
       "license": "Apache-2.0",
-      "stars": 32586,
+      "stars": 32585,
       "forks": 1116,
       "open_issues": 178,
       "created_at": "2023-12-08T06:06:09Z",
@@ -3765,7 +3765,7 @@
       "description": "Edit videos with coding agents",
       "language": "Python",
       "license": "MIT",
-      "stars": 32435,
+      "stars": 32439,
       "forks": 3731,
       "open_issues": 39,
       "created_at": "2026-04-12T01:34:42Z",
@@ -3777,11 +3777,11 @@
       "description": "A library that provides an embeddable, persistent key-value store for fast storage.",
       "language": "C++",
       "license": "GPL-2.0",
-      "stars": 32416,
-      "forks": 7067,
+      "stars": 32417,
+      "forks": 7066,
       "open_issues": 1021,
       "created_at": "2012-11-30T06:16:18Z",
-      "pushed_at": "2026-12-16T22:02:41Z"
+      "pushed_at": "2026-12-16T22:54:11Z"
     },
     {
       "full_name": "alchaincyf/huashu-design",
@@ -3789,7 +3789,7 @@
       "description": "Huashu Design 3.4 \u00b7 \u5728 agent \u91cc\u6253\u4e00\u53e5\u8bdd\uff0c\u62ff\u56de\u80fd\u4ea4\u4ed8\u7684\u8bbe\u8ba1\uff1a\u7f51\u9875 / App \u539f\u578b / App Store \u5ba3\u4f20\u56fe / \u5c0f\u7ea2\u4e66\u56fe\u6587 / \u53ef\u7f16\u8f91 PPTX / \u52a8\u753b / \u4fe1\u606f\u56fe \u00b7 \u516d\u4e2a\u5019\u9009\u6311\u4e09\u4e2a\u65b9\u5411 \u00b7 92 \u79cd\u5e26\u6837\u5f20\u7684\u98ce\u683c\u5e93 \u00b7 \u8be5\u662f\u56fe\u7684\u5730\u65b9\u653e\u771f\u56fe \u00b7 HTML-native design skill for Claude Code, Codex, Cursor & any agent",
       "language": "HTML",
       "license": "MIT",
-      "stars": 32408,
+      "stars": 32409,
       "forks": 3372,
       "open_issues": 1,
       "created_at": "2026-04-19T14:42:06Z",
@@ -3801,11 +3801,11 @@
       "description": "The official Python library for the OpenAI API",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 32387,
-      "forks": 5623,
+      "stars": 32388,
+      "forks": 5624,
       "open_issues": 43,
       "created_at": "2020-10-25T23:23:54Z",
-      "pushed_at": "2026-12-16T21:45:06Z"
+      "pushed_at": "2026-12-16T22:49:49Z"
     },
     {
       "full_name": "kubernetes/minikube",
@@ -3813,9 +3813,9 @@
       "description": "Run Kubernetes locally",
       "language": "Go",
       "license": "Apache-2.0",
-      "stars": 32308,
+      "stars": 32307,
       "forks": 5439,
-      "open_issues": 529,
+      "open_issues": 530,
       "created_at": "2016-04-15T22:38:35Z",
       "pushed_at": "2026-12-16T21:29:27Z"
     },
@@ -3825,7 +3825,7 @@
       "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
       "language": "Python",
       "license": "NOASSERTION",
-      "stars": 32300,
+      "stars": 32301,
       "forks": 2236,
       "open_issues": 98,
       "created_at": "2025-03-23T22:35:24Z",
@@ -3837,7 +3837,7 @@
       "description": "Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era.",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 32217,
+      "stars": 32218,
       "forks": 2829,
       "open_issues": 24,
       "created_at": "2024-02-27T20:10:04Z",
@@ -3850,7 +3850,7 @@
       "language": "Python",
       "license": "GPL-3.0",
       "stars": 32148,
-      "forks": 5843,
+      "forks": 5844,
       "open_issues": 25,
       "created_at": "2014-07-04T03:54:59Z",
       "pushed_at": "2026-12-16T13:47:41Z"
@@ -3861,8 +3861,8 @@
       "description": "An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations.",
       "language": "Python",
       "license": "MIT",
-      "stars": 32063,
-      "forks": 3036,
+      "stars": 32062,
+      "forks": 3037,
       "open_issues": 73,
       "created_at": "2024-03-24T16:23:39Z",
       "pushed_at": "2025-09-30T18:07:21Z"
@@ -3873,11 +3873,11 @@
       "description": "The batteries-included agent harness.",
       "language": "Python",
       "license": "MIT",
-      "stars": 32041,
+      "stars": 32042,
       "forks": 4560,
       "open_issues": 186,
       "created_at": "2025-07-27T23:07:53Z",
-      "pushed_at": "2026-12-16T21:59:08Z"
+      "pushed_at": "2026-12-16T22:36:50Z"
     },
     {
       "full_name": "gitleaks/gitleaks",
@@ -3885,7 +3885,7 @@
       "description": "Find secrets with Gitleaks \ud83d\udd11",
       "language": "Go",
       "license": "MIT",
-      "stars": 31867,
+      "stars": 31866,
       "forks": 2483,
       "open_issues": 302,
       "created_at": "2018-01-27T18:19:31Z",
@@ -3909,11 +3909,11 @@
       "description": "Composio powers 1000+ toolkits, tool search, context management, authentication, and a sandboxed workbench to help you build AI agents that turn intent into action.",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 31623,
+      "stars": 31622,
       "forks": 5044,
       "open_issues": 80,
       "created_at": "2024-02-23T13:58:27Z",
-      "pushed_at": "2026-12-16T20:46:53Z"
+      "pushed_at": "2026-12-16T22:50:37Z"
     },
     {
       "full_name": "hesamsheikh/awesome-openclaw-usecases",
@@ -3949,7 +3949,7 @@
       "forks": 2521,
       "open_issues": 2,
       "created_at": "2021-10-05T17:37:11Z",
-      "pushed_at": "2026-12-16T22:03:58Z"
+      "pushed_at": "2026-12-16T22:49:45Z"
     },
     {
       "full_name": "QwenLM/qwen-code",
@@ -3958,10 +3958,10 @@
       "language": "TypeScript",
       "license": "Apache-2.0",
       "stars": 31418,
-      "forks": 3644,
-      "open_issues": 1968,
+      "forks": 3645,
+      "open_issues": 1967,
       "created_at": "2025-06-26T01:37:46Z",
-      "pushed_at": "2026-12-16T21:57:05Z"
+      "pushed_at": "2026-12-16T22:50:12Z"
     },
     {
       "full_name": "op7418/guizang-ppt-skill",
@@ -3969,7 +3969,7 @@
       "description": "AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation runtime.",
       "language": "HTML",
       "license": "AGPL-3.0",
-      "stars": 31400,
+      "stars": 31401,
       "forks": 2144,
       "open_issues": 29,
       "created_at": "2026-04-23T13:23:07Z",
@@ -3981,7 +3981,7 @@
       "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents \u2014 engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.",
       "language": "Python",
       "license": "MIT",
-      "stars": 31356,
+      "stars": 31358,
       "forks": 4274,
       "open_issues": 9,
       "created_at": "2025-10-19T04:04:05Z",
@@ -4005,11 +4005,11 @@
       "description": "A lightweight, powerful framework for multi-agent workflows",
       "language": "Python",
       "license": "MIT",
-      "stars": 31305,
+      "stars": 31306,
       "forks": 5254,
-      "open_issues": 14,
+      "open_issues": 11,
       "created_at": "2025-03-11T03:42:36Z",
-      "pushed_at": "2026-12-16T21:57:27Z"
+      "pushed_at": "2026-12-16T22:07:36Z"
     },
     {
       "full_name": "nanocoai/nanoclaw",
@@ -4017,7 +4017,7 @@
       "description": "Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 31301,
+      "stars": 31302,
       "forks": 12557,
       "open_issues": 342,
       "created_at": "2026-01-31T15:47:22Z",
@@ -4029,7 +4029,7 @@
       "description": "An autonomous agent that conducts deep research on any data using any LLM providers",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 31200,
+      "stars": 31202,
       "forks": 4329,
       "open_issues": 10,
       "created_at": "2023-05-12T10:33:54Z",
@@ -4041,11 +4041,11 @@
       "description": "#1 Persistent memory for AI coding agents based on real-world benchmarks",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 30958,
+      "stars": 30959,
       "forks": 2771,
       "open_issues": 172,
       "created_at": "2026-02-25T07:32:52Z",
-      "pushed_at": "2026-12-16T20:34:20Z"
+      "pushed_at": "2026-12-16T22:09:24Z"
     },
     {
       "full_name": "GoogleChrome/modern-web-guidance",
@@ -4053,7 +4053,7 @@
       "description": "Keep your coding agent up to date with the latest web best practices",
       "language": null,
       "license": "Apache-2.0",
-      "stars": 30940,
+      "stars": 30946,
       "forks": 1384,
       "open_issues": 0,
       "created_at": "2026-03-23T17:49:14Z",
@@ -4066,7 +4066,7 @@
       "language": "Jupyter Notebook",
       "license": "NOASSERTION",
       "stars": 30757,
-      "forks": 3748,
+      "forks": 3749,
       "open_issues": 2,
       "created_at": "2024-07-13T16:08:36Z",
       "pushed_at": "2026-11-02T00:36:15Z"
@@ -4144,6 +4144,18 @@
       "pushed_at": "2026-10-28T17:31:41Z"
     },
     {
+      "full_name": "lemomo-ai/lemo-opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. \u00b7 \u4e00\u5957\u7528\u4ee3\u7801\u505a\u7247\u7684\u98ce\u683c\u5de5\u5177\u7bb1\uff1a99 \u79cd\u73b0\u6210\u98ce\u683c\uff0c\u4e5f\u80fd\u505a\u51fa\u4f60\u81ea\u5df1\u7684",
+      "language": "JavaScript",
+      "license": "NOASSERTION",
+      "stars": 30330,
+      "forks": 4035,
+      "open_issues": 2,
+      "created_at": "2026-09-26T10:10:41Z",
+      "pushed_at": "2026-11-26T09:48:06Z"
+    },
+    {
       "full_name": "simstudioai/sim",
       "url": "https://github.com/simstudioai/sim",
       "description": "Translate company workflows into background agents. 280+ integrations, durable execution, and observability.",
@@ -4153,19 +4165,7 @@
       "forks": 3961,
       "open_issues": 145,
       "created_at": "2025-01-05T22:47:49Z",
-      "pushed_at": "2026-12-16T21:58:50Z"
-    },
-    {
-      "full_name": "lemomo-ai/lemo-opuscar",
-      "url": "https://github.com/lemomo-ai/lemo-opuscar",
-      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. \u00b7 \u4e00\u5957\u7528\u4ee3\u7801\u505a\u7247\u7684\u98ce\u683c\u5de5\u5177\u7bb1\uff1a99 \u79cd\u73b0\u6210\u98ce\u683c\uff0c\u4e5f\u80fd\u505a\u51fa\u4f60\u81ea\u5df1\u7684",
-      "language": "JavaScript",
-      "license": "NOASSERTION",
-      "stars": 30315,
-      "forks": 4034,
-      "open_issues": 2,
-      "created_at": "2026-09-26T10:10:41Z",
-      "pushed_at": "2026-11-26T09:48:06Z"
+      "pushed_at": "2026-12-16T22:40:45Z"
     },
     {
       "full_name": "mastra-ai/mastra",
@@ -4173,11 +4173,11 @@
       "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
       "language": "TypeScript",
       "license": "NOASSERTION",
-      "stars": 30233,
+      "stars": 30235,
       "forks": 3223,
-      "open_issues": 559,
+      "open_issues": 560,
       "created_at": "2024-08-06T20:44:31Z",
-      "pushed_at": "2026-12-16T21:48:35Z"
+      "pushed_at": "2026-12-16T22:51:01Z"
     },
     {
       "full_name": "labring/FastGPT",
@@ -4197,7 +4197,7 @@
       "description": "\ud83d\udce6 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more.",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 29965,
+      "stars": 29968,
       "forks": 1703,
       "open_issues": 129,
       "created_at": "2024-07-13T07:11:32Z",
@@ -4209,23 +4209,11 @@
       "description": "Search infrastructure for AI",
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 29897,
+      "stars": 29896,
       "forks": 2667,
       "open_issues": 401,
       "created_at": "2022-10-05T17:58:44Z",
       "pushed_at": "2026-12-11T21:11:13Z"
-    },
-    {
-      "full_name": "NVIDIA/SkillSpector",
-      "url": "https://github.com/NVIDIA/SkillSpector",
-      "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
-      "language": "Python",
-      "license": "Apache-2.0",
-      "stars": 29883,
-      "forks": 2728,
-      "open_issues": 153,
-      "created_at": "2026-03-21T00:28:43Z",
-      "pushed_at": "2026-12-16T21:51:29Z"
     },
     {
       "full_name": "wrong-nebula/sculta",
@@ -4233,11 +4221,23 @@
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "language": "Rust",
       "license": "GPL-3.0",
-      "stars": 29861,
-      "forks": 2284,
+      "stars": 29888,
+      "forks": 2285,
       "open_issues": 88,
       "created_at": "2026-12-02T18:09:07Z",
       "pushed_at": "2026-12-14T15:15:39Z"
+    },
+    {
+      "full_name": "NVIDIA/SkillSpector",
+      "url": "https://github.com/NVIDIA/SkillSpector",
+      "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "stars": 29884,
+      "forks": 2728,
+      "open_issues": 153,
+      "created_at": "2026-03-21T00:28:43Z",
+      "pushed_at": "2026-12-16T21:51:29Z"
     },
     {
       "full_name": "alibaba/page-agent",
@@ -4261,7 +4261,7 @@
       "forks": 2431,
       "open_issues": 291,
       "created_at": "2025-05-21T12:14:57Z",
-      "pushed_at": "2026-12-16T21:44:43Z"
+      "pushed_at": "2026-12-16T22:06:53Z"
     },
     {
       "full_name": "gastownhall/beads",
@@ -4269,7 +4269,7 @@
       "description": "Beads - A memory upgrade for your coding agent",
       "language": "Go",
       "license": "MIT",
-      "stars": 29683,
+      "stars": 29684,
       "forks": 2003,
       "open_issues": 1088,
       "created_at": "2025-10-12T03:09:46Z",
@@ -4282,7 +4282,7 @@
       "language": "Kotlin",
       "license": "BSD-2-Clause",
       "stars": 29636,
-      "forks": 3612,
+      "forks": 3613,
       "open_issues": 25,
       "created_at": "2021-02-10T02:23:07Z",
       "pushed_at": "2026-12-16T01:17:58Z"
@@ -4345,7 +4345,7 @@
       "forks": 6752,
       "open_issues": 1497,
       "created_at": "2018-06-05T16:05:58Z",
-      "pushed_at": "2026-12-16T21:00:13Z"
+      "pushed_at": "2026-12-16T22:41:15Z"
     },
     {
       "full_name": "manaflow-ai/cmux",
@@ -4355,9 +4355,9 @@
       "license": "NOASSERTION",
       "stars": 29213,
       "forks": 2746,
-      "open_issues": 5927,
+      "open_issues": 5928,
       "created_at": "2026-01-28T10:03:24Z",
-      "pushed_at": "2026-12-16T22:02:21Z"
+      "pushed_at": "2026-12-16T22:55:30Z"
     },
     {
       "full_name": "vercel-labs/agent-desktop",
@@ -4365,11 +4365,11 @@
       "description": "Computer use CLI for AI agents",
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 29138,
+      "stars": 29140,
       "forks": 2191,
       "open_issues": 24,
       "created_at": "2026-02-19T18:00:49Z",
-      "pushed_at": "2026-12-16T21:47:42Z"
+      "pushed_at": "2026-12-16T22:54:15Z"
     },
     {
       "full_name": "cloudreve/cloudreve",
@@ -4390,10 +4390,10 @@
       "language": "Python",
       "license": "Apache-2.0",
       "stars": 29025,
-      "forks": 2753,
+      "forks": 2754,
       "open_issues": 80,
       "created_at": "2024-11-30T01:47:40Z",
-      "pushed_at": "2026-12-16T21:47:39Z"
+      "pushed_at": "2026-12-16T22:42:35Z"
     },
     {
       "full_name": "BloopAI/vibe-kanban",
@@ -4401,7 +4401,7 @@
       "description": "Get 10X more out of Claude Code, Codex or any coding agent",
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 29020,
+      "stars": 29021,
       "forks": 3095,
       "open_issues": 339,
       "created_at": "2025-06-14T19:10:21Z",
@@ -4413,7 +4413,7 @@
       "description": "Design physical products with AI",
       "language": "Python",
       "license": "MIT",
-      "stars": 28905,
+      "stars": 28907,
       "forks": 2769,
       "open_issues": 15,
       "created_at": "2026-04-22T01:09:45Z",
@@ -4437,8 +4437,8 @@
       "description": "Integrate cutting-edge LLM technology quickly and easily into your apps",
       "language": "C#",
       "license": "MIT",
-      "stars": 28884,
-      "forks": 4930,
+      "stars": 28886,
+      "forks": 4929,
       "open_issues": 132,
       "created_at": "2023-02-27T17:39:42Z",
       "pushed_at": "2026-12-15T20:13:07Z"
@@ -4449,7 +4449,7 @@
       "description": "PM Skills Marketplace: 100+ agentic skills, commands, and plugins \u2014 from discovery to strategy, execution, launch, and growth.",
       "language": null,
       "license": "MIT",
-      "stars": 28800,
+      "stars": 28803,
       "forks": 2902,
       "open_issues": 36,
       "created_at": "2026-03-01T23:33:44Z",
@@ -4473,7 +4473,7 @@
       "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
       "language": "Shell",
       "license": "MIT",
-      "stars": 28625,
+      "stars": 28626,
       "forks": 2364,
       "open_issues": 9,
       "created_at": "2026-01-03T07:37:28Z",
@@ -4485,11 +4485,11 @@
       "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents ",
       "language": "TypeScript",
       "license": "NOASSERTION",
-      "stars": 28595,
-      "forks": 5936,
+      "stars": 28596,
+      "forks": 5937,
       "open_issues": 647,
       "created_at": "2023-05-23T15:04:08Z",
-      "pushed_at": "2026-12-16T21:56:34Z"
+      "pushed_at": "2026-12-16T22:53:03Z"
     },
     {
       "full_name": "promptfoo/promptfoo",
@@ -4499,7 +4499,7 @@
       "license": "MIT",
       "stars": 28514,
       "forks": 3056,
-      "open_issues": 184,
+      "open_issues": 185,
       "created_at": "2023-04-28T15:48:49Z",
       "pushed_at": "2026-12-16T19:44:04Z"
     },
@@ -4510,7 +4510,7 @@
       "language": "Elixir",
       "license": "Apache-2.0",
       "stars": 28487,
-      "forks": 2921,
+      "forks": 2922,
       "open_issues": 0,
       "created_at": "2026-02-26T21:54:00Z",
       "pushed_at": "2026-09-15T22:14:59Z"
@@ -4545,11 +4545,11 @@
       "description": "The Developer Tool for Designers \u2022 An Open-Source AI-First Design tool \u2022 Visually build, style, and edit your code with AI \u2022 World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code.",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 28359,
+      "stars": 28358,
       "forks": 2239,
       "open_issues": 13,
       "created_at": "2024-06-25T19:16:02Z",
-      "pushed_at": "2026-12-16T22:03:36Z"
+      "pushed_at": "2026-12-16T22:50:15Z"
     },
     {
       "full_name": "Kilo-Org/kilocode",
@@ -4561,7 +4561,7 @@
       "forks": 3465,
       "open_issues": 764,
       "created_at": "2025-03-10T15:34:26Z",
-      "pushed_at": "2026-12-16T22:00:01Z"
+      "pushed_at": "2026-12-16T22:49:30Z"
     },
     {
       "full_name": "xai-org/grok-build",
@@ -4581,11 +4581,11 @@
       "description": "Orchestrate multiple coding agents from desktop and mobile",
       "language": "TypeScript",
       "license": "NOASSERTION",
-      "stars": 28247,
+      "stars": 28249,
       "forks": 3514,
-      "open_issues": 1003,
+      "open_issues": 1000,
       "created_at": "2025-10-13T12:27:02Z",
-      "pushed_at": "2026-12-16T21:51:22Z"
+      "pushed_at": "2026-12-16T22:53:54Z"
     },
     {
       "full_name": "citrolabs/ego-lite",
@@ -4593,7 +4593,7 @@
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 28245,
+      "stars": 28248,
       "forks": 1592,
       "open_issues": 372,
       "created_at": "2026-04-16T12:51:09Z",
@@ -4605,8 +4605,8 @@
       "description": "Specification and documentation for Agent Skills",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 28203,
-      "forks": 2119,
+      "stars": 28204,
+      "forks": 2120,
       "open_issues": 63,
       "created_at": "2025-12-16T15:47:19Z",
       "pushed_at": "2026-11-04T19:47:27Z"
@@ -4653,8 +4653,8 @@
       "description": "The open-source CapCut alternative (with MCP).",
       "language": "Rust",
       "license": "AGPL-3.0",
-      "stars": 27853,
-      "forks": 3415,
+      "stars": 27867,
+      "forks": 3416,
       "open_issues": 327,
       "created_at": "2026-08-25T18:34:47Z",
       "pushed_at": "2026-12-16T21:11:43Z"
@@ -4689,7 +4689,7 @@
       "description": "LLM Council works together to answer your hardest questions",
       "language": "Python",
       "license": null,
-      "stars": 27700,
+      "stars": 27701,
       "forks": 4626,
       "open_issues": 71,
       "created_at": "2025-11-22T23:24:14Z",
@@ -4725,11 +4725,11 @@
       "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 27484,
+      "stars": 27486,
       "forks": 1402,
       "open_issues": 11,
       "created_at": "2026-06-30T04:32:45Z",
-      "pushed_at": "2026-12-16T20:30:33Z"
+      "pushed_at": "2026-12-16T22:30:06Z"
     },
     {
       "full_name": "Vincentwei1021/video-shotcraft",
@@ -4737,7 +4737,7 @@
       "description": "AI video skill for Claude Code & Codex \u2014 cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 27460,
+      "stars": 27464,
       "forks": 2474,
       "open_issues": 1,
       "created_at": "2026-07-19T11:44:41Z",
@@ -4749,8 +4749,8 @@
       "description": "Open-source plugin for designing and reviewing software with agents",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 27386,
-      "forks": 2049,
+      "stars": 27392,
+      "forks": 2050,
       "open_issues": 80,
       "created_at": "2026-09-13T16:31:06Z",
       "pushed_at": "2026-12-16T14:10:54Z"
@@ -4761,7 +4761,7 @@
       "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
       "language": "Shell",
       "license": "MIT",
-      "stars": 27342,
+      "stars": 27343,
       "forks": 3136,
       "open_issues": 0,
       "created_at": "2025-07-30T12:31:51Z",
@@ -4797,7 +4797,7 @@
       "description": "Harness engineering beginner tutorial, from 0 to 1",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 27236,
+      "stars": 27237,
       "forks": 3146,
       "open_issues": 8,
       "created_at": "2026-03-29T12:28:19Z",
@@ -4809,7 +4809,7 @@
       "description": "Distilly \u2014 Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill\uff08\u539f\u540c\u4e8b Skill\uff09.",
       "language": "Python",
       "license": "MIT",
-      "stars": 27201,
+      "stars": 27202,
       "forks": 2305,
       "open_issues": 22,
       "created_at": "2026-03-30T05:22:23Z",
@@ -4833,7 +4833,7 @@
       "description": "Distribute and run LLMs with a single file.",
       "language": "C++",
       "license": "NOASSERTION",
-      "stars": 26921,
+      "stars": 26922,
       "forks": 1676,
       "open_issues": 189,
       "created_at": "2023-09-10T21:12:32Z",
@@ -4845,9 +4845,9 @@
       "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
       "language": "JavaScript",
       "license": "AGPL-3.0",
-      "stars": 26851,
+      "stars": 26852,
       "forks": 3688,
-      "open_issues": 196,
+      "open_issues": 197,
       "created_at": "2026-07-18T20:41:24Z",
       "pushed_at": "2026-12-16T17:25:53Z"
     },
@@ -4857,7 +4857,7 @@
       "description": "An Open Phone Agent Model & Framework. Unlocking the AI Phone for Everyone",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 26790,
+      "stars": 26791,
       "forks": 4074,
       "open_issues": 199,
       "created_at": "2025-12-08T09:23:44Z",
@@ -4869,11 +4869,11 @@
       "description": "A curated list of plugins for DeepSeek Harness (dsh) \u00b7 DeepSeek Harness \u63d2\u4ef6\u7cbe\u9009\u5217\u8868",
       "language": "JavaScript",
       "license": "CC0-1.0",
-      "stars": 26753,
-      "forks": 11597,
+      "stars": 26754,
+      "forks": 11598,
       "open_issues": 19,
       "created_at": "2026-08-13T13:55:31Z",
-      "pushed_at": "2026-12-16T20:02:39Z"
+      "pushed_at": "2026-12-16T22:51:41Z"
     },
     {
       "full_name": "huggingface/open-r1",
@@ -4893,11 +4893,11 @@
       "description": "The SDK to extract data and interact with any site on the web. Get started with Claude Code, Codex, Eve, Mastra, and more.",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 26343,
+      "stars": 26342,
       "forks": 1876,
       "open_issues": 118,
       "created_at": "2024-03-24T19:19:44Z",
-      "pushed_at": "2026-12-16T21:31:48Z"
+      "pushed_at": "2026-12-16T22:15:45Z"
     },
     {
       "full_name": "pascalorg/editor",
@@ -4929,11 +4929,11 @@
       "description": "Agent Skills for Google products and technologies",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 26172,
+      "stars": 26175,
       "forks": 2164,
       "open_issues": 49,
       "created_at": "2026-03-31T19:02:20Z",
-      "pushed_at": "2026-12-16T19:49:03Z"
+      "pushed_at": "2026-12-16T22:30:58Z"
     },
     {
       "full_name": "activepieces/activepieces",
@@ -4942,10 +4942,10 @@
       "language": "TypeScript",
       "license": "NOASSERTION",
       "stars": 26144,
-      "forks": 4691,
-      "open_issues": 518,
+      "forks": 4692,
+      "open_issues": 519,
       "created_at": "2022-12-03T02:52:46Z",
-      "pushed_at": "2026-12-16T20:55:45Z"
+      "pushed_at": "2026-12-16T22:50:40Z"
     },
     {
       "full_name": "Cinnamon/kotaemon",
@@ -4989,7 +4989,7 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon \u2014 managed from the macOS menu bar",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 25862,
+      "stars": 25865,
       "forks": 2521,
       "open_issues": 311,
       "created_at": "2026-02-13T14:13:27Z",
@@ -5001,7 +5001,7 @@
       "description": "A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.",
       "language": "Kotlin",
       "license": "Apache-2.0",
-      "stars": 25761,
+      "stars": 25763,
       "forks": 2924,
       "open_issues": 287,
       "created_at": "2025-03-31T17:47:28Z",
@@ -5037,7 +5037,7 @@
       "description": "Towards a More Autonomous Agent System",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 25562,
+      "stars": 25561,
       "forks": 3251,
       "open_issues": 0,
       "created_at": "2026-10-31T09:32:46Z",
@@ -5065,7 +5065,7 @@
       "forks": 2992,
       "open_issues": 76,
       "created_at": "2020-10-24T07:27:48Z",
-      "pushed_at": "2026-12-16T18:33:09Z"
+      "pushed_at": "2026-12-16T22:52:21Z"
     },
     {
       "full_name": "langbot-app/LangBot",
@@ -5073,8 +5073,8 @@
       "description": "AI agents that work in your chats - \u8ba9 AI \u5728\u5bf9\u8bdd\u91cc\u5e72\u6d3b / Workflow\u3001Agent\u3001Knowledge\u3001Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4f01\u4e1a\u5fae\u4fe1, \u4f01\u5fae\u667a\u80fd\u673a\u5668\u4eba, \u516c\u4f17\u53f7) / \u98de\u4e66 / \u9489\u9489 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 25284,
-      "forks": 2376,
+      "stars": 25290,
+      "forks": 2378,
       "open_issues": 55,
       "created_at": "2022-12-07T08:48:02Z",
       "pushed_at": "2026-12-16T19:11:19Z"
@@ -5101,7 +5101,7 @@
       "forks": 737,
       "open_issues": 74,
       "created_at": "2026-08-10T13:20:30Z",
-      "pushed_at": "2026-12-16T21:47:57Z"
+      "pushed_at": "2026-12-16T22:35:32Z"
     },
     {
       "full_name": "flipped-aurora/gin-vue-admin",
@@ -5121,7 +5121,7 @@
       "description": "The official Python SDK for Model Context Protocol servers and clients",
       "language": "Python",
       "license": "MIT",
-      "stars": 25181,
+      "stars": 25183,
       "forks": 4253,
       "open_issues": 128,
       "created_at": "2024-09-24T21:01:35Z",
@@ -5157,11 +5157,11 @@
       "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.",
       "language": "Swift",
       "license": "MIT",
-      "stars": 25097,
+      "stars": 25096,
       "forks": 2173,
       "open_issues": 695,
       "created_at": "2025-07-18T05:53:18Z",
-      "pushed_at": "2026-12-16T20:34:20Z"
+      "pushed_at": "2026-12-16T22:10:08Z"
     },
     {
       "full_name": "datawhalechina/llm-cookbook",
@@ -5185,7 +5185,7 @@
       "forks": 2544,
       "open_issues": 93,
       "created_at": "2026-01-14T01:39:31Z",
-      "pushed_at": "2026-12-16T21:18:53Z"
+      "pushed_at": "2026-12-16T22:39:21Z"
     },
     {
       "full_name": "QwenAudio/CosyVoice",
@@ -5229,7 +5229,7 @@
       "description": "AutoClip\uff5cThe open-source OpusClip alternative \u2014 local-first AI clipping & MCP server, zero subscriptions. \u4e00\u4e2a\u94fe\u63a5\uff0c\u4e00\u952e\u51fa\u7247\u3002\u5f00\u6e90 AI \u89c6\u9891\u526a\u8f91\u684c\u9762\u5de5\u5177\uff0c\u5c06\u64ad\u5ba2\u3001\u8bbf\u8c08\u3001\u8bfe\u7a0b\u7b49\u957f\u89c6\u9891\u81ea\u52a8\u526a\u6210\u77ed\u89c6\u9891\uff0c\u751f\u6210\u5b57\u5e55\u3001\u5c01\u9762\u548c\u53d1\u5e03\u6587\u6848\uff0c\u9002\u914d\u6296\u97f3\u3001\u5c0f\u7ea2\u4e66\u3001TikTok\u3001Reels \u4e0e YouTube Shorts\u3002",
       "language": "Python",
       "license": "MIT",
-      "stars": 24360,
+      "stars": 24361,
       "forks": 3114,
       "open_issues": 29,
       "created_at": "2025-07-08T04:51:15Z",
@@ -5241,8 +5241,8 @@
       "description": "You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command.",
       "language": "Python",
       "license": "MIT",
-      "stars": 24344,
-      "forks": 1909,
+      "stars": 24347,
+      "forks": 1910,
       "open_issues": 5,
       "created_at": "2026-06-16T19:36:36Z",
       "pushed_at": "2026-12-16T13:03:15Z"
@@ -5253,7 +5253,7 @@
       "description": "ncnn is a high-performance neural network inference framework optimized for the mobile platform",
       "language": "C++",
       "license": "NOASSERTION",
-      "stars": 24204,
+      "stars": 24205,
       "forks": 4579,
       "open_issues": 1125,
       "created_at": "2017-06-30T10:55:37Z",
@@ -5265,7 +5265,7 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 24190,
+      "stars": 24194,
       "forks": 1665,
       "open_issues": 118,
       "created_at": "2024-12-02T10:40:06Z",
@@ -5277,8 +5277,8 @@
       "description": "\u6570\u5b57\u751f\u547d\u5361\u5179\u514b\u5f00\u6e90\u7684 AI Skills \u5408\u96c6 | agent-cast\uff08\u591a\u6a21\u578b\u534f\u4f5c\uff09\u3001leader\u3001storage-analyzer\u3001aihot\u3001neat-freak\u3001hv-analysis\u3001khazix-writer \u2014 Claude Code, Codex & 40+ agents",
       "language": "Python",
       "license": "MIT",
-      "stars": 23957,
-      "forks": 2493,
+      "stars": 23958,
+      "forks": 2494,
       "open_issues": 8,
       "created_at": "2026-04-06T07:37:02Z",
       "pushed_at": "2026-12-09T21:52:01Z"
@@ -5301,7 +5301,7 @@
       "description": "Show usage stats for OpenAI Codex and Claude Code, without having to login.",
       "language": "Swift",
       "license": "MIT",
-      "stars": 23781,
+      "stars": 23782,
       "forks": 2330,
       "open_issues": 12,
       "created_at": "2025-11-16T17:00:44Z",
@@ -5329,7 +5329,7 @@
       "forks": 2280,
       "open_issues": 60,
       "created_at": "2024-02-28T15:45:19Z",
-      "pushed_at": "2026-12-16T22:00:25Z"
+      "pushed_at": "2026-12-16T22:42:10Z"
     },
     {
       "full_name": "comet-ml/opik",
@@ -5365,7 +5365,7 @@
       "forks": 3678,
       "open_issues": 20,
       "created_at": "2025-06-07T12:15:57Z",
-      "pushed_at": "2026-12-14T09:47:59Z"
+      "pushed_at": "2026-12-16T22:31:53Z"
     },
     {
       "full_name": "1Panel-dev/MaxKB",
@@ -5373,7 +5373,7 @@
       "description": "\ud83d\udd25 MaxKB is an open-source platform for building enterprise-grade agents.  \u5f3a\u5927\u6613\u7528\u7684\u5f00\u6e90\u4f01\u4e1a\u7ea7\u667a\u80fd\u4f53\u5e73\u53f0\u3002",
       "language": "Python",
       "license": "GPL-3.0",
-      "stars": 23394,
+      "stars": 23395,
       "forks": 3263,
       "open_issues": 22,
       "created_at": "2023-09-14T02:05:12Z",
@@ -5385,7 +5385,7 @@
       "description": "Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D.",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 23307,
+      "stars": 23309,
       "forks": 1982,
       "open_issues": 82,
       "created_at": "2026-07-15T02:58:39Z",
@@ -5397,7 +5397,7 @@
       "description": "Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference",
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 23220,
+      "stars": 23221,
       "forks": 3259,
       "open_issues": 224,
       "created_at": "2026-03-15T17:04:09Z",
@@ -5458,7 +5458,7 @@
       "language": "Rust",
       "license": "NOASSERTION",
       "stars": 22787,
-      "forks": 2349,
+      "forks": 2350,
       "open_issues": 12,
       "created_at": "2024-06-19T13:23:56Z",
       "pushed_at": "2026-12-16T17:51:25Z"
@@ -5481,7 +5481,7 @@
       "description": "\ud83d\ude80 A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP, fine-tuning, evaluations, and production AI systems.",
       "language": null,
       "license": "MIT",
-      "stars": 22728,
+      "stars": 22727,
       "forks": 4903,
       "open_issues": 15,
       "created_at": "2018-09-17T11:15:29Z",
@@ -5497,7 +5497,7 @@
       "forks": 4573,
       "open_issues": 347,
       "created_at": "2025-04-01T20:44:40Z",
-      "pushed_at": "2026-12-16T20:22:36Z"
+      "pushed_at": "2026-12-16T22:21:34Z"
     },
     {
       "full_name": "1jehuang/jcode",
@@ -5519,7 +5519,7 @@
       "license": "NOASSERTION",
       "stars": 22602,
       "forks": 2879,
-      "open_issues": 387,
+      "open_issues": 389,
       "created_at": "2025-04-11T06:33:48Z",
       "pushed_at": "2026-12-16T18:08:29Z"
     },
@@ -5531,9 +5531,9 @@
       "license": "Apache-2.0",
       "stars": 22506,
       "forks": 2199,
-      "open_issues": 662,
+      "open_issues": 661,
       "created_at": "2026-02-24T22:52:22Z",
-      "pushed_at": "2026-12-16T21:56:14Z"
+      "pushed_at": "2026-12-16T22:55:00Z"
     },
     {
       "full_name": "winfunc/opcode",
@@ -5577,7 +5577,7 @@
       "description": "LLM Wiki is a cross-platform desktop application that turns your documents into an organized, interlinked knowledge base \u2014 automatically. Instead of traditional RAG (retrieve-and-answer from scratch every time), the LLM incrementally builds and maintains a persistent wiki from your sources\u3002",
       "language": "TypeScript",
       "license": "NOASSERTION",
-      "stars": 22297,
+      "stars": 22298,
       "forks": 2512,
       "open_issues": 194,
       "created_at": "2026-04-08T11:24:01Z",
@@ -5589,7 +5589,7 @@
       "description": "The official repo of Qwen (\u901a\u4e49\u5343\u95ee) chat & pretrained large language model proposed by Alibaba Cloud.",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 22177,
+      "stars": 22176,
       "forks": 2025,
       "open_issues": 22,
       "created_at": "2023-08-03T04:56:38Z",
@@ -5601,7 +5601,7 @@
       "description": "\u2728 AI Spreadsheet for Business",
       "language": "TypeScript",
       "license": "NOASSERTION",
-      "stars": 22103,
+      "stars": 22104,
       "forks": 1372,
       "open_issues": 63,
       "created_at": "2022-11-01T07:02:49Z",
@@ -5649,11 +5649,11 @@
       "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 21883,
+      "stars": 21885,
       "forks": 3177,
-      "open_issues": 5150,
+      "open_issues": 5143,
       "created_at": "2026-10-07T18:57:48Z",
-      "pushed_at": "2026-12-16T22:05:09Z"
+      "pushed_at": "2026-12-16T22:11:40Z"
     },
     {
       "full_name": "eclipse-theia/theia",
@@ -5661,7 +5661,7 @@
       "description": "Eclipse Theia is an open-source platform for building custom IDEs and tools for browser and desktop. It includes Theia AI, the vendor-neutral AI harness platform, and powers the AI-native Theia IDE.",
       "language": "TypeScript",
       "license": "EPL-2.0",
-      "stars": 21838,
+      "stars": 21837,
       "forks": 2963,
       "open_issues": 1431,
       "created_at": "2017-02-24T14:42:05Z",
@@ -5699,9 +5699,9 @@
       "license": "MIT",
       "stars": 21731,
       "forks": 3481,
-      "open_issues": 2302,
+      "open_issues": 2303,
       "created_at": "2024-06-21T15:55:04Z",
-      "pushed_at": "2026-12-16T21:58:17Z"
+      "pushed_at": "2026-12-16T22:56:53Z"
     },
     {
       "full_name": "modelscope/FunASR",
@@ -5711,7 +5711,7 @@
       "license": "MIT",
       "stars": 21326,
       "forks": 2172,
-      "open_issues": 51,
+      "open_issues": 52,
       "created_at": "2022-11-24T02:28:11Z",
       "pushed_at": "2026-12-16T13:50:55Z"
     },
@@ -5733,7 +5733,7 @@
       "description": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store.",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 21168,
+      "stars": 21173,
       "forks": 552,
       "open_issues": 242,
       "created_at": "2025-01-02T15:43:09Z",
@@ -5769,11 +5769,11 @@
       "description": "Kortix CompanyOS \u2013 the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.",
       "language": "TypeScript",
       "license": "NOASSERTION",
-      "stars": 20928,
+      "stars": 20929,
       "forks": 3490,
       "open_issues": 12,
       "created_at": "2024-10-05T17:01:01Z",
-      "pushed_at": "2026-12-16T21:53:19Z"
+      "pushed_at": "2026-12-16T22:37:30Z"
     },
     {
       "full_name": "davideuler/architecture.of.internet-product",
@@ -5830,7 +5830,7 @@
       "language": "Python",
       "license": "MIT",
       "stars": 20419,
-      "forks": 3064,
+      "forks": 3065,
       "open_issues": 416,
       "created_at": "2023-04-13T14:52:43Z",
       "pushed_at": "2026-12-16T06:49:34Z"
@@ -5841,7 +5841,7 @@
       "description": "DSHDesktop\uff1aDeepSeek Harness Desktop / DeepSeek Harness \u684c\u9762\u7248",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 20294,
+      "stars": 20295,
       "forks": 698,
       "open_issues": 156,
       "created_at": "2026-08-13T13:45:50Z",
@@ -5853,7 +5853,7 @@
       "description": "The LLM Evaluation Framework",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 20288,
+      "stars": 20289,
       "forks": 2440,
       "open_issues": 392,
       "created_at": "2023-08-10T05:35:04Z",
@@ -5869,7 +5869,7 @@
       "forks": 2514,
       "open_issues": 411,
       "created_at": "2022-01-19T10:40:31Z",
-      "pushed_at": "2026-12-16T21:47:43Z"
+      "pushed_at": "2026-12-16T22:00:28Z"
     },
     {
       "full_name": "jianchang512/pyvideotrans",
@@ -5877,7 +5877,7 @@
       "description": "Translate the video from one language to another and embed dubbing & subtitles.",
       "language": "Python",
       "license": "GPL-3.0",
-      "stars": 20115,
+      "stars": 20116,
       "forks": 2533,
       "open_issues": 11,
       "created_at": "2023-10-02T16:13:19Z",
@@ -5889,8 +5889,8 @@
       "description": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 20080,
-      "forks": 2013,
+      "stars": 20092,
+      "forks": 2014,
       "open_issues": 58,
       "created_at": "2026-05-11T09:40:38Z",
       "pushed_at": "2026-12-16T09:24:45Z"
@@ -5905,7 +5905,7 @@
       "forks": 3213,
       "open_issues": 152,
       "created_at": "2020-03-27T10:54:55Z",
-      "pushed_at": "2026-12-16T21:11:21Z"
+      "pushed_at": "2026-12-16T22:54:42Z"
     },
     {
       "full_name": "microsoft/SkillOpt",
@@ -5913,9 +5913,9 @@
       "description": "SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates, and deployable best_skill.md artifacts.",
       "language": "Python",
       "license": "MIT",
-      "stars": 20014,
+      "stars": 20018,
       "forks": 1895,
-      "open_issues": 47,
+      "open_issues": 48,
       "created_at": "2026-05-08T06:41:01Z",
       "pushed_at": "2026-12-16T14:44:58Z"
     },
@@ -5939,7 +5939,7 @@
       "license": "MIT",
       "stars": 19991,
       "forks": 5925,
-      "open_issues": 128,
+      "open_issues": 129,
       "created_at": "2024-07-09T07:55:40Z",
       "pushed_at": "2026-12-16T19:24:43Z"
     },
@@ -5977,7 +5977,7 @@
       "forks": 8557,
       "open_issues": 447,
       "created_at": "2026-02-11T17:02:53Z",
-      "pushed_at": "2026-12-16T21:25:14Z"
+      "pushed_at": "2026-12-16T22:12:50Z"
     },
     {
       "full_name": "a2ui-project/a2ui",
@@ -5989,7 +5989,7 @@
       "forks": 1583,
       "open_issues": 332,
       "created_at": "2025-09-24T23:14:02Z",
-      "pushed_at": "2026-12-16T21:55:42Z"
+      "pushed_at": "2026-12-16T22:13:12Z"
     },
     {
       "full_name": "kvcache-ai/ktransformers",
@@ -6009,8 +6009,8 @@
       "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. \u9006\u5411\u4e00\u5207\u89c6\u9891\uff0c\u9010\u4e2a\u955c\u5934\u770b\u662f\u62cd\u7684\u3001AI \u751f\u6210\u7684\u8fd8\u662f\u4ee3\u7801\u505a\u7684\uff0c\u518d\u544a\u8bc9\u4f60\u600e\u4e48\u590d\u523b\uff1b\u62c6\u89e3\u7ed3\u679c\u6309 VIDEO.md \u683c\u5f0f\u8f93\u51fa\u3002",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 19634,
-      "forks": 2780,
+      "stars": 19640,
+      "forks": 2781,
       "open_issues": 6,
       "created_at": "2026-10-29T16:15:01Z",
       "pushed_at": "2026-12-16T16:26:27Z"
@@ -6045,8 +6045,8 @@
       "description": "Agent skills",
       "language": null,
       "license": "MIT",
-      "stars": 19463,
-      "forks": 1327,
+      "stars": 19482,
+      "forks": 1329,
       "open_issues": 3,
       "created_at": "2026-11-03T16:50:21Z",
       "pushed_at": "2026-11-30T15:10:47Z"
@@ -6081,7 +6081,7 @@
       "description": "dsh-purge Community \u00b7 DeepSeek Harness \u793e\u533a\u7ef4\u62a4\u7248\uff1a\u5bbf\u4e3b\u517c\u5bb9\u3001\u72b6\u6001\u8bca\u65ad\u3001\u63d0\u793a\u8bcd\u7ba1\u7406\u3001\u66f4\u65b0\u4e0e\u672c\u673a\u5907\u4efd\u56de\u6eda\u3002\u57fa\u4e8e\u5c0f\u6768 / YuJunZhiXue \u7684 dsh-purge\u3002",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 19256,
+      "stars": 19263,
       "forks": 6008,
       "open_issues": 39,
       "created_at": "2026-10-16T07:44:27Z",
@@ -6129,7 +6129,7 @@
       "description": "Universal provider proxy for OpenAI Codex & Claude Code \u2014 use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama\u2026) with Codex CLI, App, SDK, and Claude Code",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 19103,
+      "stars": 19104,
       "forks": 1605,
       "open_issues": 65,
       "created_at": "2026-06-18T23:03:18Z",
@@ -6177,8 +6177,8 @@
       "description": "A scalable generative AI framework built for researchers and developers working on Large Language Models, Multimodal, and Speech AI (Automatic Speech Recognition and Text-to-Speech)",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 18847,
-      "forks": 3712,
+      "stars": 18846,
+      "forks": 3713,
       "open_issues": 148,
       "created_at": "2019-08-05T20:16:42Z",
       "pushed_at": "2026-12-16T21:09:11Z"
@@ -6205,7 +6205,7 @@
       "forks": 4941,
       "open_issues": 594,
       "created_at": "2019-03-21T16:15:52Z",
-      "pushed_at": "2026-12-16T21:48:34Z"
+      "pushed_at": "2026-12-16T22:51:35Z"
     },
     {
       "full_name": "MemoriLabs/Memori",
@@ -6213,7 +6213,7 @@
       "description": "Memori is agent-native memory infrastructure. A LLM-agnostic layer that turns agent execution and conversation into structured, persistent state for production systems. Built for enterprise, Memori works with the data infrastructure you already run, no rip-and-replace, and deploys across managed cloud, single-tenant cloud, VPC, and on-premises.",
       "language": "Python",
       "license": "NOASSERTION",
-      "stars": 18633,
+      "stars": 18634,
       "forks": 4593,
       "open_issues": 27,
       "created_at": "2025-07-24T07:07:51Z",
@@ -6261,7 +6261,7 @@
       "description": "A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, or debugging agent systems that require effective context management.",
       "language": "Python",
       "license": "MIT",
-      "stars": 18535,
+      "stars": 18534,
       "forks": 1534,
       "open_issues": 17,
       "created_at": "2025-12-21T02:43:42Z",
@@ -6357,11 +6357,11 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 18269,
+      "stars": 18272,
       "forks": 1825,
-      "open_issues": 10,
+      "open_issues": 9,
       "created_at": "2026-01-16T17:17:17Z",
-      "pushed_at": "2026-12-16T17:03:08Z"
+      "pushed_at": "2026-12-16T22:04:54Z"
     },
     {
       "full_name": "google-gemini/cookbook",
@@ -6381,7 +6381,7 @@
       "description": "Awesome LeetCode resources to learn Data Structures and Algorithms and prepare for Coding Interviews.",
       "language": "Java",
       "license": "GPL-3.0",
-      "stars": 18201,
+      "stars": 18200,
       "forks": 3807,
       "open_issues": 6,
       "created_at": "2023-10-25T01:48:19Z",
@@ -6448,12 +6448,24 @@
       "pushed_at": "2026-12-16T11:18:05Z"
     },
     {
+      "full_name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "language": "Python",
+      "license": "MIT",
+      "stars": 17966,
+      "forks": 3223,
+      "open_issues": 181,
+      "created_at": "2026-12-15T00:03:35Z",
+      "pushed_at": "2026-12-16T21:40:52Z"
+    },
+    {
       "full_name": "yihui-dev/awesome-opus5-5-videos",
       "url": "https://github.com/yihui-dev/awesome-opus5-5-videos",
       "description": "A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.",
       "language": null,
       "license": "MIT",
-      "stars": 17903,
+      "stars": 17904,
       "forks": 1933,
       "open_issues": 11,
       "created_at": "2026-09-27T06:19:36Z",
@@ -6477,23 +6489,11 @@
       "description": "This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real-world, cross-language examples in .NET, Java, TypeScript, JavaScript, Rust and Python. Designed for developers, it focuses on practical techniques for building modular, scalable, and secure AI workflows from session setup to service orchestration.",
       "language": "Python",
       "license": "MIT",
-      "stars": 17883,
+      "stars": 17885,
       "forks": 5727,
       "open_issues": 1,
       "created_at": "2025-04-04T20:46:17Z",
       "pushed_at": "2026-12-12T20:04:49Z"
-    },
-    {
-      "full_name": "leon-ai/leon",
-      "url": "https://github.com/leon-ai/leon",
-      "description": "\ud83e\udde0 Leon is your open-source personal assistant.",
-      "language": "TypeScript",
-      "license": "MIT",
-      "stars": 17788,
-      "forks": 1500,
-      "open_issues": 100,
-      "created_at": "2019-02-10T12:25:12Z",
-      "pushed_at": "2026-12-16T05:13:22Z"
     },
     {
       "full_name": "BitterSecurity/Decepticon",
@@ -6501,11 +6501,23 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 17779,
-      "forks": 3121,
+      "stars": 17837,
+      "forks": 3130,
       "open_issues": 28,
       "created_at": "2025-06-06T12:55:02Z",
-      "pushed_at": "2026-12-16T21:46:07Z"
+      "pushed_at": "2026-12-16T22:56:18Z"
+    },
+    {
+      "full_name": "leon-ai/leon",
+      "url": "https://github.com/leon-ai/leon",
+      "description": "\ud83e\udde0 Leon is your open-source personal assistant.",
+      "language": "TypeScript",
+      "license": "MIT",
+      "stars": 17787,
+      "forks": 1500,
+      "open_issues": 100,
+      "created_at": "2019-02-10T12:25:12Z",
+      "pushed_at": "2026-12-16T05:13:22Z"
     },
     {
       "full_name": "xpzouying/xiaohongshu-mcp",
@@ -6518,18 +6530,6 @@
       "open_issues": 51,
       "created_at": "2025-08-03T09:08:45Z",
       "pushed_at": "2026-12-14T04:44:43Z"
-    },
-    {
-      "full_name": "walidboulanouar/freefall",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "language": "Python",
-      "license": "MIT",
-      "stars": 17754,
-      "forks": 3187,
-      "open_issues": 176,
-      "created_at": "2026-12-15T00:03:35Z",
-      "pushed_at": "2026-12-16T21:40:52Z"
     },
     {
       "full_name": "composio-community/awesome-codex-skills",
@@ -6589,7 +6589,7 @@
       "forks": 1581,
       "open_issues": 599,
       "created_at": "2025-10-21T09:16:51Z",
-      "pushed_at": "2026-12-16T21:58:12Z"
+      "pushed_at": "2026-12-16T22:53:56Z"
     },
     {
       "full_name": "Evolink-AI/awesome-gpt-image-2-API-Prompts",
@@ -6609,11 +6609,11 @@
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 17470,
+      "stars": 17471,
       "forks": 1416,
       "open_issues": 89,
       "created_at": "2025-12-28T02:09:40Z",
-      "pushed_at": "2026-12-16T21:59:31Z"
+      "pushed_at": "2026-12-16T22:57:26Z"
     },
     {
       "full_name": "memvid/memvid",
@@ -6633,11 +6633,11 @@
       "description": "OpenBot \u2014 Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
       "language": "TypeScript",
       "license": "NOASSERTION",
-      "stars": 17446,
+      "stars": 17455,
       "forks": 1739,
-      "open_issues": 10905,
+      "open_issues": 10913,
       "created_at": "2026-08-12T21:32:03Z",
-      "pushed_at": "2026-12-16T21:56:34Z"
+      "pushed_at": "2026-12-16T22:54:51Z"
     },
     {
       "full_name": "Arindam200/awesome-ai-apps",
@@ -6657,11 +6657,11 @@
       "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 17291,
+      "stars": 17315,
       "forks": 1718,
-      "open_issues": 4,
+      "open_issues": 1,
       "created_at": "2026-11-07T16:45:16Z",
-      "pushed_at": "2026-12-16T22:03:33Z"
+      "pushed_at": "2026-12-16T22:43:09Z"
     },
     {
       "full_name": "googleapis/mcp-toolbox",
@@ -6681,7 +6681,7 @@
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
       "license": "MIT",
-      "stars": 17225,
+      "stars": 17235,
       "forks": 1310,
       "open_issues": 15,
       "created_at": "2026-09-03T14:33:38Z",
@@ -6729,9 +6729,9 @@
       "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
       "language": "Rust",
       "license": "MIT",
-      "stars": 17099,
+      "stars": 17103,
       "forks": 1445,
-      "open_issues": 1,
+      "open_issues": 2,
       "created_at": "2026-11-16T12:10:36Z",
       "pushed_at": "2026-12-16T21:24:58Z"
     },
@@ -6742,7 +6742,7 @@
       "language": "Python",
       "license": "MIT",
       "stars": 17096,
-      "forks": 2305,
+      "forks": 2304,
       "open_issues": 33,
       "created_at": "2023-07-05T21:02:15Z",
       "pushed_at": "2026-12-16T11:48:28Z"
@@ -6765,7 +6765,7 @@
       "description": "A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention",
       "language": null,
       "license": "MIT",
-      "stars": 16982,
+      "stars": 16984,
       "forks": 1939,
       "open_issues": 26,
       "created_at": "2026-03-11T16:25:43Z",
@@ -6825,7 +6825,7 @@
       "description": "Nano vLLM",
       "language": "Python",
       "license": "MIT",
-      "stars": 16870,
+      "stars": 16871,
       "forks": 2968,
       "open_issues": 32,
       "created_at": "2025-06-09T16:22:14Z",
@@ -6837,8 +6837,8 @@
       "description": "ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more.",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 16840,
-      "forks": 1871,
+      "stars": 16842,
+      "forks": 1872,
       "open_issues": 9,
       "created_at": "2026-04-21T11:56:17Z",
       "pushed_at": "2026-12-13T17:20:38Z"
@@ -6863,7 +6863,7 @@
       "license": "AGPL-3.0",
       "stars": 16799,
       "forks": 1405,
-      "open_issues": 573,
+      "open_issues": 574,
       "created_at": "2012-10-21T16:48:50Z",
       "pushed_at": "2026-12-16T09:13:21Z"
     },
@@ -6901,7 +6901,7 @@
       "forks": 976,
       "open_issues": 178,
       "created_at": "2019-11-20T01:31:51Z",
-      "pushed_at": "2026-12-16T22:07:49Z"
+      "pushed_at": "2026-12-16T22:53:57Z"
     },
     {
       "full_name": "browser-use/web-ui",
@@ -6993,7 +6993,7 @@
       "description": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in.",
       "language": "TypeScript",
       "license": "AGPL-3.0",
-      "stars": 16387,
+      "stars": 16389,
       "forks": 1417,
       "open_issues": 25,
       "created_at": "2026-03-19T11:51:54Z",
@@ -7089,8 +7089,8 @@
       "description": "Use ChatGPT Web (including Pro) as a native model in Codex \u2014 with context, tools, streaming and images, without using Codex quota.",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 16203,
-      "forks": 1253,
+      "stars": 16202,
+      "forks": 1254,
       "open_issues": 12,
       "created_at": "2026-07-26T13:04:44Z",
       "pushed_at": "2026-12-07T11:43:19Z"
@@ -7149,7 +7149,7 @@
       "description": "Eigent Desktop: The Open-Source and Free Alternative to Claude Cowork",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 16023,
+      "stars": 16024,
       "forks": 1900,
       "open_issues": 178,
       "created_at": "2025-07-29T15:56:02Z",
@@ -7197,8 +7197,8 @@
       "description": "\ud83d\udce1 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | \u7528 AI \u6784\u5efa\u4f60\u4e13\u5c5e\u7684\u65b0\u95fb\u96f7\u8fbe",
       "language": "Python",
       "license": "MIT",
-      "stars": 15969,
-      "forks": 2333,
+      "stars": 15970,
+      "forks": 2334,
       "open_issues": 2,
       "created_at": "2026-02-20T08:22:45Z",
       "pushed_at": "2026-12-16T14:03:22Z"
@@ -7209,11 +7209,11 @@
       "description": "Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.  Supports Claude Code, Codex & 35+ coding agents.",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 15928,
+      "stars": 15929,
       "forks": 2167,
       "open_issues": 1198,
       "created_at": "2026-02-13T09:52:36Z",
-      "pushed_at": "2026-12-16T21:58:36Z"
+      "pushed_at": "2026-12-16T22:55:42Z"
     },
     {
       "full_name": "spree/spree",
@@ -7225,7 +7225,7 @@
       "forks": 5333,
       "open_issues": 93,
       "created_at": "2008-03-10T14:45:35Z",
-      "pushed_at": "2026-12-16T22:01:20Z"
+      "pushed_at": "2026-12-16T22:29:02Z"
     },
     {
       "full_name": "Imbad0202/academic-research-skills-codex",
@@ -7240,28 +7240,28 @@
       "pushed_at": "2026-12-13T05:12:17Z"
     },
     {
-      "full_name": "NanmiCoder/cc-haha",
-      "url": "https://github.com/NanmiCoder/cc-haha",
-      "description": "\u672c\u5730\u4f18\u5148\u7684\u8de8\u5e73\u53f0 Claude Code / AI Agent \u684c\u9762\u5de5\u4f5c\u53f0\uff1a\u591a Agent \u534f\u4f5c\u3001Git Worktree\u3001\u4ee3\u7801 Diff\u3001\u6280\u80fd\u5e02\u573a\u3001\u591a\u6a21\u578b\u3001Computer Use\u3001\u684c\u9762\u5ba0\u7269\uff1b\u652f\u6301\u5fae\u4fe1\u3001\u98de\u4e66\u3001\u9489\u9489\u53ca H5 \u7b49\u8fdc\u7a0b\u8bbf\u95ee\u3002 | Local-first Claude Code / AI Agent desktop workspace: multi-agent teams, Git worktrees, diffs, skills marketplace, multi-model, Computer Use, task-aware desktop pets; remote via WeChat, Feishu, DingTalk, Telegram, WhatsApp & H5.",
-      "language": "TypeScript",
-      "license": "NOASSERTION",
-      "stars": 15862,
-      "forks": 8613,
-      "open_issues": 149,
-      "created_at": "2026-03-31T17:30:14Z",
-      "pushed_at": "2026-12-14T11:10:43Z"
-    },
-    {
       "full_name": "CopilotKit/OpenBot",
       "url": "https://github.com/CopilotKit/OpenBot",
       "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 15859,
+      "stars": 15862,
       "forks": 2062,
-      "open_issues": 219,
+      "open_issues": 220,
       "created_at": "2026-08-17T00:44:59Z",
-      "pushed_at": "2026-12-16T21:58:00Z"
+      "pushed_at": "2026-12-16T22:55:47Z"
+    },
+    {
+      "full_name": "NanmiCoder/cc-haha",
+      "url": "https://github.com/NanmiCoder/cc-haha",
+      "description": "\u672c\u5730\u4f18\u5148\u7684\u8de8\u5e73\u53f0 Claude Code / AI Agent \u684c\u9762\u5de5\u4f5c\u53f0\uff1a\u591a Agent \u534f\u4f5c\u3001Git Worktree\u3001\u4ee3\u7801 Diff\u3001\u6280\u80fd\u5e02\u573a\u3001\u591a\u6a21\u578b\u3001Computer Use\u3001\u684c\u9762\u5ba0\u7269\uff1b\u652f\u6301\u5fae\u4fe1\u3001\u98de\u4e66\u3001\u9489\u9489\u53ca H5 \u7b49\u8fdc\u7a0b\u8bbf\u95ee\u3002 | Local-first Claude Code / AI Agent desktop workspace: multi-agent teams, Git worktrees, diffs, skills marketplace, multi-model, Computer Use, task-aware desktop pets; remote via WeChat, Feishu, DingTalk, Telegram, WhatsApp & H5.",
+      "language": "TypeScript",
+      "license": "NOASSERTION",
+      "stars": 15861,
+      "forks": 8613,
+      "open_issues": 149,
+      "created_at": "2026-03-31T17:30:14Z",
+      "pushed_at": "2026-12-14T11:10:43Z"
     },
     {
       "full_name": "gamedev-skills/awesome-gamedev-agent-skills",
@@ -7269,8 +7269,8 @@
       "description": "Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests.",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 15815,
-      "forks": 1666,
+      "stars": 15827,
+      "forks": 1668,
       "open_issues": 7,
       "created_at": "2026-06-24T07:18:39Z",
       "pushed_at": "2026-12-16T14:58:53Z"
@@ -7293,11 +7293,11 @@
       "description": "A framework for building realtime voice AI agents \ud83e\udd16\ud83c\udf99\ufe0f\ud83d\udcf9 ",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 15613,
+      "stars": 15612,
       "forks": 4312,
       "open_issues": 311,
       "created_at": "2023-10-19T23:00:55Z",
-      "pushed_at": "2026-12-16T21:57:23Z"
+      "pushed_at": "2026-12-16T22:38:09Z"
     },
     {
       "full_name": "oblien/openship",
@@ -7333,7 +7333,7 @@
       "forks": 760,
       "open_issues": 215,
       "created_at": "2025-10-14T18:50:32Z",
-      "pushed_at": "2026-12-16T21:56:27Z"
+      "pushed_at": "2026-12-16T22:17:04Z"
     },
     {
       "full_name": "yusufkaraaslan/Skill_Seekers",
@@ -7353,7 +7353,7 @@
       "description": "Sub-50mb agentic, voice and vision intelligence for consumer devices.",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 15496,
+      "stars": 15497,
       "forks": 1145,
       "open_issues": 11,
       "created_at": "2026-02-24T04:50:47Z",
@@ -7401,11 +7401,11 @@
       "description": "List of Permanent Free LLM APIs  (API Keys)",
       "language": "JavaScript",
       "license": "CC0-1.0",
-      "stars": 15364,
+      "stars": 15366,
       "forks": 1954,
       "open_issues": 2,
       "created_at": "2026-03-21T18:14:07Z",
-      "pushed_at": "2026-12-16T21:57:13Z"
+      "pushed_at": "2026-12-16T22:15:26Z"
     },
     {
       "full_name": "google/ax",
@@ -7414,7 +7414,7 @@
       "language": "Go",
       "license": "Apache-2.0",
       "stars": 15355,
-      "forks": 865,
+      "forks": 866,
       "open_issues": 82,
       "created_at": "2026-03-30T17:55:01Z",
       "pushed_at": "2026-12-16T18:51:29Z"
@@ -7451,9 +7451,9 @@
       "license": "NOASSERTION",
       "stars": 15281,
       "forks": 3038,
-      "open_issues": 821,
+      "open_issues": 819,
       "created_at": "2023-08-16T17:14:27Z",
-      "pushed_at": "2026-12-16T21:59:05Z"
+      "pushed_at": "2026-12-16T22:52:39Z"
     },
     {
       "full_name": "Orchestra-Research/AI-Research-SKILLs",
@@ -7497,7 +7497,7 @@
       "description": "\ud83c\udfa8 The exhaustive Pattern Matching library for TypeScript, with smart type inference.",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 15234,
+      "stars": 15233,
       "forks": 190,
       "open_issues": 55,
       "created_at": "2020-05-24T16:41:02Z",
@@ -7533,7 +7533,7 @@
       "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 15140,
+      "stars": 15143,
       "forks": 2022,
       "open_issues": 99,
       "created_at": "2026-07-31T09:40:58Z",
@@ -7547,7 +7547,7 @@
       "license": "Apache-2.0",
       "stars": 15110,
       "forks": 1953,
-      "open_issues": 79,
+      "open_issues": 80,
       "created_at": "2020-10-22T14:40:03Z",
       "pushed_at": "2026-12-14T13:11:49Z"
     },
@@ -7557,7 +7557,7 @@
       "description": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 15104,
+      "stars": 15105,
       "forks": 1732,
       "open_issues": 38,
       "created_at": "2024-12-17T01:59:22Z",
@@ -7593,7 +7593,7 @@
       "description": "Use Claude Code, OpenCode, Cursor CLI, and Codex on mobile and web with CloudCLI (aka Claude Code UI). CloudCLI is a free open source webui/GUI that helps you manage your Claude Code session and projects remotely.",
       "language": "TypeScript",
       "license": "AGPL-3.0",
-      "stars": 15032,
+      "stars": 15033,
       "forks": 2238,
       "open_issues": 190,
       "created_at": "2025-06-25T12:51:12Z",
@@ -7605,7 +7605,7 @@
       "description": "The open-source hub to build & deploy GPT/LLM Agents \u26a1\ufe0f",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 15026,
+      "stars": 15025,
       "forks": 2291,
       "open_issues": 20,
       "created_at": "2016-11-16T21:57:59Z",
@@ -7617,7 +7617,7 @@
       "description": "\u5c06\u535a\u5bfc\u5341\u5e74\u79d1\u7814\u7ecf\u9a8c\u70bc\u5316\u4e3a\u53ef\u76f4\u63a5\u8c03\u7528\u7684 AI \u6280\u80fd\u3002\u4ece Idea \u6784\u601d\u5230\u8bba\u6587\u6295\u7a3f\uff0c\u4f60\u7684 AI \u79d1\u7814\u526f\u5bfc\u5e08\u3002",
       "language": "Python",
       "license": "NOASSERTION",
-      "stars": 14980,
+      "stars": 14983,
       "forks": 891,
       "open_issues": 2,
       "created_at": "2026-04-19T03:33:02Z",
@@ -7665,7 +7665,7 @@
       "description": "State-of-the-Art Deep Learning scripts organized by models - easy to train and deploy with reproducible accuracy and performance on enterprise-grade infrastructure.",
       "language": "Jupyter Notebook",
       "license": null,
-      "stars": 14904,
+      "stars": 14903,
       "forks": 3401,
       "open_issues": 253,
       "created_at": "2018-05-02T17:04:05Z",
@@ -7701,11 +7701,11 @@
       "description": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 14771,
+      "stars": 14770,
       "forks": 1203,
       "open_issues": 43,
       "created_at": "2026-07-13T22:00:13Z",
-      "pushed_at": "2026-12-16T21:58:50Z"
+      "pushed_at": "2026-12-16T22:49:39Z"
     },
     {
       "full_name": "CodebuffAI/freebuff",
@@ -7713,11 +7713,11 @@
       "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment \u2014 plus Buffy personal AI assistant. Used by 1M+ developers.",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 14768,
+      "stars": 14769,
       "forks": 1617,
       "open_issues": 225,
       "created_at": "2024-07-09T21:21:56Z",
-      "pushed_at": "2026-12-16T19:50:59Z"
+      "pushed_at": "2026-12-16T22:57:20Z"
     },
     {
       "full_name": "microsoft/agent-framework",
@@ -7809,7 +7809,7 @@
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
       "license": "MIT",
-      "stars": 14521,
+      "stars": 14522,
       "forks": 3066,
       "open_issues": 69,
       "created_at": "2025-07-10T17:53:18Z",
@@ -7833,7 +7833,7 @@
       "description": "\u672c\u9879\u76ee\u662f\u4e00\u4e2a\u9762\u5411\u5c0f\u767d\u5f00\u53d1\u8005\u7684\u5927\u6a21\u578b\u5e94\u7528\u5f00\u53d1\u6559\u7a0b\uff0c\u5728\u7ebf\u9605\u8bfb\u5730\u5740\uff1ahttps://datawhalechina.github.io/llm-universe/",
       "language": "Jupyter Notebook",
       "license": null,
-      "stars": 14398,
+      "stars": 14399,
       "forks": 1463,
       "open_issues": 9,
       "created_at": "2023-10-29T16:01:22Z",
@@ -7845,8 +7845,8 @@
       "description": "A collection of agent skills that help you build great interfaces.",
       "language": "Markdown",
       "license": "MIT",
-      "stars": 14243,
-      "forks": 570,
+      "stars": 14244,
+      "forks": 571,
       "open_issues": 1,
       "created_at": "2026-07-10T08:58:36Z",
       "pushed_at": "2026-12-12T16:30:24Z"
@@ -7881,7 +7881,7 @@
       "description": "\ud83c\udf4c World's largest Nano Banana Pro prompt library \u2014 10,000+ curated prompts with preview images, 16 languages. Google Gemini AI image generation. Free & open source.",
       "language": "TypeScript",
       "license": "NOASSERTION",
-      "stars": 14063,
+      "stars": 14064,
       "forks": 1478,
       "open_issues": 0,
       "created_at": "2025-11-23T07:17:48Z",
@@ -7893,7 +7893,7 @@
       "description": "YuE2: frontier music generation with symbolic planning, zero-shot covers, and agentic music editing.",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 14052,
+      "stars": 14053,
       "forks": 1637,
       "open_issues": 40,
       "created_at": "2025-01-23T06:21:58Z",
@@ -7906,7 +7906,7 @@
       "language": "TypeScript",
       "license": "NOASSERTION",
       "stars": 13934,
-      "forks": 2516,
+      "forks": 2517,
       "open_issues": 334,
       "created_at": "2024-09-24T20:45:31Z",
       "pushed_at": "2026-12-15T21:13:46Z"
@@ -7933,7 +7933,7 @@
       "forks": 3987,
       "open_issues": 542,
       "created_at": "2018-10-15T10:54:40Z",
-      "pushed_at": "2026-12-16T21:48:47Z"
+      "pushed_at": "2026-12-16T22:06:17Z"
     },
     {
       "full_name": "StarTrail-org/LEANN",
@@ -7942,7 +7942,7 @@
       "language": "Python",
       "license": "MIT",
       "stars": 13875,
-      "forks": 1309,
+      "forks": 1310,
       "open_issues": 39,
       "created_at": "2025-06-09T06:52:59Z",
       "pushed_at": "2026-12-15T00:56:04Z"
@@ -7953,7 +7953,7 @@
       "description": "\ud83d\udca1 All-in-one AI framework for semantic search, LLM orchestration and language model workflows",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 13850,
+      "stars": 13851,
       "forks": 1151,
       "open_issues": 4,
       "created_at": "2020-08-09T19:14:59Z",
@@ -8001,11 +8001,11 @@
       "description": "Agentic Development Environment based on OpenCode AI agent",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 13782,
+      "stars": 13783,
       "forks": 1642,
       "open_issues": 566,
       "created_at": "2025-09-11T10:34:59Z",
-      "pushed_at": "2026-12-16T16:28:24Z"
+      "pushed_at": "2026-12-16T22:51:56Z"
     },
     {
       "full_name": "mrexodia/ida-pro-mcp",
@@ -8109,11 +8109,23 @@
       "description": "\u4e2d\u6587\u5c0f\u9ed1\u602a\u8bde\u6b63\u6587\u914d\u56fe\u751f\u6210 Skill | 16:9 \u767d\u5e95\u624b\u7ed8 | \u5c11\u91cf\u7ea2\u6a59\u84dd\u6279\u6ce8 | Codex Skill",
       "language": null,
       "license": "MIT",
-      "stars": 13573,
-      "forks": 1558,
+      "stars": 13574,
+      "forks": 1559,
       "open_issues": 12,
       "created_at": "2026-05-27T22:47:56Z",
       "pushed_at": "2026-12-15T02:45:00Z"
+    },
+    {
+      "full_name": "OpenWhispr/openwhispr",
+      "url": "https://github.com/OpenWhispr/openwhispr",
+      "description": "Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform.",
+      "language": "JavaScript",
+      "license": "MIT",
+      "stars": 13565,
+      "forks": 1800,
+      "open_issues": 214,
+      "created_at": "2025-06-19T00:58:14Z",
+      "pushed_at": "2026-12-16T12:59:31Z"
     },
     {
       "full_name": "SawyerHood/draw-a-ui",
@@ -8128,16 +8140,16 @@
       "pushed_at": "2025-07-26T17:12:18Z"
     },
     {
-      "full_name": "OpenWhispr/openwhispr",
-      "url": "https://github.com/OpenWhispr/openwhispr",
-      "description": "Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform.",
-      "language": "JavaScript",
+      "full_name": "Jakeschincariol/instagram-agent-skill",
+      "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+      "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
+      "language": "Python",
       "license": "MIT",
-      "stars": 13558,
-      "forks": 1800,
-      "open_issues": 214,
-      "created_at": "2025-06-19T00:58:14Z",
-      "pushed_at": "2026-12-16T12:59:31Z"
+      "stars": 13532,
+      "forks": 2150,
+      "open_issues": 67,
+      "created_at": "2026-09-13T14:09:50Z",
+      "pushed_at": "2026-09-13T14:10:31Z"
     },
     {
       "full_name": "NVIDIA/TensorRT",
@@ -8176,18 +8188,6 @@
       "pushed_at": "2026-11-20T03:19:48Z"
     },
     {
-      "full_name": "Jakeschincariol/instagram-agent-skill",
-      "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
-      "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
-      "language": "Python",
-      "license": "MIT",
-      "stars": 13517,
-      "forks": 2148,
-      "open_issues": 67,
-      "created_at": "2026-09-13T14:09:50Z",
-      "pushed_at": "2026-09-13T14:10:31Z"
-    },
-    {
       "full_name": "FareedKhan-dev/train-llm-from-scratch",
       "url": "https://github.com/FareedKhan-dev/train-llm-from-scratch",
       "description": "A straightforward method for training your LLM, from downloading data to generating text.",
@@ -8217,7 +8217,7 @@
       "description": "All parts of Claude Code's system prompt, builtin tool descriptions, subagent prompts (Plan/Explore/Task), and utility prompts.  Updated for each Claude Code version.",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 13342,
+      "stars": 13343,
       "forks": 2047,
       "open_issues": 5,
       "created_at": "2025-11-18T21:26:33Z",
@@ -8229,7 +8229,7 @@
       "description": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
       "language": "C",
       "license": "Apache-2.0",
-      "stars": 13319,
+      "stars": 13320,
       "forks": 2072,
       "open_issues": 5,
       "created_at": "2026-08-01T09:29:38Z",
@@ -8289,7 +8289,7 @@
       "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 13062,
+      "stars": 13067,
       "forks": 1626,
       "open_issues": 10,
       "created_at": "2026-10-30T06:43:25Z",
@@ -8337,7 +8337,7 @@
       "description": "MCP Server for Computer Use in Windows",
       "language": "Python",
       "license": "MIT",
-      "stars": 12996,
+      "stars": 12997,
       "forks": 1387,
       "open_issues": 24,
       "created_at": "2025-05-13T02:27:53Z",
@@ -8349,11 +8349,11 @@
       "description": "Keep your coding agent up to date with the latest web best practices",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 12987,
+      "stars": 12986,
       "forks": 779,
       "open_issues": 323,
       "created_at": "2026-01-27T20:22:24Z",
-      "pushed_at": "2026-12-16T21:58:04Z"
+      "pushed_at": "2026-12-16T22:44:23Z"
     },
     {
       "full_name": "PaddlePaddle/PaddleFormers",
@@ -8471,7 +8471,7 @@
       "license": "NOASSERTION",
       "stars": 12743,
       "forks": 838,
-      "open_issues": 449,
+      "open_issues": 450,
       "created_at": "2020-07-06T18:40:02Z",
       "pushed_at": "2026-12-15T14:51:05Z"
     },
@@ -8481,8 +8481,8 @@
       "description": "Stealth headless browser for AI agents \u2014 bypass Cloudflare, bot detection, and anti-scraping. Drop-in Puppeteer/Playwright replacement.",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 12729,
-      "forks": 1304,
+      "stars": 12730,
+      "forks": 1305,
       "open_issues": 32,
       "created_at": "2026-01-26T07:31:13Z",
       "pushed_at": "2026-12-03T01:47:25Z"
@@ -8505,11 +8505,11 @@
       "description": "AI Observability & Evaluation",
       "language": "Python",
       "license": "NOASSERTION",
-      "stars": 12691,
-      "forks": 1402,
-      "open_issues": 1127,
+      "stars": 12692,
+      "forks": 1403,
+      "open_issues": 1129,
       "created_at": "2022-11-09T23:44:35Z",
-      "pushed_at": "2026-12-16T21:43:38Z"
+      "pushed_at": "2026-12-16T22:49:08Z"
     },
     {
       "full_name": "sapientinc/HRM",
@@ -8577,7 +8577,7 @@
       "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
       "language": "Python",
       "license": "MIT",
-      "stars": 12570,
+      "stars": 12576,
       "forks": 1021,
       "open_issues": 198,
       "created_at": "2026-11-17T09:07:41Z",
@@ -8601,7 +8601,7 @@
       "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
       "language": "Python",
       "license": "MIT",
-      "stars": 12436,
+      "stars": 12438,
       "forks": 2273,
       "open_issues": 40,
       "created_at": "2026-10-03T12:07:49Z",
@@ -8637,8 +8637,8 @@
       "description": "An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, and structured data. Supports NLP, pattern matching, and customizable pipelines.",
       "language": "Python",
       "license": "MIT",
-      "stars": 12356,
-      "forks": 1523,
+      "stars": 12357,
+      "forks": 1525,
       "open_issues": 140,
       "created_at": "2018-05-04T11:08:58Z",
       "pushed_at": "2026-12-13T05:32:37Z"
@@ -8661,7 +8661,7 @@
       "description": "Skills for Design Engineers",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 12336,
+      "stars": 12339,
       "forks": 594,
       "open_issues": 7,
       "created_at": "2026-01-07T19:35:54Z",
@@ -8673,11 +8673,11 @@
       "description": "Git. Ship. Done - Core",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 12331,
+      "stars": 12334,
       "forks": 899,
-      "open_issues": 409,
+      "open_issues": 408,
       "created_at": "2026-05-22T11:36:21Z",
-      "pushed_at": "2026-12-16T18:37:27Z"
+      "pushed_at": "2026-12-16T22:52:51Z"
     },
     {
       "full_name": "sanbuphy/learn-coding-agent",
@@ -8709,7 +8709,7 @@
       "description": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar.",
       "language": "Python",
       "license": "MIT",
-      "stars": 12295,
+      "stars": 12302,
       "forks": 2977,
       "open_issues": 57,
       "created_at": "2026-10-20T14:17:54Z",
@@ -8733,7 +8733,7 @@
       "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
       "language": "Shell",
       "license": "MIT",
-      "stars": 12260,
+      "stars": 12268,
       "forks": 426,
       "open_issues": 3,
       "created_at": "2026-08-29T23:37:01Z",
@@ -8745,7 +8745,7 @@
       "description": "\u4e00\u4e2a\u81ea\u5df1\u627e\u70ed\u70b9\u3001\u81ea\u5df1\u5199\u65e5\u62a5\u7684\u7f51\u7ad9\u6846\u67b6\u3002\u628a\u4fe1\u6e90\u548c\u7cbe\u9009\u6807\u51c6\u6362\u6210\u4f60\u7684\uff0c\u5b83\u5c31\u662f\u4f60\u7684\u884c\u4e1a\u70ed\u70b9\u7ad9\u3002",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 12258,
+      "stars": 12259,
       "forks": 2808,
       "open_issues": 0,
       "created_at": "2026-09-28T23:40:05Z",
@@ -8782,22 +8782,10 @@
       "language": "Python",
       "license": "MIT",
       "stars": 12207,
-      "forks": 1740,
+      "forks": 1741,
       "open_issues": 13,
       "created_at": "2026-03-04T05:52:35Z",
       "pushed_at": "2026-11-17T14:13:12Z"
-    },
-    {
-      "full_name": "OpenBMB/MiniCPM",
-      "url": "https://github.com/OpenBMB/MiniCPM",
-      "description": "MiniCPM5: SOTA on-device LLMs, small yet powerful.",
-      "language": "Python",
-      "license": "Apache-2.0",
-      "stars": 12146,
-      "forks": 847,
-      "open_issues": 13,
-      "created_at": "2024-01-29T08:21:15Z",
-      "pushed_at": "2026-12-14T08:50:12Z"
     },
     {
       "full_name": "doorlessai/stickman-video-director",
@@ -8805,11 +8793,23 @@
       "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
       "language": "Python",
       "license": "MIT",
-      "stars": 12146,
-      "forks": 2001,
+      "stars": 12153,
+      "forks": 2002,
       "open_issues": 0,
       "created_at": "2026-08-03T07:44:33Z",
       "pushed_at": "2026-12-16T04:54:24Z"
+    },
+    {
+      "full_name": "OpenBMB/MiniCPM",
+      "url": "https://github.com/OpenBMB/MiniCPM",
+      "description": "MiniCPM5: SOTA on-device LLMs, small yet powerful.",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "stars": 12147,
+      "forks": 847,
+      "open_issues": 13,
+      "created_at": "2024-01-29T08:21:15Z",
+      "pushed_at": "2026-12-14T08:50:12Z"
     },
     {
       "full_name": "lancedb/lancedb",
@@ -8821,7 +8821,7 @@
       "forks": 1260,
       "open_issues": 433,
       "created_at": "2023-02-28T01:15:17Z",
-      "pushed_at": "2026-12-16T22:06:00Z"
+      "pushed_at": "2026-12-16T22:50:18Z"
     },
     {
       "full_name": "cocoindex-io/cocoindex",
@@ -8877,8 +8877,8 @@
       "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "language": "Shell",
       "license": "NOASSERTION",
-      "stars": 11991,
-      "forks": 891,
+      "stars": 11992,
+      "forks": 892,
       "open_issues": 29,
       "created_at": "2026-06-06T11:29:45Z",
       "pushed_at": "2026-12-05T11:51:35Z"
@@ -8901,11 +8901,11 @@
       "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 11979,
+      "stars": 11980,
       "forks": 2157,
       "open_issues": 289,
       "created_at": "2026-08-13T06:28:56Z",
-      "pushed_at": "2026-12-16T21:58:17Z"
+      "pushed_at": "2026-12-16T22:59:18Z"
     },
     {
       "full_name": "0xJacky/nginx-ui",
@@ -8941,7 +8941,7 @@
       "forks": 1771,
       "open_issues": 523,
       "created_at": "2017-06-22T12:45:27Z",
-      "pushed_at": "2026-12-16T21:52:32Z"
+      "pushed_at": "2026-12-16T22:41:42Z"
     },
     {
       "full_name": "cobusgreyling/loop-engineering",
@@ -9010,10 +9010,10 @@
       "language": "Python",
       "license": "Apache-2.0",
       "stars": 11817,
-      "forks": 2016,
-      "open_issues": 1068,
+      "forks": 2017,
+      "open_issues": 1067,
       "created_at": "2026-06-11T12:18:13Z",
-      "pushed_at": "2026-12-16T21:54:45Z"
+      "pushed_at": "2026-12-16T23:00:04Z"
     },
     {
       "full_name": "trailhq/Trail-Code",
@@ -9069,7 +9069,7 @@
       "description": "free online AI resume editor\uff0cthe only official website is  https://magicv.art",
       "language": "TypeScript",
       "license": "NOASSERTION",
-      "stars": 11750,
+      "stars": 11751,
       "forks": 1218,
       "open_issues": 1,
       "created_at": "2024-05-19T11:13:58Z",
@@ -9093,8 +9093,8 @@
       "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
       "language": "Python",
       "license": "AGPL-3.0",
-      "stars": 11628,
-      "forks": 2285,
+      "stars": 11634,
+      "forks": 2286,
       "open_issues": 20,
       "created_at": "2026-03-12T01:24:50Z",
       "pushed_at": "2026-12-15T11:07:59Z"
@@ -9107,7 +9107,7 @@
       "license": "NOASSERTION",
       "stars": 11584,
       "forks": 1981,
-      "open_issues": 2192,
+      "open_issues": 2193,
       "created_at": "2023-01-06T09:22:30Z",
       "pushed_at": "2026-12-16T20:34:17Z"
     },
@@ -9141,7 +9141,7 @@
       "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
       "language": "Python",
       "license": "MIT",
-      "stars": 11530,
+      "stars": 11531,
       "forks": 761,
       "open_issues": 3,
       "created_at": "2026-08-07T10:29:56Z",
@@ -9201,7 +9201,7 @@
       "description": "\ud83d\udca5 Fast State-of-the-Art Tokenizers optimized for Research and Production",
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 11402,
+      "stars": 11401,
       "forks": 1321,
       "open_issues": 86,
       "created_at": "2019-11-01T17:52:20Z",
@@ -9249,11 +9249,11 @@
       "description": "An Open-Source Asynchronous Coding Agent",
       "language": "Python",
       "license": "MIT",
-      "stars": 11318,
+      "stars": 11317,
       "forks": 1325,
       "open_issues": 0,
       "created_at": "2025-05-21T21:44:24Z",
-      "pushed_at": "2026-12-16T21:57:01Z"
+      "pushed_at": "2026-12-16T22:44:08Z"
     },
     {
       "full_name": "microsoft/promptflow",
@@ -9287,9 +9287,9 @@
       "license": "Apache-2.0",
       "stars": 11266,
       "forks": 1549,
-      "open_issues": 1473,
+      "open_issues": 1484,
       "created_at": "2026-07-22T17:49:34Z",
-      "pushed_at": "2026-12-16T21:55:42Z"
+      "pushed_at": "2026-12-16T23:00:43Z"
     },
     {
       "full_name": "alibaba/spring-ai-alibaba",
@@ -9333,7 +9333,7 @@
       "description": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 11223,
+      "stars": 11224,
       "forks": 1855,
       "open_issues": 171,
       "created_at": "2026-02-20T11:05:01Z",
@@ -9345,7 +9345,7 @@
       "description": "Multi-Agent Harness for Production AI",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 11219,
+      "stars": 11218,
       "forks": 5625,
       "open_issues": 946,
       "created_at": "2026-01-12T00:04:22Z",
@@ -9361,7 +9361,7 @@
       "forks": 1885,
       "open_issues": 765,
       "created_at": "2018-10-04T21:10:30Z",
-      "pushed_at": "2026-12-16T19:02:32Z"
+      "pushed_at": "2026-12-16T22:56:52Z"
     },
     {
       "full_name": "VoltAgent/voltagent",
@@ -9441,7 +9441,7 @@
       "description": "",
       "language": "Kotlin",
       "license": "Apache-2.0",
-      "stars": 11043,
+      "stars": 11044,
       "forks": 742,
       "open_issues": 30,
       "created_at": "2026-03-16T12:41:46Z",
@@ -9465,11 +9465,11 @@
       "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
       "language": "Python",
       "license": "NOASSERTION",
-      "stars": 11002,
-      "forks": 1284,
-      "open_issues": 80,
+      "stars": 11003,
+      "forks": 1285,
+      "open_issues": 81,
       "created_at": "2026-07-15T13:38:07Z",
-      "pushed_at": "2026-12-16T19:37:00Z"
+      "pushed_at": "2026-12-16T22:53:36Z"
     },
     {
       "full_name": "Edge0-AI/Edge0",
@@ -9529,7 +9529,7 @@
       "forks": 1173,
       "open_issues": 202,
       "created_at": "2014-05-07T14:38:24Z",
-      "pushed_at": "2026-12-16T19:37:53Z"
+      "pushed_at": "2026-12-16T22:54:56Z"
     },
     {
       "full_name": "alchaincyf/zhangxuefeng-skill",

@@ -4,7 +4,11 @@
   "description": "Embeddable Postgres with real-time, reactive bindings.",
   "language": "TypeScript",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "database",
+    "postgres",
+    "wasm"
+  ],
   "stars": 16461,
   "forks": 503,
   "open_issues": 120,
@@ -17,20 +21,20 @@
   "impact": 87.17,
   "velocity": 59.67,
   "health": 59.2,
-  "global_percentile": 23.43,
+  "global_percentile": 24.14,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "Embeddable Postgres with real-time, reactive bindings.",
   "maturity": "Unknown",
-  "stars_7d": 32,
+  "stars_7d": 30,
   "stars_30d": 113,
   "stars_90d": 211,
-  "star_growth_rate_7d": 4.571428571428571,
+  "star_growth_rate_7d": 4.285714285714286,
   "star_growth_rate_30d": 4.185185185185185,
-  "star_growth_acceleration": 1.0922882427307206,
+  "star_growth_acceleration": 1.0240202275600505,
   "forks_7d": 3,
   "forks_30d": 21,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 82
+  "snapshot_count": 83
 }

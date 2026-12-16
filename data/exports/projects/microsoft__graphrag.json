@@ -4,8 +4,16 @@
   "description": "A modular graph-based Retrieval-Augmented Generation (RAG) system",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
-  "stars": 37103,
+  "topics": [
+    "graphrag",
+    "rag",
+    "llm",
+    "llms",
+    "gpt",
+    "gpt-4",
+    "gpt4"
+  ],
+  "stars": 37104,
   "forks": 3941,
   "open_issues": 42,
   "watchers": 203,
@@ -17,7 +25,7 @@
   "impact": 95.73,
   "velocity": 63.08,
   "health": 63.01,
-  "global_percentile": 67.57,
+  "global_percentile": 67.43,
   "category": "RAG",
   "sub_category": "rag framework",
   "summary": "A modular graph-based Retrieval-Augmented Generation (RAG) system",
@@ -32,5 +40,5 @@
   "forks_30d": 54,
   "days_since_last_push": 2,
   "freshness_score": 0.9801986733067553,
-  "snapshot_count": 123
+  "snapshot_count": 124
 }

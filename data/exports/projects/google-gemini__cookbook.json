@@ -4,7 +4,10 @@
   "description": "Examples and guides for using the Gemini API",
   "language": "Jupyter Notebook",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "gemini",
+    "gemini-api"
+  ],
   "stars": 18243,
   "forks": 2866,
   "open_issues": 6,
@@ -15,7 +18,7 @@
   "owner_avatar": "https://github.com/google-gemini.png",
   "radar_score": 72.66,
   "impact": 93.24,
-  "velocity": 59.36,
+  "velocity": 59.37,
   "health": 58.35,
   "global_percentile": 37.29,
   "category": "Uncategorized",
@@ -23,14 +26,14 @@
   "summary": "Examples and guides for using the Gemini API",
   "maturity": "Unknown",
   "stars_7d": 75,
-  "stars_30d": 293,
-  "stars_90d": 293,
+  "stars_30d": 291,
+  "stars_90d": 291,
   "star_growth_rate_7d": 10.714285714285714,
-  "star_growth_rate_30d": 10.10344827586207,
-  "star_growth_acceleration": 1.0604583130180398,
-  "forks_7d": 10,
-  "forks_30d": 33,
+  "star_growth_rate_30d": 10.03448275862069,
+  "star_growth_acceleration": 1.067746686303387,
+  "forks_7d": 11,
+  "forks_30d": 34,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 112
+  "snapshot_count": 113
 }

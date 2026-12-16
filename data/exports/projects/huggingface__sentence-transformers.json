@@ -14,10 +14,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/huggingface.png",
   "radar_score": 72.88,
-  "impact": 93.14,
+  "impact": 93.13,
   "velocity": 58.82,
   "health": 60.15,
-  "global_percentile": 39.29,
+  "global_percentile": 38.71,
   "category": "RAG",
   "sub_category": "vector database",
   "summary": "State-of-the-Art Embeddings, Retrieval, and Reranking",
@@ -28,9 +28,9 @@
   "star_growth_rate_7d": 4.571428571428571,
   "star_growth_rate_30d": 3.5,
   "star_growth_acceleration": 1.3061224489795917,
-  "forks_7d": 32,
-  "forks_30d": 88,
+  "forks_7d": 31,
+  "forks_30d": 86,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 108
+  "snapshot_count": 109
 }
