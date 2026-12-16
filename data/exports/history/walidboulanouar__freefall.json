@@ -1,0 +1,32 @@
+{
+  "full_name": "walidboulanouar/freefall",
+  "snapshots": [
+    {
+      "timestamp": "2026-12-16T09:48:48.057933+00:00",
+      "stars": 12001,
+      "forks": 2121,
+      "open_issues": 119,
+      "contributors": 67
+    }
+  ],
+  "scores": [
+    {
+      "timestamp": "2026-12-16T09:51:21.663420+00:00",
+      "radar_score": 79.68,
+      "impact": 86.59,
+      "velocity": 83.15,
+      "health": 63.75
+    }
+  ],
+  "growth": [
+    {
+      "timestamp": "2026-12-16T09:48:48.057933+00:00",
+      "stars_7d": 0,
+      "stars_30d": 0,
+      "stars_90d": 0,
+      "star_growth_rate_7d": 0.0,
+      "star_growth_rate_30d": 0.0,
+      "freshness_score": 1.0
+    }
+  ]
+}
