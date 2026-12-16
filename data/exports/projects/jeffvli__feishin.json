@@ -4,15 +4,8 @@
   "description": "A modern self-hosted music player.",
   "language": "TypeScript",
   "license": "GPL-3.0",
-  "topics": [
-    "jellyfin",
-    "music-player",
-    "navidrome",
-    "self-hosted",
-    "subsonic",
-    "subsonic-client"
-  ],
-  "stars": 10678,
+  "topics": [],
+  "stars": 10679,
   "forks": 644,
   "open_issues": 318,
   "watchers": 41,

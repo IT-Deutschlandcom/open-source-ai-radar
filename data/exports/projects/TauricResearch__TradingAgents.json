@@ -4,15 +4,8 @@
   "description": "TradingAgents: Towards Agentic Finance Research",
   "language": "TypeScript",
   "license": "Apache-2.0",
-  "topics": [
-    "agent",
-    "finance",
-    "llm",
-    "multiagent",
-    "trading",
-    "investment"
-  ],
-  "stars": 126441,
+  "topics": [],
+  "stars": 126447,
   "forks": 24164,
   "open_issues": 60,
   "watchers": 934,

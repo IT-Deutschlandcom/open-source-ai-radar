@@ -4,15 +4,9 @@
   "description": "The self-managing agent platform",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [
-    "developer-tools",
-    "python",
-    "agents",
-    "ai",
-    "ai-agents"
-  ],
-  "stars": 43519,
-  "forks": 6457,
+  "topics": [],
+  "stars": 43521,
+  "forks": 6458,
   "open_issues": 1131,
   "watchers": 237,
   "created_at": "2022-05-04T15:23:02Z",

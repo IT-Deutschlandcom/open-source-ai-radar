@@ -4,12 +4,8 @@
   "description": "A framework for few-shot evaluation of language models.",
   "language": "Python",
   "license": "MIT",
-  "topics": [
-    "evaluation-framework",
-    "language-model",
-    "transformer"
-  ],
-  "stars": 14680,
+  "topics": [],
+  "stars": 14682,
   "forks": 3941,
   "open_issues": 708,
   "watchers": 53,
