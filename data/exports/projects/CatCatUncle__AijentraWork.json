@@ -1,7 +1,7 @@
 {
   "full_name": "CatCatUncle/AijentraWork",
   "url": "https://github.com/CatCatUncle/AijentraWork",
-  "description": "艾景特工作 Aijentra Work（原 OpenWorkBuddy）· 企业 AI 智能体搭建与私有化部署 · Self-hosted AI Agent Platform",
+  "description": "艾景特工作（又称艾景特办公）Aijentra Work · 原 OpenWorkBuddy｜本地 AI 办公智能体，交付可编辑的 PPT、Word、Excel，支持企业私有化部署与商业授权 · Self-hosted AI office agent",
   "language": "JavaScript",
   "license": "NOASSERTION",
   "topics": [],
@@ -10,7 +10,7 @@
   "open_issues": 9,
   "watchers": 12,
   "created_at": "2026-08-10T08:18:25Z",
-  "pushed_at": "2026-12-15T09:38:15Z",
+  "pushed_at": "2026-12-16T11:27:46Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/CatCatUncle.png",
   "radar_score": 0,

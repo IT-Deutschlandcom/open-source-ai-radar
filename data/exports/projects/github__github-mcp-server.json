@@ -4,14 +4,10 @@
   "description": "GitHub's official MCP Server",
   "language": "Go",
   "license": "MIT",
-  "topics": [
-    "github",
-    "mcp",
-    "mcp-server"
-  ],
-  "stars": 35310,
-  "forks": 5559,
-  "open_issues": 264,
+  "topics": [],
+  "stars": 35314,
+  "forks": 5561,
+  "open_issues": 263,
   "watchers": 423,
   "created_at": "2025-03-04T16:42:04Z",
   "pushed_at": "2026-12-15T22:33:57Z",

@@ -4,14 +4,8 @@
   "description": "runs anywhere. uses anything",
   "language": "TypeScript",
   "license": "NOASSERTION",
-  "topics": [
-    "ai",
-    "ai-agent",
-    "ai-tools",
-    "cli",
-    "coding"
-  ],
-  "stars": 34808,
+  "topics": [],
+  "stars": 34809,
   "forks": 9142,
   "open_issues": 17,
   "watchers": 220,

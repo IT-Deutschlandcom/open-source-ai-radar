@@ -4,13 +4,9 @@
   "description": "📚 从零开始构建大模型",
   "language": "Jupyter Notebook",
   "license": "NOASSERTION",
-  "topics": [
-    "agent",
-    "llm",
-    "rag"
-  ],
-  "stars": 35336,
-  "forks": 3368,
+  "topics": [],
+  "stars": 35340,
+  "forks": 3369,
   "open_issues": 2,
   "watchers": 95,
   "created_at": "2024-05-28T03:22:50Z",
