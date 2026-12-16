@@ -5,16 +5,24 @@
     <link>https://erbharatmalhotra.github.io/open-source-ai-radar/</link>
     <description>Trending open-source AI projects ranked by velocity</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:01:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:45:47 +0000</lastBuildDate>
     <atom:link href="https://erbharatmalhotra.github.io/open-source-ai-radar/api/feed.xml"
                rel="self" type="application/rss+xml"/>
     <item>
-      <title>Kuberwastaken/claurst</title>
-      <link>https://github.com/Kuberwastaken/claurst</link>
-      <description>Agentic Coding for Builders who Ship</description>
+      <title>claude-code-best/claude-code</title>
+      <link>https://github.com/claude-code-best/claude-code</link>
+      <description>原汁原昧 Claude Code 可运行,可构建, 可调试版; 生产级工程化, 企业级可靠性; 安全无毒, 内存泄露修复</description>
       <category>AI Coding Tools</category>
-      <pubDate>2026-12-14T12:59:51Z</pubDate>
-      <guid>https://github.com/Kuberwastaken/claurst</guid>
+      <pubDate>2026-12-14T02:20:20Z</pubDate>
+      <guid>https://github.com/claude-code-best/claude-code</guid>
+    </item>
+    <item>
+      <title>NanmiCoder/cc-haha</title>
+      <link>https://github.com/NanmiCoder/cc-haha</link>
+      <description>本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi-agent teams, Git wo</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-12-14T11:10:43Z</pubDate>
+      <guid>https://github.com/NanmiCoder/cc-haha</guid>
     </item>
     <item>
       <title>ZhuLinsen/daily_stock_analysis</title>
@@ -37,7 +45,7 @@
       <link>https://github.com/microsoft/FreeHand</link>
       <description>The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itsel</description>
       <category>AI Coding Tools</category>
-      <pubDate>2026-12-16T03:46:48Z</pubDate>
+      <pubDate>2026-12-16T07:15:44Z</pubDate>
       <guid>https://github.com/microsoft/FreeHand</guid>
     </item>
     <item>
@@ -65,28 +73,20 @@
       <guid>https://github.com/wrong-nebula/sculta</guid>
     </item>
     <item>
+      <title>nanocoai/nanoclaw</title>
+      <link>https://github.com/nanocoai/nanoclaw</link>
+      <description>Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to </description>
+      <category>Uncategorized</category>
+      <pubDate>2026-12-15T18:30:08Z</pubDate>
+      <guid>https://github.com/nanocoai/nanoclaw</guid>
+    </item>
+    <item>
       <title>tangency-labs/solidcraft</title>
       <link>https://github.com/tangency-labs/solidcraft</link>
       <description>SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.</description>
       <category>MCP</category>
-      <pubDate>2026-12-16T06:55:58Z</pubDate>
+      <pubDate>2026-12-16T07:36:57Z</pubDate>
       <guid>https://github.com/tangency-labs/solidcraft</guid>
-    </item>
-    <item>
-      <title>gary23w/f-ck_data_brokers</title>
-      <link>https://github.com/gary23w/f-ck_data_brokers</link>
-      <description>f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.</description>
-      <category>Uncategorized</category>
-      <pubDate>2026-12-15T12:37:31Z</pubDate>
-      <guid>https://github.com/gary23w/f-ck_data_brokers</guid>
-    </item>
-    <item>
-      <title>wangzan101/Mika</title>
-      <link>https://github.com/wangzan101/Mika</link>
-      <description>An on-device AI agent for Android that operates apps and the web to get things done for you.</description>
-      <category>Local AI</category>
-      <pubDate>2026-12-15T23:58:27Z</pubDate>
-      <guid>https://github.com/wangzan101/Mika</guid>
     </item>
     <item>
       <title>awesome-dsh-plugin/awesome-dsh-plugin</title>
@@ -105,28 +105,12 @@
       <guid>https://github.com/yetone/magpie</guid>
     </item>
     <item>
-      <title>Fei-Craft/DS-Bot</title>
-      <link>https://github.com/Fei-Craft/DS-Bot</link>
-      <description>A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.</description>
-      <category>LLM Frameworks</category>
-      <pubDate>2026-12-16T04:35:28Z</pubDate>
-      <guid>https://github.com/Fei-Craft/DS-Bot</guid>
-    </item>
-    <item>
       <title>erkamyaman/rust-anything</title>
       <link>https://github.com/erkamyaman/rust-anything</link>
       <description>Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.</description>
       <category>Uncategorized</category>
       <pubDate>2026-12-16T00:34:18Z</pubDate>
       <guid>https://github.com/erkamyaman/rust-anything</guid>
-    </item>
-    <item>
-      <title>anhao/ai-pose-gallery-zh</title>
-      <link>https://github.com/anhao/ai-pose-gallery-zh</link>
-      <description>Open-source AI Character Reference Workbench (React/TS/Cloudflare Workers) &amp; ComfyUI Custom Node Plugin — Pose, Costume &amp; Portrait 3-in-1 studio with OpenAI GPT Image, Gemini, PixAI &amp; ComfyUI support </description>
-      <category>Uncategorized</category>
-      <pubDate>2026-12-13T16:23:52Z</pubDate>
-      <guid>https://github.com/anhao/ai-pose-gallery-zh</guid>
     </item>
     <item>
       <title>Gathin23/cleanyourtv</title>
@@ -141,7 +125,7 @@
       <link>https://github.com/morluto/rea</link>
       <description>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-16T06:51:51Z</pubDate>
+      <pubDate>2026-12-16T07:33:36Z</pubDate>
       <guid>https://github.com/morluto/rea</guid>
     </item>
     <item>
@@ -157,16 +141,32 @@
       <link>https://github.com/Wei-Shaw/sub2api</link>
       <description>Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-16T06:06:33Z</pubDate>
+      <pubDate>2026-12-16T07:21:08Z</pubDate>
       <guid>https://github.com/Wei-Shaw/sub2api</guid>
     </item>
     <item>
-      <title>vercel-labs/ui</title>
-      <link>https://github.com/vercel-labs/ui</link>
-      <description>A library of behaviors for agents to build and drive the next generation of user interfaces.</description>
-      <category>Uncategorized</category>
-      <pubDate>2026-12-14T16:15:01Z</pubDate>
-      <guid>https://github.com/vercel-labs/ui</guid>
+      <title>decolua/9router</title>
+      <link>https://github.com/decolua/9router</link>
+      <description>Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-12-15T09:39:01Z</pubDate>
+      <guid>https://github.com/decolua/9router</guid>
+    </item>
+    <item>
+      <title>sgl-project/sglang</title>
+      <link>https://github.com/sgl-project/sglang</link>
+      <description>SGLang is a high-performance serving framework for large language models and multimodal models.</description>
+      <category>Multimodal AI</category>
+      <pubDate>2026-12-16T07:22:21Z</pubDate>
+      <guid>https://github.com/sgl-project/sglang</guid>
+    </item>
+    <item>
+      <title>career-ops-hq/career-ops</title>
+      <link>https://github.com/career-ops-hq/career-ops</link>
+      <description>Open-source AI job search agent and job finder with a shared map of who&apos;s hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-frie</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-12-16T07:23:44Z</pubDate>
+      <guid>https://github.com/career-ops-hq/career-ops</guid>
     </item>
   </channel>
 </rss>

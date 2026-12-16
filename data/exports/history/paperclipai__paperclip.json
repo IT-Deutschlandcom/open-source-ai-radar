@@ -2,13 +2,6 @@
   "full_name": "paperclipai/paperclip",
   "snapshots": [
     {
-      "timestamp": "2026-11-22T17:40:39.055235+00:00",
-      "stars": 115892,
-      "forks": 19237,
-      "open_issues": 4033,
-      "contributors": 265
-    },
-    {
       "timestamp": "2026-11-22T21:25:10.424102+00:00",
       "stars": 115938,
       "forks": 19249,
@@ -629,6 +622,13 @@
       "stars": 122229,
       "forks": 20425,
       "open_issues": 4308,
+      "contributors": 363
+    },
+    {
+      "timestamp": "2026-12-16T07:34:57.386133+00:00",
+      "stars": 122261,
+      "forks": 20428,
+      "open_issues": 4313,
       "contributors": 363
     }
   ],
@@ -1629,6 +1629,13 @@
     },
     {
       "timestamp": "2026-12-16T04:51:52.897590+00:00",
+      "radar_score": 81.05,
+      "impact": 99.24,
+      "velocity": 72.63,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-16T07:45:26.630271+00:00",
       "radar_score": 81.05,
       "impact": 99.24,
       "velocity": 72.63,
@@ -2921,6 +2928,15 @@
       "stars_90d": 6422,
       "star_growth_rate_7d": 276.57142857142856,
       "star_growth_rate_30d": 279.2173913043478,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-16T07:34:57.386133+00:00",
+      "stars_7d": 1850,
+      "stars_30d": 6369,
+      "stars_90d": 6369,
+      "star_growth_rate_7d": 264.2857142857143,
+      "star_growth_rate_30d": 276.9130434782609,
       "freshness_score": 1.0
     }
   ]
