@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:01:00.378429+00:00",
+  "generated_at": "2026-12-16T22:09:01.809818+00:00",
   "rising_stars_count": 25,
   "hidden_gems_count": 0,
   "losing_momentum_count": 0,
@@ -16,7 +16,7 @@
       "radar_score": 82.86,
       "global_percentile": 99.71,
       "category_percentile": 0.0,
-      "stars": 77423,
+      "stars": 77424,
       "forks": 60061,
       "language": "Python",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
@@ -34,8 +34,8 @@
       "radar_score": 81.51,
       "global_percentile": 99.43,
       "category_percentile": 0.0,
-      "stars": 17230,
-      "forks": 3082,
+      "stars": 17754,
+      "forks": 3187,
       "language": "Python",
       "url": "https://github.com/walidboulanouar/freefall",
       "category": "Uncategorized",
@@ -71,7 +71,7 @@
       "global_percentile": 98.14,
       "category_percentile": 0.0,
       "stars": 10371,
-      "forks": 7609,
+      "forks": 7610,
       "language": "Rust",
       "url": "https://github.com/Kuberwastaken/claurst",
       "category": "AI Coding Tools",
@@ -88,8 +88,8 @@
       "radar_score": 83.14,
       "global_percentile": 99.86,
       "category_percentile": 0.0,
-      "stars": 43864,
-      "forks": 15786,
+      "stars": 43958,
+      "forks": 15816,
       "language": "Go",
       "url": "https://github.com/BaaRai/ARTEX",
       "category": "Uncategorized",
@@ -101,11 +101,11 @@
   "categories": [
     {
       "category": "Uncategorized",
-      "count": 1954
+      "count": 1955
     },
     {
       "category": "AI Coding Tools",
-      "count": 1263
+      "count": 1264
     },
     {
       "category": "LLM Frameworks",
@@ -113,15 +113,15 @@
     },
     {
       "category": "MCP",
-      "count": 746
+      "count": 749
     },
     {
       "category": "AI Agents",
-      "count": 720
+      "count": 721
     },
     {
       "category": "Local AI",
-      "count": 617
+      "count": 618
     },
     {
       "category": "RAG",

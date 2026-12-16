@@ -4,15 +4,8 @@
   "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [
-    "apple-silicon",
-    "inference-server",
-    "llm",
-    "macos",
-    "mlx",
-    "openai-api"
-  ],
-  "stars": 25860,
+  "topics": [],
+  "stars": 25862,
   "forks": 2521,
   "open_issues": 311,
   "watchers": 119,

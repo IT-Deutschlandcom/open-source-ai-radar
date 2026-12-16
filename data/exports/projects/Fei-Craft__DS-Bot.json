@@ -4,13 +4,8 @@
   "description": "A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.",
   "language": "JavaScript",
   "license": "Apache-2.0",
-  "topics": [
-    "bot",
-    "deepseek-harness",
-    "dsh-plugin",
-    "multi-agent"
-  ],
-  "stars": 10561,
+  "topics": [],
+  "stars": 10563,
   "forks": 1093,
   "open_issues": 513,
   "watchers": 28,

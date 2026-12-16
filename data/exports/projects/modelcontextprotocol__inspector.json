@@ -4,15 +4,8 @@
   "description": "Deterministic testing tools for MCP servers",
   "language": "TypeScript",
   "license": "NOASSERTION",
-  "topics": [
-    "tool",
-    "debug",
-    "mcp",
-    "cli",
-    "tui",
-    "web"
-  ],
-  "stars": 11504,
+  "topics": [],
+  "stars": 11506,
   "forks": 1614,
   "open_issues": 22,
   "watchers": 70,
