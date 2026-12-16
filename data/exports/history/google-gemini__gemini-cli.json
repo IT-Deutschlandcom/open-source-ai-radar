@@ -2,13 +2,6 @@
   "full_name": "google-gemini/gemini-cli",
   "snapshots": [
     {
-      "timestamp": "2026-11-21T21:20:35.721380+00:00",
-      "stars": 108974,
-      "forks": 14968,
-      "open_issues": 463,
-      "contributors": 715
-    },
-    {
       "timestamp": "2026-11-22T01:49:03.221960+00:00",
       "stars": 108975,
       "forks": 14967,
@@ -629,6 +622,13 @@
       "stars": 110003,
       "forks": 15166,
       "open_issues": 537,
+      "contributors": 719
+    },
+    {
+      "timestamp": "2026-12-16T04:41:36.199850+00:00",
+      "stars": 110016,
+      "forks": 15166,
+      "open_issues": 535,
       "contributors": 719
     }
   ],
@@ -1608,6 +1608,13 @@
     },
     {
       "timestamp": "2026-12-16T00:17:44.944759+00:00",
+      "radar_score": 79.37,
+      "impact": 99.14,
+      "velocity": 67.94,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-16T04:51:52.897590+00:00",
       "radar_score": 79.37,
       "impact": 99.14,
       "velocity": 67.94,
@@ -2873,6 +2880,15 @@
       "stars_90d": 1037,
       "star_growth_rate_7d": 35.714285714285715,
       "star_growth_rate_30d": 43.208333333333336,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-16T04:41:36.199850+00:00",
+      "stars_7d": 263,
+      "stars_30d": 1042,
+      "stars_90d": 1042,
+      "star_growth_rate_7d": 37.57142857142857,
+      "star_growth_rate_30d": 43.416666666666664,
       "freshness_score": 1.0
     }
   ]

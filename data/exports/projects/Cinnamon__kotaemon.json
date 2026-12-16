@@ -22,7 +22,7 @@
   "impact": 93.09,
   "velocity": 52.78,
   "health": 41.23,
-  "global_percentile": 9.14,
+  "global_percentile": 9.43,
   "category": "RAG",
   "sub_category": "rag framework",
   "summary": "An open-source RAG-based tool for chatting with your documents.",
@@ -37,5 +37,5 @@
   "forks_30d": 8,
   "days_since_last_push": 154,
   "freshness_score": 0.21438110142697794,
-  "snapshot_count": 80
+  "snapshot_count": 81
 }

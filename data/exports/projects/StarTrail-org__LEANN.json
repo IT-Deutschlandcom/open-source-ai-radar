@@ -30,11 +30,11 @@
   "pushed_at": "2026-12-15T00:56:04Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/StarTrail-org.png",
-  "radar_score": 73.98,
+  "radar_score": 73.89,
   "impact": 89.29,
-  "velocity": 63.8,
-  "health": 63.75,
-  "global_percentile": 46.0,
+  "velocity": 63.79,
+  "health": 63.38,
+  "global_percentile": 47.43,
   "category": "RAG",
   "sub_category": "vector database",
   "summary": "[MLsys2026 Best Paper]: https://arxiv.org/abs/2506.08276. RAG on Everything with LEANN. Enjoy 97% storage savings while running a fast, accurate, and 100% private RAG application on your personal device.",
@@ -47,7 +47,7 @@
   "star_growth_acceleration": 0.989010989010989,
   "forks_7d": 11,
   "forks_30d": 24,
-  "days_since_last_push": 0,
-  "freshness_score": 1.0,
-  "snapshot_count": 83
+  "days_since_last_push": 1,
+  "freshness_score": 0.9900498337491681,
+  "snapshot_count": 84
 }

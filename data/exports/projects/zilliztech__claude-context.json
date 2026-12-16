@@ -36,9 +36,9 @@
   "owner_avatar": "https://github.com/zilliztech.png",
   "radar_score": 68.59,
   "impact": 87.52,
-  "velocity": 55.24,
+  "velocity": 55.23,
   "health": 56.99,
-  "global_percentile": 16.14,
+  "global_percentile": 16.29,
   "category": "AI Coding Tools",
   "sub_category": "",
   "summary": "Code search MCP for Claude Code. Make entire codebase the context for any coding agent.",
@@ -53,5 +53,5 @@
   "forks_30d": 10,
   "days_since_last_push": 21,
   "freshness_score": 0.8105842459701871,
-  "snapshot_count": 79
+  "snapshot_count": 80
 }

@@ -8,7 +8,7 @@
     "gemini",
     "gemini-api"
   ],
-  "stars": 18425,
+  "stars": 18426,
   "forks": 3060,
   "open_issues": 29,
   "watchers": 117,
@@ -25,15 +25,15 @@
   "sub_category": "",
   "summary": "Get started with building Fullstack Agents using Gemini 2.5 and LangGraph",
   "maturity": "Unknown",
-  "stars_7d": 16,
-  "stars_30d": 57,
-  "stars_90d": 56,
-  "star_growth_rate_7d": 2.2857142857142856,
-  "star_growth_rate_30d": 1.9,
-  "star_growth_acceleration": 1.2030075187969924,
+  "stars_7d": 17,
+  "stars_30d": 58,
+  "stars_90d": 57,
+  "star_growth_rate_7d": 2.4285714285714284,
+  "star_growth_rate_30d": 1.9333333333333333,
+  "star_growth_acceleration": 1.2561576354679802,
   "forks_7d": -1,
   "forks_30d": 4,
   "days_since_last_push": 184,
   "freshness_score": 0.15881742610692068,
-  "snapshot_count": 72
+  "snapshot_count": 73
 }

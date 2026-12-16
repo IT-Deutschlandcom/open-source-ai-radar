@@ -30,9 +30,9 @@
   "owner_avatar": "https://github.com/gogs.png",
   "radar_score": 75.83,
   "impact": 97.59,
-  "velocity": 59.61,
+  "velocity": 59.6,
   "health": 63.75,
-  "global_percentile": 64.43,
+  "global_percentile": 65.43,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "The painless way to host your own Git service",
@@ -47,5 +47,5 @@
   "forks_30d": -2,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 79
+  "snapshot_count": 80
 }

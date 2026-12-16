@@ -14,7 +14,7 @@
     "grok",
     "llm-agents"
   ],
-  "stars": 47687,
+  "stars": 47705,
   "forks": 2784,
   "open_issues": 2,
   "watchers": 186,
@@ -31,15 +31,15 @@
   "sub_category": "",
   "summary": "免费大模型API，支持免费调用GPT、DeepSeek等主流模型，免费额度10000点，每日刷新！另付费价格最低官方1-2折！",
   "maturity": "Unknown",
-  "stars_7d": 343,
-  "stars_30d": 1229,
-  "stars_90d": 1229,
-  "star_growth_rate_7d": 49.0,
-  "star_growth_rate_30d": 51.208333333333336,
-  "star_growth_acceleration": 0.9568755085435313,
+  "stars_7d": 361,
+  "stars_30d": 1227,
+  "stars_90d": 1227,
+  "star_growth_rate_7d": 51.57142857142857,
+  "star_growth_rate_30d": 51.125,
+  "star_growth_acceleration": 1.0087320991966469,
   "forks_7d": 1,
   "forks_30d": 3,
   "days_since_last_push": 46,
   "freshness_score": 0.631283645506926,
-  "snapshot_count": 135
+  "snapshot_count": 136
 }
