@@ -4,7 +4,12 @@
   "description": "🖥️ Run AI Agent in your browser.",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "ai-agent",
+    "browser-automation",
+    "browser-use-box",
+    "cloud-browser"
+  ],
   "stars": 16696,
   "forks": 2762,
   "open_issues": 271,
@@ -13,11 +18,11 @@
   "pushed_at": "2026-12-11T17:40:59Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/browser-use.png",
-  "radar_score": 74.66,
+  "radar_score": 74.58,
   "impact": 92.15,
   "velocity": 63.77,
-  "health": 61.94,
-  "global_percentile": 53.57,
+  "health": 61.6,
+  "global_percentile": 52.71,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "🖥️ Run AI Agent in your browser.",
@@ -30,7 +35,7 @@
   "star_growth_acceleration": 0.6214285714285713,
   "forks_7d": -1,
   "forks_30d": 7,
-  "days_since_last_push": 5,
-  "freshness_score": 0.951229424500714,
-  "snapshot_count": 77
+  "days_since_last_push": 6,
+  "freshness_score": 0.9417645335842487,
+  "snapshot_count": 78
 }
