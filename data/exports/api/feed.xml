@@ -5,7 +5,7 @@
     <link>https://erbharatmalhotra.github.io/open-source-ai-radar/</link>
     <description>Trending open-source AI projects ranked by velocity</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 02:10:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:21:27 +0000</lastBuildDate>
     <atom:link href="https://erbharatmalhotra.github.io/open-source-ai-radar/api/feed.xml"
                rel="self" type="application/rss+xml"/>
     <item>
@@ -21,7 +21,7 @@
       <link>https://github.com/walidboulanouar/freefall</link>
       <description>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-16T21:40:52Z</pubDate>
+      <pubDate>2026-12-17T06:28:26Z</pubDate>
       <guid>https://github.com/walidboulanouar/freefall</guid>
     </item>
     <item>
@@ -29,7 +29,7 @@
       <link>https://github.com/BaaRai/ARTEX</link>
       <description>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-17T01:24:07Z</pubDate>
+      <pubDate>2026-12-17T04:30:35Z</pubDate>
       <guid>https://github.com/BaaRai/ARTEX</guid>
     </item>
     <item>
@@ -53,7 +53,7 @@
       <link>https://github.com/rocketride-org/rocketride-server</link>
       <description>RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.</description>
       <category>AI Agents</category>
-      <pubDate>2026-12-17T01:59:24Z</pubDate>
+      <pubDate>2026-12-17T08:03:07Z</pubDate>
       <guid>https://github.com/rocketride-org/rocketride-server</guid>
     </item>
     <item>
@@ -61,7 +61,7 @@
       <link>https://github.com/kingcharleslzy-ai/dsh-purge</link>
       <description>dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-17T01:39:57Z</pubDate>
+      <pubDate>2026-12-17T04:17:50Z</pubDate>
       <guid>https://github.com/kingcharleslzy-ai/dsh-purge</guid>
     </item>
     <item>
@@ -69,7 +69,7 @@
       <link>https://github.com/alesha-pro/llm.asm</link>
       <description>Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM &amp; SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-re</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-17T00:30:27Z</pubDate>
+      <pubDate>2026-12-17T06:46:45Z</pubDate>
       <guid>https://github.com/alesha-pro/llm.asm</guid>
     </item>
     <item>
@@ -101,7 +101,7 @@
       <link>https://github.com/nexu-io/opengame</link>
       <description>The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D &amp; mini-games to TapTap, WeChat</description>
       <category>AI Coding Tools</category>
-      <pubDate>2026-12-17T01:55:25Z</pubDate>
+      <pubDate>2026-12-17T07:48:12Z</pubDate>
       <guid>https://github.com/nexu-io/opengame</guid>
     </item>
     <item>
@@ -109,7 +109,7 @@
       <link>https://github.com/tangency-labs/solidcraft</link>
       <description>SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.</description>
       <category>MCP</category>
-      <pubDate>2026-12-17T01:52:22Z</pubDate>
+      <pubDate>2026-12-17T08:14:18Z</pubDate>
       <guid>https://github.com/tangency-labs/solidcraft</guid>
     </item>
     <item>
@@ -117,7 +117,7 @@
       <link>https://github.com/jesdga95/basalt</link>
       <description>Local inference engine optimized for NVIDIA Blackwell</description>
       <category>Local AI</category>
-      <pubDate>2026-12-17T02:08:10Z</pubDate>
+      <pubDate>2026-12-17T07:23:08Z</pubDate>
       <guid>https://github.com/jesdga95/basalt</guid>
     </item>
     <item>
@@ -141,7 +141,7 @@
       <link>https://github.com/n8n-io/nod</link>
       <description>Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By </description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-16T23:07:09Z</pubDate>
+      <pubDate>2026-12-17T08:10:41Z</pubDate>
       <guid>https://github.com/n8n-io/nod</guid>
     </item>
     <item>
@@ -157,7 +157,7 @@
       <link>https://github.com/yetone/magpie</link>
       <description>Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.</description>
       <category>AI Coding Tools</category>
-      <pubDate>2026-12-17T01:28:32Z</pubDate>
+      <pubDate>2026-12-17T03:47:45Z</pubDate>
       <guid>https://github.com/yetone/magpie</guid>
     </item>
     <item>

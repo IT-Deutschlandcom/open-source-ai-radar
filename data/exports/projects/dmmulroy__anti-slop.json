@@ -4,12 +4,7 @@
   "description": "Opinionated Oxlint rules for rejecting low-evidence TypeScript and JavaScript patterns",
   "language": "TypeScript",
   "license": "MIT",
-  "topics": [
-    "agent-skills",
-    "linting",
-    "oxlint",
-    "typescript"
-  ],
+  "topics": [],
   "stars": 6769,
   "forks": 192,
   "open_issues": 17,

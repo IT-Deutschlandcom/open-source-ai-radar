@@ -4,15 +4,9 @@
   "description": "Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.",
   "language": null,
   "license": "Apache-2.0",
-  "topics": [
-    "course",
-    "llm",
-    "machine-learning",
-    "roadmap",
-    "large-language-models"
-  ],
-  "stars": 85762,
-  "forks": 9975,
+  "topics": [],
+  "stars": 85769,
+  "forks": 9976,
   "open_issues": 67,
   "watchers": 763,
   "created_at": "2023-06-17T22:16:25Z",
