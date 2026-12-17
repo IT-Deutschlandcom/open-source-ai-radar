@@ -25,11 +25,11 @@
   "pushed_at": "2026-11-20T23:18:43Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/gvergnaud.png",
-  "radar_score": 60.35,
+  "radar_score": 60.28,
   "impact": 81.12,
   "velocity": 43.01,
-  "health": 51.38,
-  "global_percentile": 1.14,
+  "health": 51.13,
+  "global_percentile": 5.14,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "🎨 The exhaustive Pattern Matching library for TypeScript, with smart type inference.",
@@ -42,7 +42,7 @@
   "star_growth_acceleration": 3.7976190476190474,
   "forks_7d": 4,
   "forks_30d": 8,
-  "days_since_last_push": 25,
-  "freshness_score": 0.7788007830714049,
-  "snapshot_count": 47
+  "days_since_last_push": 26,
+  "freshness_score": 0.7710515858035663,
+  "snapshot_count": 48
 }

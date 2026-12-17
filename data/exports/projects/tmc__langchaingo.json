@@ -4,7 +4,12 @@
   "description": "LangChain for Go, the easiest way to write LLM-based programs in Go",
   "language": "Go",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "ai",
+    "go",
+    "golang",
+    "langchain"
+  ],
   "stars": 9826,
   "forks": 1181,
   "open_issues": 240,
@@ -17,7 +22,7 @@
   "impact": 87.49,
   "velocity": 56.76,
   "health": 63.38,
-  "global_percentile": 24.57,
+  "global_percentile": 34.43,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "LangChain for Go, the easiest way to write LLM-based programs in Go",
@@ -26,11 +31,11 @@
   "stars_30d": 42,
   "stars_90d": 53,
   "star_growth_rate_7d": 1.8571428571428572,
-  "star_growth_rate_30d": 1.4482758620689655,
-  "star_growth_acceleration": 1.282312925170068,
+  "star_growth_rate_30d": 1.4,
+  "star_growth_acceleration": 1.326530612244898,
   "forks_7d": 6,
   "forks_30d": 15,
   "days_since_last_push": 1,
   "freshness_score": 0.9900498337491681,
-  "snapshot_count": 54
+  "snapshot_count": 55
 }

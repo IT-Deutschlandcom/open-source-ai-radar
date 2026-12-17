@@ -2,13 +2,6 @@
   "full_name": "affaan-m/ECC",
   "snapshots": [
     {
-      "timestamp": "2026-11-24T02:41:06.950699+00:00",
-      "stars": 309613,
-      "forks": 45547,
-      "open_issues": 102,
-      "contributors": 522
-    },
-    {
       "timestamp": "2026-11-24T05:41:25.814231+00:00",
       "stars": 309688,
       "forks": 45549,
@@ -628,6 +621,13 @@
       "timestamp": "2026-12-16T22:49:58.455681+00:00",
       "stars": 323925,
       "forks": 47378,
+      "open_issues": 125,
+      "contributors": 537
+    },
+    {
+      "timestamp": "2026-12-17T01:58:56.965338+00:00",
+      "stars": 323966,
+      "forks": 47384,
       "open_issues": 125,
       "contributors": 537
     }
@@ -1664,6 +1664,13 @@
     },
     {
       "timestamp": "2026-12-16T23:01:35.037099+00:00",
+      "radar_score": 79.29,
+      "impact": 99.9,
+      "velocity": 70.68,
+      "health": 58.35
+    },
+    {
+      "timestamp": "2026-12-17T02:10:15.181455+00:00",
       "radar_score": 79.29,
       "impact": 99.9,
       "velocity": 70.68,
@@ -3001,6 +3008,15 @@
       "stars_90d": 14401,
       "star_growth_rate_7d": 623.1428571428571,
       "star_growth_rate_30d": 626.1304347826087,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-17T01:58:56.965338+00:00",
+      "stars_7d": 4263,
+      "stars_30d": 14353,
+      "stars_90d": 14353,
+      "star_growth_rate_7d": 609.0,
+      "star_growth_rate_30d": 652.4090909090909,
       "freshness_score": 1.0
     }
   ]
