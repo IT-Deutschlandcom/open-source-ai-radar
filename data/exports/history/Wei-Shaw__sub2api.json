@@ -2,13 +2,6 @@
   "full_name": "Wei-Shaw/sub2api",
   "snapshots": [
     {
-      "timestamp": "2026-11-22T17:42:49.353399+00:00",
-      "stars": 46443,
-      "forks": 10088,
-      "open_issues": 2852,
-      "contributors": 496
-    },
-    {
       "timestamp": "2026-11-22T21:27:26.901171+00:00",
       "stars": 46447,
       "forks": 10090,
@@ -629,6 +622,13 @@
       "stars": 47649,
       "forks": 10381,
       "open_issues": 2937,
+      "contributors": 537
+    },
+    {
+      "timestamp": "2026-12-17T16:23:29.445220+00:00",
+      "stars": 47672,
+      "forks": 10386,
+      "open_issues": 2941,
       "contributors": 537
     }
   ],
@@ -1582,6 +1582,13 @@
       "timestamp": "2026-12-17T11:02:51.067840+00:00",
       "radar_score": 79.38,
       "impact": 95.98,
+      "velocity": 74.14,
+      "health": 60.15
+    },
+    {
+      "timestamp": "2026-12-17T16:32:48.144389+00:00",
+      "radar_score": 79.38,
+      "impact": 95.99,
       "velocity": 74.14,
       "health": 60.15
     }
@@ -2809,6 +2816,15 @@
       "stars_90d": 1216,
       "star_growth_rate_7d": 65.14285714285714,
       "star_growth_rate_30d": 50.666666666666664,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-17T16:23:29.445220+00:00",
+      "stars_7d": 479,
+      "stars_30d": 1229,
+      "stars_90d": 1229,
+      "star_growth_rate_7d": 68.42857142857143,
+      "star_growth_rate_30d": 51.208333333333336,
       "freshness_score": 1.0
     }
   ]

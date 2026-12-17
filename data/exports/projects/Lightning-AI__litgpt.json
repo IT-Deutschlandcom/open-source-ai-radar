@@ -25,7 +25,7 @@
   "impact": 90.35,
   "velocity": 55.82,
   "health": 61.26,
-  "global_percentile": 26.57,
+  "global_percentile": 26.14,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale.",
@@ -40,5 +40,5 @@
   "forks_30d": 24,
   "days_since_last_push": 7,
   "freshness_score": 0.9323938199059483,
-  "snapshot_count": 75
+  "snapshot_count": 76
 }

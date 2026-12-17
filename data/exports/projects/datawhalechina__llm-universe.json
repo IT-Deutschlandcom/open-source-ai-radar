@@ -26,14 +26,14 @@
   "summary": "本项目是一个面向小白开发者的大模型应用开发教程，在线阅读地址：https://datawhalechina.github.io/llm-universe/",
   "maturity": "Unknown",
   "stars_7d": 19,
-  "stars_30d": 97,
+  "stars_30d": 98,
   "stars_90d": 121,
   "star_growth_rate_7d": 2.7142857142857144,
-  "star_growth_rate_30d": 3.2333333333333334,
-  "star_growth_acceleration": 0.8394698085419735,
+  "star_growth_rate_30d": 3.2666666666666666,
+  "star_growth_acceleration": 0.8309037900874636,
   "forks_7d": 7,
-  "forks_30d": 14,
+  "forks_30d": 13,
   "days_since_last_push": 22,
   "freshness_score": 0.8025187979624785,
-  "snapshot_count": 88
+  "snapshot_count": 89
 }
