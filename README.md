@@ -9,7 +9,7 @@ Unlike traditional star-count leaderboards, Radar uses **three-axis scoring** (I
 **[Live Radar](https://erbharatmalhotra.github.io/open-source-ai-radar/)** | **[API Docs](https://erbharatmalhotra.github.io/open-source-ai-radar/api-docs/)** | **[RSS](https://erbharatmalhotra.github.io/open-source-ai-radar/api/feed.xml)**
 
 <!-- LIVE-STATS:START -->
-**Tracking 6,940 repos · 72% auto-classified into 11 AI categories · 42.2M stars tracked · Updated 2026-12-17 16:33 UTC**
+**Tracking 6,959 repos · 72% auto-classified into 11 AI categories · 42.3M stars tracked · Updated 2026-12-17 18:55 UTC**
 <!-- LIVE-STATS:END -->
 
 ---

@@ -4,12 +4,8 @@
   "description": "\"DeepCode: Open Agentic Coding (Agent Harness & Loop Engineering & Multi-Agent Orchestration)\"",
   "language": "Python",
   "license": "MIT",
-  "topics": [
-    "agentic-coding",
-    "llm-agent",
-    "harness-engineering"
-  ],
-  "stars": 16936,
+  "topics": [],
+  "stars": 16935,
   "forks": 2213,
   "open_issues": 24,
   "watchers": 118,

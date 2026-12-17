@@ -4,16 +4,8 @@
   "description": "A coding agent for open models like Kimi K3.1 and GLM 5.3",
   "language": "Rust",
   "license": "Apache-2.0",
-  "topics": [
-    "coding-agent",
-    "deepseek",
-    "kimi",
-    "qwen",
-    "rust",
-    "acp",
-    "python"
-  ],
-  "stars": 69087,
+  "topics": [],
+  "stars": 69089,
   "forks": 5951,
   "open_issues": 31,
   "watchers": 447,
