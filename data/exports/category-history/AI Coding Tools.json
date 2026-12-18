@@ -2,21 +2,6 @@
   "category": "AI Coding Tools",
   "history": [
     {
-      "id": 1717,
-      "category": "AI Coding Tools",
-      "timestamp": "2026-12-03T21:29:24.874281+00:00",
-      "total_tracked": 1174,
-      "new_this_period": 0,
-      "avg_stars": 7531.0,
-      "avg_growth_rate": 0.0,
-      "avg_velocity": 63.8,
-      "avg_health": 57.7,
-      "total_stars": 8841810,
-      "top_project": "jwasham/coding-interview-university",
-      "trend": "declining",
-      "momentum_score": 0.0
-    },
-    {
       "id": 1729,
       "category": "AI Coding Tools",
       "timestamp": "2026-12-04T03:07:41.335224+00:00",
@@ -1347,6 +1332,21 @@
       "avg_velocity": 63.8,
       "avg_health": 57.1,
       "total_stars": 9563890,
+      "top_project": "jwasham/coding-interview-university",
+      "trend": "declining",
+      "momentum_score": 0.0
+    },
+    {
+      "id": 2797,
+      "category": "AI Coding Tools",
+      "timestamp": "2026-12-18T20:26:26.493662+00:00",
+      "total_tracked": 1277,
+      "new_this_period": 0,
+      "avg_stars": 7490.0,
+      "avg_growth_rate": 0.0,
+      "avg_velocity": 63.6,
+      "avg_health": 57.1,
+      "total_stars": 9564718,
       "top_project": "jwasham/coding-interview-university",
       "trend": "declining",
       "momentum_score": 0.0
