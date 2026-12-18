@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:17:33.653841+00:00",
+  "generated_at": "2026-12-18T08:02:33.919099+00:00",
   "rising_stars_count": 25,
   "hidden_gems_count": 0,
   "losing_momentum_count": 0,
@@ -16,8 +16,8 @@
       "radar_score": 82.74,
       "global_percentile": 99.71,
       "category_percentile": 0.0,
-      "stars": 25973,
-      "forks": 4580,
+      "stars": 27502,
+      "forks": 4832,
       "language": "Python",
       "url": "https://github.com/walidboulanouar/freefall",
       "category": "Uncategorized",
@@ -34,7 +34,7 @@
       "radar_score": 80.34,
       "global_percentile": 98.29,
       "category_percentile": 0.0,
-      "stars": 10375,
+      "stars": 10374,
       "forks": 7609,
       "language": "Rust",
       "url": "https://github.com/Kuberwastaken/claurst",
@@ -52,7 +52,7 @@
       "radar_score": 80.08,
       "global_percentile": 97.43,
       "category_percentile": 0.0,
-      "stars": 15871,
+      "stars": 15875,
       "forks": 8614,
       "language": "TypeScript",
       "url": "https://github.com/NanmiCoder/cc-haha",
@@ -70,8 +70,8 @@
       "radar_score": 83.15,
       "global_percentile": 99.86,
       "category_percentile": 0.0,
-      "stars": 45143,
-      "forks": 16223,
+      "stars": 45454,
+      "forks": 16342,
       "language": "Go",
       "url": "https://github.com/BaaRai/ARTEX",
       "category": "Uncategorized",
@@ -88,8 +88,8 @@
       "radar_score": 78.49,
       "global_percentile": 88.29,
       "category_percentile": 0.0,
-      "stars": 19845,
-      "forks": 8551,
+      "stars": 19844,
+      "forks": 8550,
       "language": "Python",
       "url": "https://github.com/rocketride-org/rocketride-server",
       "category": "AI Agents",
@@ -101,19 +101,19 @@
   "categories": [
     {
       "category": "Uncategorized",
-      "count": 1967
+      "count": 1969
     },
     {
       "category": "AI Coding Tools",
-      "count": 1270
+      "count": 1272
     },
     {
       "category": "LLM Frameworks",
-      "count": 854
+      "count": 855
     },
     {
       "category": "MCP",
-      "count": 757
+      "count": 758
     },
     {
       "category": "AI Agents",
@@ -121,7 +121,7 @@
     },
     {
       "category": "Local AI",
-      "count": 621
+      "count": 625
     },
     {
       "category": "RAG",
@@ -133,7 +133,7 @@
     },
     {
       "category": "Generative AI",
-      "count": 61
+      "count": 62
     },
     {
       "category": "Multimodal AI",
