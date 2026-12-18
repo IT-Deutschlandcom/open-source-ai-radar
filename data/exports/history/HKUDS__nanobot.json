@@ -2,13 +2,6 @@
   "full_name": "HKUDS/nanobot",
   "snapshots": [
     {
-      "timestamp": "2026-11-24T02:44:03.975578+00:00",
-      "stars": 50292,
-      "forks": 8760,
-      "open_issues": 229,
-      "contributors": 455
-    },
-    {
       "timestamp": "2026-11-24T05:44:05.090604+00:00",
       "stars": 50294,
       "forks": 8760,
@@ -630,6 +623,13 @@
       "forks": 8827,
       "open_issues": 238,
       "contributors": 490
+    },
+    {
+      "timestamp": "2026-12-18T10:26:42.569813+00:00",
+      "stars": 50850,
+      "forks": 8826,
+      "open_issues": 237,
+      "contributors": 491
     }
   ],
   "scores": [
@@ -1629,6 +1629,13 @@
     },
     {
       "timestamp": "2026-12-18T01:17:32.471256+00:00",
+      "radar_score": 80.07,
+      "impact": 97.28,
+      "velocity": 72.05,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-18T10:35:54.663765+00:00",
       "radar_score": 80.07,
       "impact": 97.28,
       "velocity": 72.05,
@@ -2921,6 +2928,15 @@
       "stars_90d": 546,
       "star_growth_rate_7d": 25.0,
       "star_growth_rate_30d": 22.75,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-18T10:26:42.569813+00:00",
+      "stars_7d": 169,
+      "stars_30d": 558,
+      "stars_90d": 558,
+      "star_growth_rate_7d": 24.142857142857142,
+      "star_growth_rate_30d": 23.25,
       "freshness_score": 1.0
     }
   ]
