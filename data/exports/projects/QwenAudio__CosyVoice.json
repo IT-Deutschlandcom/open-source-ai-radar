@@ -26,7 +26,7 @@
     "voice-cloning"
   ],
   "stars": 24787,
-  "forks": 2852,
+  "forks": 2853,
   "open_issues": 552,
   "watchers": 136,
   "created_at": "2024-07-03T02:59:22Z",
@@ -43,14 +43,14 @@
   "summary": "Multi-lingual large voice generation model, providing inference, training and deployment full-stack ability.",
   "maturity": "Unknown",
   "stars_7d": 88,
-  "stars_30d": 325,
-  "stars_90d": 325,
+  "stars_30d": 319,
+  "stars_90d": 319,
   "star_growth_rate_7d": 12.571428571428571,
-  "star_growth_rate_30d": 12.037037037037036,
-  "star_growth_acceleration": 1.0443956043956044,
-  "forks_7d": 15,
-  "forks_30d": 63,
+  "star_growth_rate_30d": 11.814814814814815,
+  "star_growth_acceleration": 1.064039408866995,
+  "forks_7d": 16,
+  "forks_30d": 64,
   "days_since_last_push": 7,
   "freshness_score": 0.9323938199059483,
-  "snapshot_count": 123
+  "snapshot_count": 124
 }

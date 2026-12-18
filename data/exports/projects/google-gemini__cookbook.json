@@ -8,7 +8,7 @@
     "gemini",
     "gemini-api"
   ],
-  "stars": 18256,
+  "stars": 18259,
   "forks": 2867,
   "open_issues": 7,
   "watchers": 212,
@@ -25,15 +25,15 @@
   "sub_category": "",
   "summary": "Examples and guides for using the Gemini API",
   "maturity": "Unknown",
-  "stars_7d": 69,
-  "stars_30d": 297,
-  "stars_90d": 297,
-  "star_growth_rate_7d": 9.857142857142858,
-  "star_growth_rate_30d": 10.241379310344827,
-  "star_growth_acceleration": 0.9624819624819625,
+  "stars_7d": 72,
+  "stars_30d": 299,
+  "stars_90d": 299,
+  "star_growth_rate_7d": 10.285714285714286,
+  "star_growth_rate_30d": 10.310344827586206,
+  "star_growth_acceleration": 0.9976110845676064,
   "forks_7d": 4,
   "forks_30d": 36,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 117
+  "snapshot_count": 118
 }

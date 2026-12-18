@@ -20,11 +20,11 @@
   "pushed_at": "2026-12-05T13:05:00Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/ashishps1.png",
-  "radar_score": 69.78,
+  "radar_score": 69.7,
   "impact": 93.42,
   "velocity": 53.88,
-  "health": 54.23,
-  "global_percentile": 21.0,
+  "health": 53.92,
+  "global_percentile": 18.57,
   "category": "AI Coding Tools",
   "sub_category": "code review",
   "summary": "Awesome LeetCode resources to learn Data Structures and Algorithms and prepare for Coding Interviews.",
@@ -37,7 +37,7 @@
   "star_growth_acceleration": 1.4603174603174602,
   "forks_7d": 7,
   "forks_30d": 9,
-  "days_since_last_push": 12,
-  "freshness_score": 0.8869204367171575,
-  "snapshot_count": 34
+  "days_since_last_push": 13,
+  "freshness_score": 0.8780954309205613,
+  "snapshot_count": 35
 }
