@@ -2,34 +2,6 @@
   "full_name": "openai/openai-cookbook",
   "snapshots": [
     {
-      "timestamp": "2026-11-23T02:06:07.081700+00:00",
-      "stars": 77397,
-      "forks": 13073,
-      "open_issues": 76,
-      "contributors": 425
-    },
-    {
-      "timestamp": "2026-11-23T14:12:23.292286+00:00",
-      "stars": 77433,
-      "forks": 13074,
-      "open_issues": 77,
-      "contributors": 425
-    },
-    {
-      "timestamp": "2026-11-23T21:57:34.006555+00:00",
-      "stars": 77435,
-      "forks": 13074,
-      "open_issues": 77,
-      "contributors": 425
-    },
-    {
-      "timestamp": "2026-11-24T02:42:46.947523+00:00",
-      "stars": 77437,
-      "forks": 13076,
-      "open_issues": 77,
-      "contributors": 425
-    },
-    {
       "timestamp": "2026-11-24T05:43:01.930618+00:00",
       "stars": 77445,
       "forks": 13077,
@@ -630,6 +602,34 @@
       "forks": 13178,
       "open_issues": 86,
       "contributors": 427
+    },
+    {
+      "timestamp": "2026-12-17T10:51:54.835030+00:00",
+      "stars": 78406,
+      "forks": 13180,
+      "open_issues": 86,
+      "contributors": 427
+    },
+    {
+      "timestamp": "2026-12-17T16:22:12.606272+00:00",
+      "stars": 78407,
+      "forks": 13178,
+      "open_issues": 86,
+      "contributors": 427
+    },
+    {
+      "timestamp": "2026-12-17T20:10:50.432611+00:00",
+      "stars": 78414,
+      "forks": 13179,
+      "open_issues": 87,
+      "contributors": 427
+    },
+    {
+      "timestamp": "2026-12-18T01:07:08.726294+00:00",
+      "stars": 78420,
+      "forks": 13179,
+      "open_issues": 88,
+      "contributors": 428
     }
   ],
   "scores": [
@@ -1604,6 +1604,34 @@
       "radar_score": 79.08,
       "impact": 98.86,
       "velocity": 67.43,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-17T11:02:51.067840+00:00",
+      "radar_score": 79.09,
+      "impact": 98.87,
+      "velocity": 67.44,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-17T16:32:48.144389+00:00",
+      "radar_score": 79.09,
+      "impact": 98.87,
+      "velocity": 67.43,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-17T20:20:55.591702+00:00",
+      "radar_score": 79.09,
+      "impact": 98.86,
+      "velocity": 67.45,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-18T01:17:32.471256+00:00",
+      "radar_score": 79.09,
+      "impact": 98.86,
+      "velocity": 67.46,
       "health": 63.75
     }
   ],
@@ -2857,6 +2885,42 @@
       "stars_90d": 1021,
       "star_growth_rate_7d": 92.28571428571429,
       "star_growth_rate_30d": 42.541666666666664,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-17T10:51:54.835030+00:00",
+      "stars_7d": 653,
+      "stars_30d": 1009,
+      "stars_90d": 1009,
+      "star_growth_rate_7d": 93.28571428571429,
+      "star_growth_rate_30d": 42.041666666666664,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-17T16:22:12.606272+00:00",
+      "stars_7d": 654,
+      "stars_30d": 974,
+      "stars_90d": 974,
+      "star_growth_rate_7d": 93.42857142857143,
+      "star_growth_rate_30d": 40.583333333333336,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-17T20:10:50.432611+00:00",
+      "stars_7d": 655,
+      "stars_30d": 979,
+      "stars_90d": 979,
+      "star_growth_rate_7d": 93.57142857142857,
+      "star_growth_rate_30d": 42.56521739130435,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-18T01:07:08.726294+00:00",
+      "stars_7d": 656,
+      "stars_30d": 983,
+      "stars_90d": 983,
+      "star_growth_rate_7d": 93.71428571428571,
+      "star_growth_rate_30d": 42.73913043478261,
       "freshness_score": 1.0
     }
   ]

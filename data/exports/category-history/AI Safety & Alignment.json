@@ -2,21 +2,6 @@
   "category": "AI Safety & Alignment",
   "history": [
     {
-      "id": 1668,
-      "category": "AI Safety & Alignment",
-      "timestamp": "2026-12-03T00:15:33.050140+00:00",
-      "total_tracked": 22,
-      "new_this_period": 0,
-      "avg_stars": 3972.0,
-      "avg_growth_rate": 0.0,
-      "avg_velocity": 53.1,
-      "avg_health": 58.1,
-      "total_stars": 87389,
-      "top_project": "promptfoo/promptfoo",
-      "trend": "declining",
-      "momentum_score": 0.0
-    },
-    {
       "id": 1680,
       "category": "AI Safety & Alignment",
       "timestamp": "2026-12-03T03:45:00.691862+00:00",
@@ -1347,6 +1332,21 @@
       "avg_velocity": 58.0,
       "avg_health": 59.6,
       "total_stars": 91722,
+      "top_project": "promptfoo/promptfoo",
+      "trend": "declining",
+      "momentum_score": 0.0
+    },
+    {
+      "id": 2748,
+      "category": "AI Safety & Alignment",
+      "timestamp": "2026-12-18T01:17:48.879554+00:00",
+      "total_tracked": 25,
+      "new_this_period": 0,
+      "avg_stars": 3669.0,
+      "avg_growth_rate": 0.0,
+      "avg_velocity": 50.9,
+      "avg_health": 57.4,
+      "total_stars": 91735,
       "top_project": "promptfoo/promptfoo",
       "trend": "declining",
       "momentum_score": 0.0

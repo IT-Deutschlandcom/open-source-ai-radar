@@ -1,8 +1,19 @@
 {
   "api_version": "1.0",
-  "generated_at": "2026-12-17T20:21:16.714379+00:00",
+  "generated_at": "2026-12-18T01:17:49.443436+00:00",
   "total": 11,
   "categories": [
+    {
+      "category": "AI Infrastructure",
+      "tracked": 82,
+      "new": 0,
+      "avg_stars": 2823.0,
+      "velocity": 65.6,
+      "health": 62.4,
+      "momentum": 0.0,
+      "trend": "declining",
+      "top_project": "mudler/LocalAI"
+    },
     {
       "category": "Evaluation & Benchmarks",
       "tracked": 42,
@@ -18,9 +29,9 @@
       "category": "AI Coding Tools",
       "tracked": 1270,
       "new": 0,
-      "avg_stars": 7507.0,
-      "velocity": 63.8,
-      "health": 57.2,
+      "avg_stars": 7509.0,
+      "velocity": 63.6,
+      "health": 57.5,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "jwasham/coding-interview-university"
@@ -29,31 +40,20 @@
       "category": "AI Agents",
       "tracked": 722,
       "new": 0,
-      "avg_stars": 7786.0,
-      "velocity": 62.4,
-      "health": 58.1,
+      "avg_stars": 7787.0,
+      "velocity": 62.7,
+      "health": 58.9,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "obra/superpowers"
     },
     {
-      "category": "AI Infrastructure",
-      "tracked": 82,
-      "new": 0,
-      "avg_stars": 2823.0,
-      "velocity": 62.4,
-      "health": 60.1,
-      "momentum": 0.0,
-      "trend": "declining",
-      "top_project": "mudler/LocalAI"
-    },
-    {
       "category": "MCP",
       "tracked": 757,
       "new": 0,
-      "avg_stars": 3287.0,
-      "velocity": 62.2,
-      "health": 58.8,
+      "avg_stars": 3288.0,
+      "velocity": 61.0,
+      "health": 58.6,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "punkpeye/awesome-mcp-servers"
@@ -63,66 +63,66 @@
       "tracked": 621,
       "new": 0,
       "avg_stars": 3876.0,
-      "velocity": 61.1,
+      "velocity": 59.0,
       "health": 59.8,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "ollama/ollama"
     },
     {
-      "category": "Multimodal AI",
-      "tracked": 56,
+      "category": "LLM Frameworks",
+      "tracked": 854,
       "new": 0,
-      "avg_stars": 7790.0,
-      "velocity": 60.9,
-      "health": 60.0,
+      "avg_stars": 5449.0,
+      "velocity": 58.7,
+      "health": 56.4,
       "momentum": 0.0,
       "trend": "declining",
-      "top_project": "huggingface/transformers"
+      "top_project": "deepseek-ai/deepseek-harness"
     },
     {
       "category": "RAG",
       "tracked": 502,
       "new": 0,
-      "avg_stars": 3386.0,
-      "velocity": 60.3,
-      "health": 56.6,
+      "avg_stars": 3387.0,
+      "velocity": 57.6,
+      "health": 55.2,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "langgenius/dify"
     },
     {
-      "category": "LLM Frameworks",
-      "tracked": 854,
+      "category": "Generative AI",
+      "tracked": 61,
       "new": 0,
-      "avg_stars": 5448.0,
-      "velocity": 59.2,
+      "avg_stars": 4665.0,
+      "velocity": 55.4,
       "health": 53.7,
       "momentum": 0.0,
       "trend": "declining",
-      "top_project": "deepseek-ai/deepseek-harness"
+      "top_project": "Comfy-Org/ComfyUI"
+    },
+    {
+      "category": "Multimodal AI",
+      "tracked": 56,
+      "new": 0,
+      "avg_stars": 7790.0,
+      "velocity": 55.2,
+      "health": 56.8,
+      "momentum": 0.0,
+      "trend": "declining",
+      "top_project": "huggingface/transformers"
     },
     {
       "category": "AI Safety & Alignment",
       "tracked": 25,
       "new": 0,
       "avg_stars": 3669.0,
-      "velocity": 58.0,
-      "health": 59.6,
+      "velocity": 50.9,
+      "health": 57.4,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "promptfoo/promptfoo"
-    },
-    {
-      "category": "Generative AI",
-      "tracked": 61,
-      "new": 0,
-      "avg_stars": 4664.0,
-      "velocity": 57.7,
-      "health": 57.0,
-      "momentum": 0.0,
-      "trend": "declining",
-      "top_project": "Comfy-Org/ComfyUI"
     }
   ]
 }
