@@ -5,7 +5,7 @@
     <link>https://erbharatmalhotra.github.io/open-source-ai-radar/</link>
     <description>Trending open-source AI projects ranked by velocity</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 16:18:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:41:28 +0000</lastBuildDate>
     <atom:link href="https://erbharatmalhotra.github.io/open-source-ai-radar/api/feed.xml"
                rel="self" type="application/rss+xml"/>
     <item>
@@ -29,7 +29,7 @@
       <link>https://github.com/BaaRai/ARTEX</link>
       <description>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-17T22:08:39Z</pubDate>
+      <pubDate>2026-12-18T17:22:24Z</pubDate>
       <guid>https://github.com/BaaRai/ARTEX</guid>
     </item>
     <item>
@@ -53,7 +53,7 @@
       <link>https://github.com/rocketride-org/rocketride-server</link>
       <description>RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.</description>
       <category>AI Agents</category>
-      <pubDate>2026-12-18T15:52:52Z</pubDate>
+      <pubDate>2026-12-18T18:23:35Z</pubDate>
       <guid>https://github.com/rocketride-org/rocketride-server</guid>
     </item>
     <item>
@@ -85,7 +85,7 @@
       <link>https://github.com/tangency-labs/solidcraft</link>
       <description>SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.</description>
       <category>MCP</category>
-      <pubDate>2026-12-18T16:12:46Z</pubDate>
+      <pubDate>2026-12-18T18:35:04Z</pubDate>
       <guid>https://github.com/tangency-labs/solidcraft</guid>
     </item>
     <item>
@@ -93,7 +93,7 @@
       <link>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</link>
       <description>A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-17T23:00:48Z</pubDate>
+      <pubDate>2026-12-18T16:41:53Z</pubDate>
       <guid>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</guid>
     </item>
     <item>
@@ -117,7 +117,7 @@
       <link>https://github.com/yetone/magpie</link>
       <description>Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.</description>
       <category>AI Coding Tools</category>
-      <pubDate>2026-12-18T16:08:40Z</pubDate>
+      <pubDate>2026-12-18T18:30:14Z</pubDate>
       <guid>https://github.com/yetone/magpie</guid>
     </item>
     <item>
@@ -125,7 +125,7 @@
       <link>https://github.com/Fei-Craft/DS-Bot</link>
       <description>A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-18T15:55:24Z</pubDate>
+      <pubDate>2026-12-18T18:11:18Z</pubDate>
       <guid>https://github.com/Fei-Craft/DS-Bot</guid>
     </item>
     <item>
@@ -133,7 +133,7 @@
       <link>https://github.com/gary23w/f-ck_data_brokers</link>
       <description>f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-18T15:03:49Z</pubDate>
+      <pubDate>2026-12-18T16:42:37Z</pubDate>
       <guid>https://github.com/gary23w/f-ck_data_brokers</guid>
     </item>
     <item>
@@ -157,7 +157,7 @@
       <link>https://github.com/morluto/rea</link>
       <description>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-18T16:06:16Z</pubDate>
+      <pubDate>2026-12-18T18:31:54Z</pubDate>
       <guid>https://github.com/morluto/rea</guid>
     </item>
     <item>
@@ -165,7 +165,7 @@
       <link>https://github.com/ccch1mneyyy/dsh-Go</link>
       <description>dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-18T16:02:48Z</pubDate>
+      <pubDate>2026-12-18T18:26:46Z</pubDate>
       <guid>https://github.com/ccch1mneyyy/dsh-Go</guid>
     </item>
   </channel>

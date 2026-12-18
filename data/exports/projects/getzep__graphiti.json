@@ -4,13 +4,8 @@
   "description": "Build Real-Time Knowledge Graphs for AI Agents",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [
-    "agents",
-    "graph",
-    "llms",
-    "rag"
-  ],
-  "stars": 33666,
+  "topics": [],
+  "stars": 33667,
   "forks": 3490,
   "open_issues": 286,
   "watchers": 169,

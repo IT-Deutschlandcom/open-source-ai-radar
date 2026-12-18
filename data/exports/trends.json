@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:18:14.343086+00:00",
+  "generated_at": "2026-12-18T18:41:14.460903+00:00",
   "rising_stars_count": 25,
   "hidden_gems_count": 0,
   "losing_momentum_count": 0,
@@ -16,7 +16,7 @@
       "radar_score": 82.95,
       "global_percentile": 99.57,
       "category_percentile": 0.0,
-      "stars": 77548,
+      "stars": 77551,
       "forks": 60109,
       "language": "Python",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
@@ -34,8 +34,8 @@
       "radar_score": 83.05,
       "global_percentile": 99.71,
       "category_percentile": 0.0,
-      "stars": 29452,
-      "forks": 5119,
+      "stars": 29899,
+      "forks": 5195,
       "language": "Python",
       "url": "https://github.com/walidboulanouar/freefall",
       "category": "Uncategorized",
@@ -52,8 +52,8 @@
       "radar_score": 83.2,
       "global_percentile": 99.86,
       "category_percentile": 0.0,
-      "stars": 45859,
-      "forks": 16488,
+      "stars": 45957,
+      "forks": 16527,
       "language": "Go",
       "url": "https://github.com/BaaRai/ARTEX",
       "category": "Uncategorized",
@@ -101,31 +101,31 @@
   "categories": [
     {
       "category": "Uncategorized",
-      "count": 1969
+      "count": 1973
     },
     {
       "category": "AI Coding Tools",
-      "count": 1272
+      "count": 1277
     },
     {
       "category": "LLM Frameworks",
-      "count": 855
+      "count": 860
     },
     {
       "category": "MCP",
-      "count": 758
+      "count": 761
     },
     {
       "category": "AI Agents",
-      "count": 722
+      "count": 724
     },
     {
       "category": "Local AI",
-      "count": 625
+      "count": 628
     },
     {
       "category": "RAG",
-      "count": 502
+      "count": 503
     },
     {
       "category": "AI Infrastructure",
