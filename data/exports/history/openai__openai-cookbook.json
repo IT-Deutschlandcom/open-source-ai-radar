@@ -2,13 +2,6 @@
   "full_name": "openai/openai-cookbook",
   "snapshots": [
     {
-      "timestamp": "2026-11-25T14:00:56.662614+00:00",
-      "stars": 77485,
-      "forks": 13082,
-      "open_issues": 82,
-      "contributors": 425
-    },
-    {
       "timestamp": "2026-11-25T19:50:35.574707+00:00",
       "stars": 77492,
       "forks": 13084,
@@ -629,6 +622,13 @@
       "stars": 78460,
       "forks": 13185,
       "open_issues": 90,
+      "contributors": 428
+    },
+    {
+      "timestamp": "2026-12-19T09:56:19.851114+00:00",
+      "stars": 78482,
+      "forks": 13187,
+      "open_issues": 91,
       "contributors": 428
     }
   ],
@@ -1660,6 +1660,13 @@
       "radar_score": 79.1,
       "impact": 98.86,
       "velocity": 67.48,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-19T10:05:42.381115+00:00",
+      "radar_score": 79.1,
+      "impact": 98.86,
+      "velocity": 67.49,
       "health": 63.75
     }
   ],
@@ -2985,6 +2992,15 @@
       "stars_90d": 992,
       "star_growth_rate_7d": 97.57142857142857,
       "star_growth_rate_30d": 41.333333333333336,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-19T09:56:19.851114+00:00",
+      "stars_7d": 696,
+      "stars_30d": 997,
+      "stars_90d": 997,
+      "star_growth_rate_7d": 99.42857142857143,
+      "star_growth_rate_30d": 43.34782608695652,
       "freshness_score": 1.0
     }
   ]

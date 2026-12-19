@@ -2,13 +2,6 @@
   "full_name": "stablyai/orca",
   "snapshots": [
     {
-      "timestamp": "2026-11-26T03:52:01.392422+00:00",
-      "stars": 138467,
-      "forks": 8865,
-      "open_issues": 5718,
-      "contributors": 1076
-    },
-    {
       "timestamp": "2026-11-26T13:39:24.950537+00:00",
       "stars": 139633,
       "forks": 8935,
@@ -630,6 +623,13 @@
       "forks": 12572,
       "open_issues": 8335,
       "contributors": 1523
+    },
+    {
+      "timestamp": "2026-12-19T09:54:54.681514+00:00",
+      "stars": 195376,
+      "forks": 12648,
+      "open_issues": 8404,
+      "contributors": 1534
     }
   ],
   "scores": [
@@ -1730,6 +1730,13 @@
       "radar_score": 79.77,
       "impact": 98.7,
       "velocity": 69.57,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-19T10:05:42.381115+00:00",
+      "radar_score": 79.78,
+      "impact": 98.73,
+      "velocity": 69.58,
       "health": 63.75
     }
   ],
@@ -3145,6 +3152,15 @@
       "stars_90d": 56536,
       "star_growth_rate_7d": 3036.4285714285716,
       "star_growth_rate_30d": 2458.086956521739,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-19T09:54:54.681514+00:00",
+      "stars_7d": 20745,
+      "stars_30d": 56909,
+      "stars_90d": 56909,
+      "star_growth_rate_7d": 2963.5714285714284,
+      "star_growth_rate_30d": 2474.304347826087,
       "freshness_score": 1.0
     }
   ]
