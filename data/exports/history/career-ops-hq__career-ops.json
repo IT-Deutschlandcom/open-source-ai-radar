@@ -2,13 +2,6 @@
   "full_name": "career-ops-hq/career-ops",
   "snapshots": [
     {
-      "timestamp": "2026-11-26T13:40:18.859380+00:00",
-      "stars": 84971,
-      "forks": 15550,
-      "open_issues": 309,
-      "contributors": 858
-    },
-    {
       "timestamp": "2026-11-26T19:28:10.885949+00:00",
       "stars": 85037,
       "forks": 15559,
@@ -630,6 +623,13 @@
       "forks": 16237,
       "open_issues": 441,
       "contributors": 974
+    },
+    {
+      "timestamp": "2026-12-19T15:25:13.609093+00:00",
+      "stars": 89465,
+      "forks": 16239,
+      "open_issues": 441,
+      "contributors": 975
     }
   ],
   "scores": [
@@ -1735,6 +1735,13 @@
     {
       "timestamp": "2026-12-19T10:05:42.381115+00:00",
       "radar_score": 80.75,
+      "impact": 98.43,
+      "velocity": 72.67,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-19T15:35:32.986928+00:00",
+      "radar_score": 80.74,
       "impact": 98.43,
       "velocity": 72.67,
       "health": 63.75
@@ -3161,6 +3168,15 @@
       "stars_90d": 4527,
       "star_growth_rate_7d": 217.71428571428572,
       "star_growth_rate_30d": 196.82608695652175,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-19T15:25:13.609093+00:00",
+      "stars_7d": 1490,
+      "stars_30d": 4494,
+      "stars_90d": 4494,
+      "star_growth_rate_7d": 212.85714285714286,
+      "star_growth_rate_30d": 195.3913043478261,
       "freshness_score": 1.0
     }
   ]

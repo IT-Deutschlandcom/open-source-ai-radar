@@ -2,13 +2,6 @@
   "full_name": "QuantumNous/new-api",
   "snapshots": [
     {
-      "timestamp": "2026-11-25T19:51:38.368965+00:00",
-      "stars": 52526,
-      "forks": 12845,
-      "open_issues": 799,
-      "contributors": 344
-    },
-    {
       "timestamp": "2026-11-25T23:56:11.950403+00:00",
       "stars": 52532,
       "forks": 12847,
@@ -629,6 +622,13 @@
       "stars": 53758,
       "forks": 13196,
       "open_issues": 671,
+      "contributors": 354
+    },
+    {
+      "timestamp": "2026-12-19T15:26:30.829824+00:00",
+      "stars": 53770,
+      "forks": 13197,
+      "open_issues": 673,
       "contributors": 354
     }
   ],
@@ -1664,6 +1664,13 @@
     },
     {
       "timestamp": "2026-12-19T10:05:42.381115+00:00",
+      "radar_score": 79.8,
+      "impact": 97.31,
+      "velocity": 71.25,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-19T15:35:32.986928+00:00",
       "radar_score": 79.8,
       "impact": 97.31,
       "velocity": 71.25,
@@ -3001,6 +3008,15 @@
       "stars_90d": 1239,
       "star_growth_rate_7d": 58.0,
       "star_growth_rate_30d": 53.869565217391305,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-19T15:26:30.829824+00:00",
+      "stars_7d": 407,
+      "stars_30d": 1244,
+      "stars_90d": 1244,
+      "star_growth_rate_7d": 58.142857142857146,
+      "star_growth_rate_30d": 54.08695652173913,
       "freshness_score": 1.0
     }
   ]

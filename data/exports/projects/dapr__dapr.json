@@ -38,7 +38,7 @@
   "impact": 94.34,
   "velocity": 58.19,
   "health": 63.75,
-  "global_percentile": 48.57,
+  "global_percentile": 50.71,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "Dapr is a portable runtime for microservices architecture and agentic AI. It gives any language APIs for workflow orchestration, pub/sub, state management, actors and service invocation, with resiliency built in. A CNCF graduated project that runs on Kubernetes or self-hosted.",
@@ -53,5 +53,5 @@
   "forks_30d": 2,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 9
+  "snapshot_count": 10
 }
