@@ -2,13 +2,6 @@
   "full_name": "claude-code-best/claude-code",
   "snapshots": [
     {
-      "timestamp": "2026-11-21T17:17:00.755148+00:00",
-      "stars": 23421,
-      "forks": 16451,
-      "open_issues": 36,
-      "contributors": 49
-    },
-    {
       "timestamp": "2026-11-21T21:26:17.707469+00:00",
       "stars": 23423,
       "forks": 16453,
@@ -628,6 +621,13 @@
       "timestamp": "2026-12-19T10:01:24.771507+00:00",
       "stars": 23718,
       "forks": 16434,
+      "open_issues": 46,
+      "contributors": 57
+    },
+    {
+      "timestamp": "2026-12-19T19:32:40.925296+00:00",
+      "stars": 23722,
+      "forks": 16431,
       "open_issues": 46,
       "contributors": 57
     }
@@ -1548,6 +1548,13 @@
       "radar_score": 79.75,
       "impact": 94.92,
       "velocity": 81.29,
+      "health": 53.34
+    },
+    {
+      "timestamp": "2026-12-19T19:37:10.255273+00:00",
+      "radar_score": 79.76,
+      "impact": 94.93,
+      "velocity": 81.28,
       "health": 53.34
     }
   ],
@@ -2729,6 +2736,15 @@
       "stars_90d": 307,
       "star_growth_rate_7d": 10.571428571428571,
       "star_growth_rate_30d": 11.37037037037037,
+      "freshness_score": 0.951229424500714
+    },
+    {
+      "timestamp": "2026-12-19T19:32:40.925296+00:00",
+      "stars_7d": 71,
+      "stars_30d": 301,
+      "stars_90d": 301,
+      "star_growth_rate_7d": 10.142857142857142,
+      "star_growth_rate_30d": 10.75,
       "freshness_score": 0.951229424500714
     }
   ]

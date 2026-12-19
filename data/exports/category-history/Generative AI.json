@@ -2,21 +2,6 @@
   "category": "Generative AI",
   "history": [
     {
-      "id": 1798,
-      "category": "Generative AI",
-      "timestamp": "2026-12-04T23:07:02.615237+00:00",
-      "total_tracked": 57,
-      "new_this_period": 0,
-      "avg_stars": 4580.0,
-      "avg_growth_rate": 0.0,
-      "avg_velocity": 57.7,
-      "avg_health": 56.8,
-      "total_stars": 261036,
-      "top_project": "Comfy-Org/ComfyUI",
-      "trend": "declining",
-      "momentum_score": 0.0
-    },
-    {
       "id": 1811,
       "category": "Generative AI",
       "timestamp": "2026-12-05T03:25:27.758693+00:00",
@@ -1347,6 +1332,21 @@
       "avg_velocity": 57.8,
       "avg_health": 56.8,
       "total_stars": 285506,
+      "top_project": "Comfy-Org/ComfyUI",
+      "trend": "declining",
+      "momentum_score": 0.0
+    },
+    {
+      "id": 2879,
+      "category": "Generative AI",
+      "timestamp": "2026-12-19T19:37:30.160427+00:00",
+      "total_tracked": 62,
+      "new_this_period": 0,
+      "avg_stars": 4605.0,
+      "avg_growth_rate": 0.0,
+      "avg_velocity": 58.9,
+      "avg_health": 56.6,
+      "total_stars": 285529,
       "top_project": "Comfy-Org/ComfyUI",
       "trend": "declining",
       "momentum_score": 0.0
