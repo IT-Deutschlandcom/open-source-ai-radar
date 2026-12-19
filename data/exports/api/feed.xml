@@ -5,7 +5,7 @@
     <link>https://erbharatmalhotra.github.io/open-source-ai-radar/</link>
     <description>Trending open-source AI projects ranked by velocity</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 20:26:27 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:09:37 +0000</lastBuildDate>
     <atom:link href="https://erbharatmalhotra.github.io/open-source-ai-radar/api/feed.xml"
                rel="self" type="application/rss+xml"/>
     <item>
@@ -25,35 +25,19 @@
       <guid>https://github.com/walidboulanouar/freefall</guid>
     </item>
     <item>
-      <title>NanmiCoder/cc-haha</title>
-      <link>https://github.com/NanmiCoder/cc-haha</link>
-      <description>本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi-agent teams, Git wo</description>
-      <category>AI Coding Tools</category>
-      <pubDate>2026-12-17T08:42:58Z</pubDate>
-      <guid>https://github.com/NanmiCoder/cc-haha</guid>
-    </item>
-    <item>
       <title>BaaRai/ARTEX</title>
       <link>https://github.com/BaaRai/ARTEX</link>
       <description>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-18T17:22:24Z</pubDate>
+      <pubDate>2026-12-18T23:57:06Z</pubDate>
       <guid>https://github.com/BaaRai/ARTEX</guid>
-    </item>
-    <item>
-      <title>claude-code-best/claude-code</title>
-      <link>https://github.com/claude-code-best/claude-code</link>
-      <description>原汁原昧 Claude Code 可运行,可构建, 可调试版; 生产级工程化, 企业级可靠性; 安全无毒, 内存泄露修复</description>
-      <category>AI Coding Tools</category>
-      <pubDate>2026-12-14T02:20:20Z</pubDate>
-      <guid>https://github.com/claude-code-best/claude-code</guid>
     </item>
     <item>
       <title>rocketride-org/rocketride-server</title>
       <link>https://github.com/rocketride-org/rocketride-server</link>
       <description>RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.</description>
       <category>AI Agents</category>
-      <pubDate>2026-12-18T20:22:05Z</pubDate>
+      <pubDate>2026-12-19T00:44:50Z</pubDate>
       <guid>https://github.com/rocketride-org/rocketride-server</guid>
     </item>
     <item>
@@ -61,31 +45,47 @@
       <link>https://github.com/kingcharleslzy-ai/dsh-purge</link>
       <description>dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-18T15:51:22Z</pubDate>
+      <pubDate>2026-12-19T00:29:57Z</pubDate>
       <guid>https://github.com/kingcharleslzy-ai/dsh-purge</guid>
     </item>
     <item>
-      <title>nanocoai/nanoclaw</title>
-      <link>https://github.com/nanocoai/nanoclaw</link>
-      <description>Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to </description>
+      <title>alesha-pro/llm.asm</title>
+      <link>https://github.com/alesha-pro/llm.asm</link>
+      <description>Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM &amp; SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-re</description>
+      <category>LLM Frameworks</category>
+      <pubDate>2026-12-17T18:41:58Z</pubDate>
+      <guid>https://github.com/alesha-pro/llm.asm</guid>
+    </item>
+    <item>
+      <title>aden-hive/hive</title>
+      <link>https://github.com/aden-hive/hive</link>
+      <description>Multi-Agent Harness for Production AI</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-18T13:26:55Z</pubDate>
-      <guid>https://github.com/nanocoai/nanoclaw</guid>
+      <pubDate>2026-12-11T20:06:10Z</pubDate>
+      <guid>https://github.com/aden-hive/hive</guid>
     </item>
     <item>
       <title>tangency-labs/solidcraft</title>
       <link>https://github.com/tangency-labs/solidcraft</link>
       <description>SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.</description>
       <category>MCP</category>
-      <pubDate>2026-12-18T20:07:42Z</pubDate>
+      <pubDate>2026-12-19T01:01:33Z</pubDate>
       <guid>https://github.com/tangency-labs/solidcraft</guid>
+    </item>
+    <item>
+      <title>jesdga95/basalt</title>
+      <link>https://github.com/jesdga95/basalt</link>
+      <description>Local inference engine optimized for NVIDIA Blackwell</description>
+      <category>Local AI</category>
+      <pubDate>2026-12-19T01:08:24Z</pubDate>
+      <guid>https://github.com/jesdga95/basalt</guid>
     </item>
     <item>
       <title>awesome-dsh-plugin/awesome-dsh-plugin</title>
       <link>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</link>
       <description>A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-18T19:51:42Z</pubDate>
+      <pubDate>2026-12-18T23:11:43Z</pubDate>
       <guid>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</guid>
     </item>
     <item>
@@ -109,8 +109,24 @@
       <link>https://github.com/yetone/magpie</link>
       <description>Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.</description>
       <category>AI Coding Tools</category>
-      <pubDate>2026-12-18T20:16:32Z</pubDate>
+      <pubDate>2026-12-19T00:52:50Z</pubDate>
       <guid>https://github.com/yetone/magpie</guid>
+    </item>
+    <item>
+      <title>Fei-Craft/DS-Bot</title>
+      <link>https://github.com/Fei-Craft/DS-Bot</link>
+      <description>A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.</description>
+      <category>LLM Frameworks</category>
+      <pubDate>2026-12-19T01:06:33Z</pubDate>
+      <guid>https://github.com/Fei-Craft/DS-Bot</guid>
+    </item>
+    <item>
+      <title>gary23w/f-ck_data_brokers</title>
+      <link>https://github.com/gary23w/f-ck_data_brokers</link>
+      <description>f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.</description>
+      <category>Uncategorized</category>
+      <pubDate>2026-12-18T22:46:09Z</pubDate>
+      <guid>https://github.com/gary23w/f-ck_data_brokers</guid>
     </item>
     <item>
       <title>Gathin23/cleanyourtv</title>
@@ -133,7 +149,7 @@
       <link>https://github.com/morluto/rea</link>
       <description>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-18T20:09:17Z</pubDate>
+      <pubDate>2026-12-19T00:56:41Z</pubDate>
       <guid>https://github.com/morluto/rea</guid>
     </item>
     <item>
@@ -141,32 +157,16 @@
       <link>https://github.com/ccch1mneyyy/dsh-Go</link>
       <description>dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-18T20:04:46Z</pubDate>
+      <pubDate>2026-12-19T00:58:30Z</pubDate>
       <guid>https://github.com/ccch1mneyyy/dsh-Go</guid>
     </item>
     <item>
-      <title>sgl-project/sglang</title>
-      <link>https://github.com/sgl-project/sglang</link>
-      <description>SGLang is a high-performance serving framework for large language models and multimodal models.</description>
-      <category>Multimodal AI</category>
-      <pubDate>2026-12-18T20:16:52Z</pubDate>
-      <guid>https://github.com/sgl-project/sglang</guid>
-    </item>
-    <item>
-      <title>career-ops-hq/career-ops</title>
-      <link>https://github.com/career-ops-hq/career-ops</link>
-      <description>Open-source AI job search agent and job finder with a shared map of who&apos;s hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-frie</description>
-      <category>AI Coding Tools</category>
-      <pubDate>2026-12-18T20:07:43Z</pubDate>
-      <guid>https://github.com/career-ops-hq/career-ops</guid>
-    </item>
-    <item>
-      <title>omnigent-ai/omnigent</title>
-      <link>https://github.com/omnigent-ai/omnigent</link>
-      <description>Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and c</description>
-      <category>AI Coding Tools</category>
-      <pubDate>2026-12-18T20:25:00Z</pubDate>
-      <guid>https://github.com/omnigent-ai/omnigent</guid>
+      <title>HKUDS/Game-Anything</title>
+      <link>https://github.com/HKUDS/Game-Anything</link>
+      <description>Game-Anything: Play Games. Learn Anything</description>
+      <category>Uncategorized</category>
+      <pubDate>2026-12-18T16:19:26Z</pubDate>
+      <guid>https://github.com/HKUDS/Game-Anything</guid>
     </item>
   </channel>
 </rss>

@@ -2,21 +2,6 @@
   "category": "Uncategorized",
   "history": [
     {
-      "id": 1735,
-      "category": "Uncategorized",
-      "timestamp": "2026-12-04T03:07:41.335224+00:00",
-      "total_tracked": 1823,
-      "new_this_period": 0,
-      "avg_stars": 7888.0,
-      "avg_growth_rate": 0.0,
-      "avg_velocity": 60.5,
-      "avg_health": 58.0,
-      "total_stars": 14380395,
-      "top_project": "morluto/rea",
-      "trend": "declining",
-      "momentum_score": 0.0
-    },
-    {
       "id": 1747,
       "category": "Uncategorized",
       "timestamp": "2026-12-04T05:14:26.046821+00:00",
@@ -1347,6 +1332,21 @@
       "avg_velocity": 60.6,
       "avg_health": 57.1,
       "total_stars": 14821334,
+      "top_project": "morluto/rea",
+      "trend": "declining",
+      "momentum_score": 0.0
+    },
+    {
+      "id": 2814,
+      "category": "Uncategorized",
+      "timestamp": "2026-12-19T01:09:36.360891+00:00",
+      "total_tracked": 1973,
+      "new_this_period": 0,
+      "avg_stars": 7513.0,
+      "avg_growth_rate": 0.0,
+      "avg_velocity": 60.7,
+      "avg_health": 57.6,
+      "total_stars": 14823824,
       "top_project": "morluto/rea",
       "trend": "declining",
       "momentum_score": 0.0

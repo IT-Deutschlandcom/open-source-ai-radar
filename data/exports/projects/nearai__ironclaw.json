@@ -23,7 +23,7 @@
   "impact": 89.1,
   "velocity": 59.79,
   "health": 49.08,
-  "global_percentile": 17.57,
+  "global_percentile": 20.57,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "IronClaw is an Agent OS focused on privacy, security and extensibility",
@@ -38,6 +38,6 @@
   "forks_30d": -12,
   "days_since_last_push": 39,
   "freshness_score": 0.6770568744981647,
-  "snapshot_count": 78,
+  "snapshot_count": 79,
   "why_trending": "Above-average growth velocity. Active in the Uncategorized category."
 }

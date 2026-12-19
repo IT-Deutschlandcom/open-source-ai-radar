@@ -7,7 +7,7 @@
   "topics": [
     "agent-skills"
   ],
-  "stars": 28248,
+  "stars": 28258,
   "forks": 2119,
   "open_issues": 63,
   "watchers": 248,
@@ -19,20 +19,20 @@
   "impact": 94.09,
   "velocity": 52.99,
   "health": 51.67,
-  "global_percentile": 19.0,
+  "global_percentile": 21.57,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "Specification and documentation for Agent Skills",
   "maturity": "Unknown",
-  "stars_7d": 191,
-  "stars_30d": 657,
-  "stars_90d": 657,
-  "star_growth_rate_7d": 27.285714285714285,
-  "star_growth_rate_30d": 27.375,
-  "star_growth_acceleration": 0.9967384213959556,
+  "stars_7d": 201,
+  "stars_30d": 655,
+  "stars_90d": 655,
+  "star_growth_rate_7d": 28.714285714285715,
+  "star_growth_rate_30d": 27.291666666666668,
+  "star_growth_acceleration": 1.0521264994547437,
   "forks_7d": -14,
-  "forks_30d": 43,
+  "forks_30d": 44,
   "days_since_last_push": 44,
   "freshness_score": 0.6440364210831414,
-  "snapshot_count": 150
+  "snapshot_count": 151
 }

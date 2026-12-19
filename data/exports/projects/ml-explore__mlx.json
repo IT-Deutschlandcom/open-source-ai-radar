@@ -7,7 +7,7 @@
   "topics": [
     "mlx"
   ],
-  "stars": 29540,
+  "stars": 29542,
   "forks": 2560,
   "open_issues": 74,
   "watchers": 212,
@@ -19,20 +19,20 @@
   "impact": 94.42,
   "velocity": 64.81,
   "health": 63.75,
-  "global_percentile": 69.57,
+  "global_percentile": 71.71,
   "category": "Local AI",
   "sub_category": "",
   "summary": "MLX: An array framework for Apple silicon",
   "maturity": "Unknown",
-  "stars_7d": 88,
-  "stars_30d": 298,
-  "stars_90d": 298,
-  "star_growth_rate_7d": 12.571428571428571,
-  "star_growth_rate_30d": 11.461538461538462,
-  "star_growth_acceleration": 1.096836049856184,
+  "stars_7d": 90,
+  "stars_30d": 294,
+  "stars_90d": 294,
+  "star_growth_rate_7d": 12.857142857142858,
+  "star_growth_rate_30d": 11.307692307692308,
+  "star_growth_acceleration": 1.1370262390670554,
   "forks_7d": 27,
   "forks_30d": 102,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 137
+  "snapshot_count": 138
 }
