@@ -1,11 +1,11 @@
 {
   "full_name": "Johnson-Durui/Companion-Space",
   "url": "https://github.com/Johnson-Durui/Companion-Space",
-  "description": "伴学空间 · 带自己的教材课件上 1v1 AI 课：19 位原创导师、5 类沙箱互动世界与 FSRS 间隔复习。附 86 秒宣传片《光的另一端》与免 Key 在线试课 | Local-first AI tutor for your PDFs & slides with 19 tutors, 5 playable worlds & zero-API-key demo.",
+  "description": "伴学空间：本地优先的开源 AI 学习伙伴。用自己的教材和课件上 1 对 1 AI 课，探索 5 类互动世界，并通过 FSRS 间隔复习巩固知识。含 19 位原创导师和免 API Key 在线试课。 | Open-source, local-first AI tutoring for your materials, with 19 tutors, 5 interactive worlds, FSRS spaced repetition and a no-key demo.",
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 1024,
+  "stars": 1025,
   "forks": 126,
   "open_issues": 0,
   "watchers": 55,
