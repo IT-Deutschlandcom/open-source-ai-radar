@@ -16,17 +16,17 @@
   ],
   "stars": 13107,
   "forks": 1442,
-  "open_issues": 178,
+  "open_issues": 179,
   "watchers": 90,
   "created_at": "2023-05-19T00:46:45Z",
   "pushed_at": "2026-10-17T06:06:24Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/ShishirPatil.png",
   "radar_score": 63.53,
-  "impact": 87.21,
-  "velocity": 47.32,
+  "impact": 87.2,
+  "velocity": 47.33,
   "health": 48.32,
-  "global_percentile": 7.14,
+  "global_percentile": 7.43,
   "category": "LLM Frameworks",
   "sub_category": "fine-tuning",
   "summary": "Gorilla: Training and Evaluating LLMs for Function Calls (Tool Calls)",
@@ -41,5 +41,5 @@
   "forks_30d": 0,
   "days_since_last_push": 64,
   "freshness_score": 0.5272924240430485,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

@@ -23,7 +23,7 @@
   "impact": 87.78,
   "velocity": 44.09,
   "health": 38.76,
-  "global_percentile": 2.0,
+  "global_percentile": 2.86,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "Draw a mockup and generate html for it",
@@ -36,7 +36,7 @@
   "star_growth_acceleration": 1.0,
   "forks_7d": 0,
   "forks_30d": 0,
-  "days_since_last_push": 511,
-  "freshness_score": 0.006036082923599565,
-  "snapshot_count": 1
+  "days_since_last_push": 512,
+  "freshness_score": 0.005976022895005943,
+  "snapshot_count": 2
 }

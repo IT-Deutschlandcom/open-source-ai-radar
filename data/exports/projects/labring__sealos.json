@@ -27,7 +27,7 @@
   "impact": 91.64,
   "velocity": 45.36,
   "health": 52.42,
-  "global_percentile": 11.86,
+  "global_percentile": 11.57,
   "category": "AI Coding Tools",
   "sub_category": "code review",
   "summary": "Deploy real projects from GitHub or your AI coding agent, then keep them running with AI-powered operations.",
@@ -42,5 +42,5 @@
   "forks_30d": 0,
   "days_since_last_push": 27,
   "freshness_score": 0.7633794943368531,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

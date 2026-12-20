@@ -13,7 +13,7 @@
     "claude-code-plugins",
     "claude-cowork-plugin"
   ],
-  "stars": 28867,
+  "stars": 28870,
   "forks": 2899,
   "open_issues": 36,
   "watchers": 215,
@@ -22,17 +22,17 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/phuryn.png",
   "radar_score": 69.99,
-  "impact": 93.29,
+  "impact": 93.28,
   "velocity": 56.03,
   "health": 52.27,
-  "global_percentile": 26.57,
+  "global_percentile": 27.86,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth.",
   "maturity": "Unknown",
-  "stars_7d": 0,
-  "stars_30d": 0,
-  "stars_90d": 0,
+  "stars_7d": 3,
+  "stars_30d": 3,
+  "stars_90d": 3,
   "star_growth_rate_7d": 0.0,
   "star_growth_rate_30d": 0.0,
   "star_growth_acceleration": 1.0,
@@ -40,5 +40,5 @@
   "forks_30d": 0,
   "days_since_last_push": 41,
   "freshness_score": 0.6636502501363194,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

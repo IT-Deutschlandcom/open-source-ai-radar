@@ -26,7 +26,7 @@
     "privacy",
     "private-ai"
   ],
-  "stars": 17530,
+  "stars": 17533,
   "forks": 1741,
   "open_issues": 74,
   "watchers": 87,
@@ -38,14 +38,14 @@
   "impact": 88.91,
   "velocity": 62.76,
   "health": 63.38,
-  "global_percentile": 51.14,
+  "global_percentile": 51.57,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9",
   "maturity": "Unknown",
-  "stars_7d": 0,
-  "stars_30d": 0,
-  "stars_90d": 0,
+  "stars_7d": 3,
+  "stars_30d": 3,
+  "stars_90d": 3,
   "star_growth_rate_7d": 0.0,
   "star_growth_rate_30d": 0.0,
   "star_growth_acceleration": 1.0,
@@ -53,5 +53,5 @@
   "forks_30d": 0,
   "days_since_last_push": 1,
   "freshness_score": 0.9900498337491681,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

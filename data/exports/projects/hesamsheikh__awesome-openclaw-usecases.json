@@ -26,7 +26,7 @@
   "impact": 93.78,
   "velocity": 41.26,
   "health": 33.78,
-  "global_percentile": 2.14,
+  "global_percentile": 3.14,
   "category": "AI Coding Tools",
   "sub_category": "ide extension",
   "summary": "A community collection of OpenClaw use cases for making life easier.",
@@ -41,5 +41,5 @@
   "forks_30d": 0,
   "days_since_last_push": 271,
   "freshness_score": 0.06653680671501686,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

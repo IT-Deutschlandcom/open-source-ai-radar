@@ -22,11 +22,11 @@
   "pushed_at": "2026-12-20T11:24:21Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Fosowl.png",
-  "radar_score": 73.76,
-  "impact": 92.9,
+  "radar_score": 73.75,
+  "impact": 92.89,
   "velocity": 62.89,
   "health": 58.35,
-  "global_percentile": 54.29,
+  "global_percentile": 54.43,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity.",
@@ -41,5 +41,5 @@
   "forks_30d": 0,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

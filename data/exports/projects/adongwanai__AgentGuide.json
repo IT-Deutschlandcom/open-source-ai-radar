@@ -20,7 +20,7 @@
     "claude-code",
     "harness"
   ],
-  "stars": 12893,
+  "stars": 12894,
   "forks": 1218,
   "open_issues": 1,
   "watchers": 34,
@@ -29,17 +29,17 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/adongwanai.png",
   "radar_score": 67.87,
-  "impact": 84.34,
+  "impact": 84.33,
   "velocity": 55.86,
   "health": 58.35,
-  "global_percentile": 19.0,
+  "global_percentile": 19.86,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行大模型",
   "maturity": "Unknown",
-  "stars_7d": 0,
-  "stars_30d": 0,
-  "stars_90d": 0,
+  "stars_7d": 1,
+  "stars_30d": 1,
+  "stars_90d": 1,
   "star_growth_rate_7d": 0.0,
   "star_growth_rate_30d": 0.0,
   "star_growth_acceleration": 1.0,
@@ -47,5 +47,5 @@
   "forks_30d": 0,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

@@ -15,7 +15,7 @@
     "self-evolving",
     "metaclaw"
   ],
-  "stars": 15104,
+  "stars": 15105,
   "forks": 1737,
   "open_issues": 9,
   "watchers": 58,
@@ -25,16 +25,16 @@
   "owner_avatar": "https://github.com/aiming-lab.png",
   "radar_score": 62.34,
   "impact": 87.2,
-  "velocity": 51.83,
+  "velocity": 51.82,
   "health": 37.3,
-  "global_percentile": 4.57,
+  "global_percentile": 5.57,
   "category": "AI Coding Tools",
   "sub_category": "ide extension",
   "summary": "Fully autonomous & self-evolving research from idea to paper. Chat an Idea. Get a Paper. 🦞",
   "maturity": "Unknown",
-  "stars_7d": 0,
-  "stars_30d": 0,
-  "stars_90d": 0,
+  "stars_7d": 1,
+  "stars_30d": 1,
+  "stars_90d": 1,
   "star_growth_rate_7d": 0.0,
   "star_growth_rate_30d": 0.0,
   "star_growth_acceleration": 1.0,
@@ -42,5 +42,5 @@
   "forks_30d": 0,
   "days_since_last_push": 123,
   "freshness_score": 0.2922925776808594,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

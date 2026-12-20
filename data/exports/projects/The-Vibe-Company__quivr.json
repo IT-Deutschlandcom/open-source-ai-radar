@@ -38,7 +38,7 @@
   "impact": 95.31,
   "velocity": 57.82,
   "health": 56.2,
-  "global_percentile": 42.57,
+  "global_percentile": 44.57,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugins for formats, models and business rules.",
@@ -53,5 +53,5 @@
   "forks_30d": 0,
   "days_since_last_push": 6,
   "freshness_score": 0.9417645335842487,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

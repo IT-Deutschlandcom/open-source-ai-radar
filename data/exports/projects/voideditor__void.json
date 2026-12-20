@@ -19,7 +19,7 @@
     "vscode-extension"
   ],
   "stars": 28677,
-  "forks": 2662,
+  "forks": 2661,
   "open_issues": 0,
   "watchers": 2,
   "created_at": "2024-09-11T02:37:00Z",
@@ -30,7 +30,7 @@
   "impact": 78.99,
   "velocity": 51.93,
   "health": 58.35,
-  "global_percentile": 8.86,
+  "global_percentile": 8.57,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "",
@@ -41,9 +41,9 @@
   "star_growth_rate_7d": 0.0,
   "star_growth_rate_30d": 0.0,
   "star_growth_acceleration": 1.0,
-  "forks_7d": 0,
-  "forks_30d": 0,
+  "forks_7d": -1,
+  "forks_30d": -1,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

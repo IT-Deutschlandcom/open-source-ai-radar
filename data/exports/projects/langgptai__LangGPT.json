@@ -29,10 +29,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/langgptai.png",
   "radar_score": 54.92,
-  "impact": 86.32,
+  "impact": 86.31,
   "velocity": 30.46,
   "health": 38.93,
-  "global_percentile": 0.0,
+  "global_percentile": 0.57,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "LangGPT: Empowering everyone to become a prompt expert! 🚀  📌 结构化提示词（Structured Prompt）提出者 📌 元提示词（Meta-Prompt）发起者   📌 最流行的提示词落地范式 | Language of GPT  The pioneering framework for structured & meta-prompt design 10,000+ ⭐ | Battle-tested by thousands of users worldwide  Created by 云中江树",
@@ -47,5 +47,5 @@
   "forks_30d": 0,
   "days_since_last_push": 100,
   "freshness_score": 0.36787944117144233,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

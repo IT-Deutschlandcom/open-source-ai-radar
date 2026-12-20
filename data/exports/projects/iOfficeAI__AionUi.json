@@ -34,11 +34,11 @@
   "pushed_at": "2026-11-05T05:31:20Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/iOfficeAI.png",
-  "radar_score": 70.01,
-  "impact": 94.04,
+  "radar_score": 70.0,
+  "impact": 94.03,
   "velocity": 55.78,
   "health": 51.48,
-  "global_percentile": 27.0,
+  "global_percentile": 28.14,
   "category": "AI Coding Tools",
   "sub_category": "cli tool",
   "summary": "Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up｜Star if you like it!",
@@ -53,5 +53,5 @@
   "forks_30d": 0,
   "days_since_last_push": 45,
   "freshness_score": 0.6376281516217733,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

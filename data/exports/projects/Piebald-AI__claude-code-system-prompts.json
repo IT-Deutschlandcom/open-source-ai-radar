@@ -21,7 +21,7 @@
   "impact": 88.79,
   "velocity": 59.64,
   "health": 57.61,
-  "global_percentile": 31.29,
+  "global_percentile": 33.43,
   "category": "AI Coding Tools",
   "sub_category": "code review",
   "summary": "All parts of Claude Code's system prompt, builtin tool descriptions, subagent prompts (Plan/Explore/Task), and utility prompts.  Updated for each Claude Code version.",
@@ -36,5 +36,5 @@
   "forks_30d": 0,
   "days_since_last_push": 2,
   "freshness_score": 0.9801986733067553,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

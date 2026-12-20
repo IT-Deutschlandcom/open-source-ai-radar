@@ -11,7 +11,7 @@
     "roadmap",
     "large-language-models"
   ],
-  "stars": 85865,
+  "stars": 85874,
   "forks": 9986,
   "open_issues": 67,
   "watchers": 762,
@@ -23,14 +23,14 @@
   "impact": 98.47,
   "velocity": 51.3,
   "health": 33.56,
-  "global_percentile": 12.57,
+  "global_percentile": 12.14,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.",
   "maturity": "Unknown",
-  "stars_7d": 0,
-  "stars_30d": 0,
-  "stars_90d": 0,
+  "stars_7d": 9,
+  "stars_30d": 9,
+  "stars_90d": 9,
   "star_growth_rate_7d": 0.0,
   "star_growth_rate_30d": 0.0,
   "star_growth_acceleration": 1.0,
@@ -38,5 +38,5 @@
   "forks_30d": 0,
   "days_since_last_push": 318,
   "freshness_score": 0.04158565512117316,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

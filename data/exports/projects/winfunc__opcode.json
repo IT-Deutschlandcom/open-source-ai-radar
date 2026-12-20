@@ -29,11 +29,11 @@
   "pushed_at": "2026-11-06T14:23:42Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/winfunc.png",
-  "radar_score": 67.93,
+  "radar_score": 67.92,
   "impact": 89.99,
   "velocity": 54.32,
   "health": 51.67,
-  "global_percentile": 19.29,
+  "global_percentile": 20.14,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "A powerful GUI app and Toolkit for Claude Code - Create custom agents, manage interactive Claude Code sessions, run secure background agents, and more.",
@@ -48,5 +48,5 @@
   "forks_30d": 0,
   "days_since_last_push": 44,
   "freshness_score": 0.6440364210831414,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

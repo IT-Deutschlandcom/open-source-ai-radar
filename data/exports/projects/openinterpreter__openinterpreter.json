@@ -25,7 +25,7 @@
   "impact": 97.49,
   "velocity": 59.52,
   "health": 56.2,
-  "global_percentile": 55.14,
+  "global_percentile": 55.43,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "A coding agent for open models like Kimi K3.1 and GLM 5.3",
@@ -40,5 +40,5 @@
   "forks_30d": 0,
   "days_since_last_push": 6,
   "freshness_score": 0.9417645335842487,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

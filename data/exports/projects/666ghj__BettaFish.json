@@ -28,7 +28,7 @@
   "impact": 96.21,
   "velocity": 46.25,
   "health": 47.31,
-  "global_percentile": 15.29,
+  "global_percentile": 14.43,
   "category": "AI Agents",
   "sub_category": "research agent",
   "summary": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
@@ -43,5 +43,5 @@
   "forks_30d": 0,
   "days_since_last_push": 15,
   "freshness_score": 0.8607079764250578,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

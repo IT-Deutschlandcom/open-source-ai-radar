@@ -22,9 +22,9 @@
   "owner_avatar": "https://github.com/GeeeekExplorer.png",
   "radar_score": 63.97,
   "impact": 89.83,
-  "velocity": 51.92,
+  "velocity": 51.91,
   "health": 39.45,
-  "global_percentile": 7.86,
+  "global_percentile": 8.0,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "Nano vLLM",
@@ -39,5 +39,5 @@
   "forks_30d": 0,
   "days_since_last_push": 238,
   "freshness_score": 0.09255057751034329,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

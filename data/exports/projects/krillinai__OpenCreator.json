@@ -18,7 +18,7 @@
     "video-editing",
     "video-generation"
   ],
-  "stars": 15146,
+  "stars": 15148,
   "forks": 1737,
   "open_issues": 39,
   "watchers": 66,
@@ -30,14 +30,14 @@
   "impact": 87.54,
   "velocity": 58.66,
   "health": 61.94,
-  "global_percentile": 32.86,
+  "global_percentile": 34.57,
   "category": "Generative AI",
   "sub_category": "image",
   "summary": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.",
   "maturity": "Unknown",
-  "stars_7d": 0,
-  "stars_30d": 0,
-  "stars_90d": 0,
+  "stars_7d": 2,
+  "stars_30d": 2,
+  "stars_90d": 2,
   "star_growth_rate_7d": 0.0,
   "star_growth_rate_30d": 0.0,
   "star_growth_acceleration": 1.0,
@@ -45,5 +45,5 @@
   "forks_30d": 0,
   "days_since_last_push": 5,
   "freshness_score": 0.951229424500714,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

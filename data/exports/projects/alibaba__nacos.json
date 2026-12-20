@@ -30,11 +30,11 @@
   "pushed_at": "2026-12-18T09:03:14Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/alibaba.png",
-  "radar_score": 76.95,
+  "radar_score": 76.94,
   "impact": 96.57,
   "velocity": 66.32,
   "health": 60.41,
-  "global_percentile": 80.57,
+  "global_percentile": 80.29,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications.",
@@ -49,5 +49,5 @@
   "forks_30d": 0,
   "days_since_last_push": 2,
   "freshness_score": 0.9801986733067553,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

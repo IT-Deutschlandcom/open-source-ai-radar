@@ -35,9 +35,9 @@
   "owner_avatar": "https://github.com/lukasmasuch.png",
   "radar_score": 71.96,
   "impact": 93.47,
-  "velocity": 56.18,
+  "velocity": 56.17,
   "health": 59.65,
-  "global_percentile": 39.29,
+  "global_percentile": 41.43,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.",
@@ -52,5 +52,5 @@
   "forks_30d": 0,
   "days_since_last_push": 3,
   "freshness_score": 0.9704455335485082,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

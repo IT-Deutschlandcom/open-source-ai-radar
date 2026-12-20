@@ -26,7 +26,7 @@
     "prompt",
     "system-prompt"
   ],
-  "stars": 74943,
+  "stars": 74952,
   "forks": 12218,
   "open_issues": 4,
   "watchers": 772,
@@ -36,16 +36,16 @@
   "owner_avatar": "https://github.com/asgeirtj.png",
   "radar_score": 75.22,
   "impact": 98.31,
-  "velocity": 60.88,
+  "velocity": 60.87,
   "health": 58.35,
-  "global_percentile": 65.29,
+  "global_percentile": 65.71,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perple",
   "maturity": "Unknown",
-  "stars_7d": 0,
-  "stars_30d": 0,
-  "stars_90d": 0,
+  "stars_7d": 9,
+  "stars_30d": 9,
+  "stars_90d": 9,
   "star_growth_rate_7d": 0.0,
   "star_growth_rate_30d": 0.0,
   "star_growth_acceleration": 1.0,
@@ -53,5 +53,5 @@
   "forks_30d": 0,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

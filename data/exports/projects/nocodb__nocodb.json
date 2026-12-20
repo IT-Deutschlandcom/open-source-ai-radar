@@ -20,7 +20,7 @@
     "hacktoberfest",
     "no-code-platform"
   ],
-  "stars": 65767,
+  "stars": 65771,
   "forks": 5160,
   "open_issues": 136,
   "watchers": 400,
@@ -32,14 +32,14 @@
   "impact": 97.17,
   "velocity": 62.68,
   "health": 60.38,
-  "global_percentile": 71.0,
+  "global_percentile": 71.86,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative",
   "maturity": "Unknown",
-  "stars_7d": 0,
-  "stars_30d": 0,
-  "stars_90d": 0,
+  "stars_7d": 4,
+  "stars_30d": 4,
+  "stars_90d": 4,
   "star_growth_rate_7d": 0.0,
   "star_growth_rate_30d": 0.0,
   "star_growth_acceleration": 1.0,
@@ -47,5 +47,5 @@
   "forks_30d": 0,
   "days_since_last_push": 1,
   "freshness_score": 0.9900498337491681,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

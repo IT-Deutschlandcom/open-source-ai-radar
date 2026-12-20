@@ -32,7 +32,7 @@
   "impact": 96.99,
   "velocity": 58.04,
   "health": 62.65,
-  "global_percentile": 61.71,
+  "global_percentile": 62.57,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "The painless way to host your own Git service",
@@ -47,5 +47,5 @@
   "forks_30d": 0,
   "days_since_last_push": 3,
   "freshness_score": 0.9704455335485082,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

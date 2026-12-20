@@ -9,7 +9,7 @@
     "llmops",
     "evaluation"
   ],
-  "stars": 16648,
+  "stars": 16649,
   "forks": 1943,
   "open_issues": 312,
   "watchers": 62,
@@ -21,14 +21,14 @@
   "impact": 88.12,
   "velocity": 49.81,
   "health": 53.32,
-  "global_percentile": 13.71,
+  "global_percentile": 12.86,
   "category": "Evaluation & Benchmarks",
   "sub_category": "benchmark",
   "summary": "Supercharge Your LLM Application Evaluations 🚀",
   "maturity": "Unknown",
-  "stars_7d": 0,
-  "stars_30d": 0,
-  "stars_90d": 0,
+  "stars_7d": 1,
+  "stars_30d": 1,
+  "stars_90d": 1,
   "star_growth_rate_7d": 0.0,
   "star_growth_rate_30d": 0.0,
   "star_growth_acceleration": 1.0,
@@ -36,5 +36,5 @@
   "forks_30d": 0,
   "days_since_last_push": 36,
   "freshness_score": 0.697676326071031,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

@@ -20,7 +20,7 @@
   "impact": 92.03,
   "velocity": 63.97,
   "health": 63.01,
-  "global_percentile": 63.29,
+  "global_percentile": 63.86,
   "category": "RAG",
   "sub_category": "rag framework",
   "summary": "\"RAG-Anything: All-in-One RAG Framework\"",
@@ -35,5 +35,5 @@
   "forks_30d": 0,
   "days_since_last_push": 2,
   "freshness_score": 0.9801986733067553,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

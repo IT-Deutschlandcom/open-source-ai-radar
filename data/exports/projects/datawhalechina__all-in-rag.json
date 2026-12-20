@@ -18,7 +18,7 @@
     "python",
     "deepseek"
   ],
-  "stars": 13743,
+  "stars": 13744,
   "forks": 7069,
   "open_issues": 21,
   "watchers": 30,
@@ -30,14 +30,14 @@
   "impact": 87.29,
   "velocity": 63.35,
   "health": 45.16,
-  "global_percentile": 20.57,
+  "global_percentile": 21.71,
   "category": "RAG",
   "sub_category": "vector database",
   "summary": "🔍大模型应用开发实战一：RAG 技术全栈指南，在线阅读地址：https://datawhalechina.github.io/all-in-rag/",
   "maturity": "Unknown",
-  "stars_7d": 0,
-  "stars_30d": 0,
-  "stars_90d": 0,
+  "stars_7d": 1,
+  "stars_30d": 1,
+  "stars_90d": 1,
   "star_growth_rate_7d": 0.0,
   "star_growth_rate_30d": 0.0,
   "star_growth_acceleration": 1.0,
@@ -45,5 +45,5 @@
   "forks_30d": 0,
   "days_since_last_push": 34,
   "freshness_score": 0.7117703227626097,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }
