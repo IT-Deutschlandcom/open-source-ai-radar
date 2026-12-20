@@ -4,7 +4,17 @@
   "description": "Autonomous AI development loop for Claude Code with intelligent exit detection",
   "language": "Shell",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "ai",
+    "ai-agent",
+    "ai-agents",
+    "ai-development",
+    "ai-development-tools",
+    "claude-code",
+    "claude-code-cli",
+    "development-tools",
+    "development-workflow"
+  ],
   "stars": 9750,
   "forks": 724,
   "open_issues": 4,
@@ -13,11 +23,11 @@
   "pushed_at": "2026-12-19T02:32:23Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/frankbria.png",
-  "radar_score": 68.52,
-  "impact": 85.01,
+  "radar_score": 68.53,
+  "impact": 85.04,
   "velocity": 56.94,
   "health": 58.35,
-  "global_percentile": 15.43,
+  "global_percentile": 19.29,
   "category": "AI Coding Tools",
   "sub_category": "",
   "summary": "Autonomous AI development loop for Claude Code with intelligent exit detection",
@@ -32,5 +42,5 @@
   "forks_30d": -3,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 54
+  "snapshot_count": 55
 }

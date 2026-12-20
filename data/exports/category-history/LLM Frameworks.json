@@ -2,21 +2,6 @@
   "category": "LLM Frameworks",
   "history": [
     {
-      "id": 1808,
-      "category": "LLM Frameworks",
-      "timestamp": "2026-12-05T03:25:27.758693+00:00",
-      "total_tracked": 816,
-      "new_this_period": 0,
-      "avg_stars": 5559.0,
-      "avg_growth_rate": 0.0,
-      "avg_velocity": 58.8,
-      "avg_health": 56.2,
-      "total_stars": 4535953,
-      "top_project": "deepseek-ai/deepseek-harness",
-      "trend": "declining",
-      "momentum_score": 0.0
-    },
-    {
       "id": 1820,
       "category": "LLM Frameworks",
       "timestamp": "2026-12-05T10:32:52.021804+00:00",
@@ -1347,6 +1332,21 @@
       "avg_velocity": 59.1,
       "avg_health": 53.7,
       "total_stars": 4670988,
+      "top_project": "deepseek-ai/deepseek-harness",
+      "trend": "declining",
+      "momentum_score": 0.0
+    },
+    {
+      "id": 2889,
+      "category": "LLM Frameworks",
+      "timestamp": "2026-12-20T00:29:09.742018+00:00",
+      "total_tracked": 862,
+      "new_this_period": 0,
+      "avg_stars": 5419.0,
+      "avg_growth_rate": 0.0,
+      "avg_velocity": 60.1,
+      "avg_health": 56.5,
+      "total_stars": 4671510,
       "top_project": "deepseek-ai/deepseek-harness",
       "trend": "declining",
       "momentum_score": 0.0

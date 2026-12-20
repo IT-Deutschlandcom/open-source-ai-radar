@@ -1,17 +1,6 @@
 {
-  "generated_at": "2026-12-19T19:37:30.278083+00:00",
+  "generated_at": "2026-12-20T00:29:09.815467+00:00",
   "categories": [
-    {
-      "category": "AI Coding Tools",
-      "tracked": 1280,
-      "new": 0,
-      "avg_stars": 7494.0,
-      "velocity": 63.7,
-      "health": 57.1,
-      "momentum": 0.0,
-      "trend": "declining",
-      "top_project": "jwasham/coding-interview-university"
-    },
     {
       "category": "Evaluation & Benchmarks",
       "tracked": 42,
@@ -24,92 +13,92 @@
       "top_project": "langfuse/langfuse"
     },
     {
-      "category": "AI Infrastructure",
-      "tracked": 83,
+      "category": "AI Coding Tools",
+      "tracked": 1280,
       "new": 0,
-      "avg_stars": 2808.0,
-      "velocity": 63.1,
-      "health": 59.8,
+      "avg_stars": 7496.0,
+      "velocity": 63.2,
+      "health": 57.2,
       "momentum": 0.0,
       "trend": "declining",
-      "top_project": "mudler/LocalAI"
+      "top_project": "jwasham/coding-interview-university"
     },
     {
       "category": "AI Agents",
       "tracked": 727,
       "new": 0,
-      "avg_stars": 7755.0,
-      "velocity": 62.7,
-      "health": 58.4,
+      "avg_stars": 7757.0,
+      "velocity": 63.0,
+      "health": 59.1,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "obra/superpowers"
     },
     {
-      "category": "Multimodal AI",
-      "tracked": 57,
+      "category": "AI Infrastructure",
+      "tracked": 83,
       "new": 0,
-      "avg_stars": 7659.0,
-      "velocity": 62.2,
-      "health": 60.7,
+      "avg_stars": 2808.0,
+      "velocity": 62.4,
+      "health": 60.0,
       "momentum": 0.0,
       "trend": "declining",
-      "top_project": "huggingface/transformers"
-    },
-    {
-      "category": "MCP",
-      "tracked": 764,
-      "new": 0,
-      "avg_stars": 3276.0,
-      "velocity": 61.8,
-      "health": 58.2,
-      "momentum": 0.0,
-      "trend": "declining",
-      "top_project": "punkpeye/awesome-mcp-servers"
-    },
-    {
-      "category": "Local AI",
-      "tracked": 633,
-      "new": 0,
-      "avg_stars": 3823.0,
-      "velocity": 61.2,
-      "health": 59.8,
-      "momentum": 0.0,
-      "trend": "declining",
-      "top_project": "ollama/ollama"
+      "top_project": "mudler/LocalAI"
     },
     {
       "category": "RAG",
       "tracked": 505,
       "new": 0,
       "avg_stars": 3369.0,
-      "velocity": 59.2,
-      "health": 55.2,
+      "velocity": 61.6,
+      "health": 58.8,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "langgenius/dify"
+    },
+    {
+      "category": "MCP",
+      "tracked": 764,
+      "new": 0,
+      "avg_stars": 3277.0,
+      "velocity": 60.7,
+      "health": 58.3,
+      "momentum": 0.0,
+      "trend": "declining",
+      "top_project": "punkpeye/awesome-mcp-servers"
     },
     {
       "category": "LLM Frameworks",
       "tracked": 862,
       "new": 0,
       "avg_stars": 5419.0,
-      "velocity": 59.1,
-      "health": 53.7,
+      "velocity": 60.1,
+      "health": 56.5,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "deepseek-ai/deepseek-harness"
     },
     {
-      "category": "Generative AI",
-      "tracked": 62,
+      "category": "Local AI",
+      "tracked": 633,
       "new": 0,
-      "avg_stars": 4605.0,
-      "velocity": 58.9,
-      "health": 56.6,
+      "avg_stars": 3824.0,
+      "velocity": 60.0,
+      "health": 59.9,
       "momentum": 0.0,
       "trend": "declining",
-      "top_project": "Comfy-Org/ComfyUI"
+      "top_project": "ollama/ollama"
+    },
+    {
+      "category": "Multimodal AI",
+      "tracked": 57,
+      "new": 0,
+      "avg_stars": 7659.0,
+      "velocity": 58.3,
+      "health": 60.3,
+      "momentum": 0.0,
+      "trend": "declining",
+      "top_project": "huggingface/transformers"
     },
     {
       "category": "AI Safety & Alignment",
@@ -121,6 +110,17 @@
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "promptfoo/promptfoo"
+    },
+    {
+      "category": "Generative AI",
+      "tracked": 62,
+      "new": 0,
+      "avg_stars": 4606.0,
+      "velocity": 56.4,
+      "health": 53.4,
+      "momentum": 0.0,
+      "trend": "declining",
+      "top_project": "Comfy-Org/ComfyUI"
     }
   ]
 }

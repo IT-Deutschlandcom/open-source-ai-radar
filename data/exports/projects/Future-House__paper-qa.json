@@ -4,7 +4,12 @@
   "description": "High accuracy RAG for answering questions from scientific documents with citations",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "ai",
+    "rag",
+    "search",
+    "science"
+  ],
   "stars": 9796,
   "forks": 976,
   "open_issues": 135,
@@ -13,11 +18,11 @@
   "pushed_at": "2026-12-14T21:44:07Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Future-House.png",
-  "radar_score": 68.4,
-  "impact": 86.73,
+  "radar_score": 68.32,
+  "impact": 86.75,
   "velocity": 51.82,
-  "health": 62.29,
-  "global_percentile": 15.14,
+  "health": 61.94,
+  "global_percentile": 18.29,
   "category": "RAG",
   "sub_category": "rag framework",
   "summary": "High accuracy RAG for answering questions from scientific documents with citations",
@@ -30,7 +35,7 @@
   "star_growth_acceleration": 0.665024630541872,
   "forks_7d": 5,
   "forks_30d": 19,
-  "days_since_last_push": 4,
-  "freshness_score": 0.9607894391523232,
-  "snapshot_count": 72
+  "days_since_last_push": 5,
+  "freshness_score": 0.951229424500714,
+  "snapshot_count": 73
 }
