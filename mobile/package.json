@@ -1,0 +1,14 @@
+{
+  "name": "open-source-ai-radar-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Capacitor Android wrapper that bundles the static Radar site and data offline",
+  "scripts": {
+    "sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/cli": "^9.2.0",
+    "@capacitor/core": "^9.2.0"
+  }
+}
