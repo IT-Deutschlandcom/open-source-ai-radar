@@ -42,17 +42,19 @@ jobs:
           yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null || true
           ./gradlew assembleDebug
 
-      - name: Commit APK to repository
+      - name: Publish APK as GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          mkdir -p apk
-          cp mobile/android/app/build/outputs/apk/debug/app-debug.apk apk/open-source-ai-radar.apk
-          ls -lh apk
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add apk/open-source-ai-radar.apk
-          git diff --cached --quiet || (git commit -m "chore: update APK" && git pull --rebase && git push)
+          cp mobile/android/app/build/outputs/apk/debug/app-debug.apk open-source-ai-radar.apk
+          ls -lh open-source-ai-radar.apk
+          gh release delete latest-apk --cleanup-tag --yes || true
+          gh release create latest-apk open-source-ai-radar.apk \
+            --target "${{ github.sha }}" \
+            --title "Android APK (latest)" \
+            --notes "Offline Android build of Open Source AI Radar with bundled data."
 
       - uses: actions/upload-artifact@v4
         with:
           name: open-source-ai-radar-apk
-          path: mobile/android/app/build/outputs/apk/debug/*.apk
+          path: open-source-ai-radar.apk
