@@ -5,8 +5,8 @@
   "language": "Python",
   "license": "MIT",
   "topics": [],
-  "stars": 4019,
-  "forks": 525,
+  "stars": 4029,
+  "forks": 526,
   "open_issues": 8,
   "watchers": 22,
   "created_at": "2025-04-26T13:56:18Z",
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "server",
-  "summary": "KiCAD MCP is a Model Context Protocol (MCP) implementation that enables Large Language Models (LLMs) like Claude to directly interact with KiCAD for printed circuit board design.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

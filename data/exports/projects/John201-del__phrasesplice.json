@@ -5,7 +5,7 @@
   "language": "C++",
   "license": "GPL-3.0",
   "topics": [],
-  "stars": 260,
+  "stars": 261,
   "forks": 32,
   "open_issues": 0,
   "watchers": 32,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "PhraseSplice · 用语言，把素材剪成作品。Open-source AI video editor with editable timelines, local media tools, cloud video and voiceover. Windows preview.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

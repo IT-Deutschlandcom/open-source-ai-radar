@@ -5,8 +5,8 @@
   "language": "Python",
   "license": "MIT",
   "topics": [],
-  "stars": 1298,
-  "forks": 110,
+  "stars": 1299,
+  "forks": 112,
   "open_issues": 4,
   "watchers": 6,
   "created_at": "2026-09-08T06:44:07Z",
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "Make Gemini code like Claude Models. Forces it to inspect files before editing, plan changes, test its work, and back up every “done” with actual evidence.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

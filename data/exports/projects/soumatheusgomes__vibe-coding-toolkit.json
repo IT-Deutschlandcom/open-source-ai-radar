@@ -5,7 +5,7 @@
   "language": "JavaScript",
   "license": "MIT",
   "topics": [],
-  "stars": 2693,
+  "stars": 2694,
   "forks": 431,
   "open_issues": 0,
   "watchers": 70,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "ide extension",
-  "summary": "A curated, battle-tested AI-coding toolkit: Claude Code plugins, subagent orchestration, quality gates, and ready-to-copy prompts, extracted from real production use.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

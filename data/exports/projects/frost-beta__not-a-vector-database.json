@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "RAG",
-  "sub_category": "vector database",
-  "summary": "You need a few lines of JS, not a vector database.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

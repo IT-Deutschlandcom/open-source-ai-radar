@@ -5,7 +5,7 @@
   "language": "Jupyter Notebook",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 3065,
+  "stars": 3066,
   "forks": 326,
   "open_issues": 7,
   "watchers": 13,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "",
-  "summary": "中文翻译的 Hands-On-Large-Language-Models (hands-on-llms)，动手学习大模型",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

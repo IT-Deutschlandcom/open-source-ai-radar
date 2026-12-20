@@ -5,7 +5,7 @@
   "language": "Dart",
   "license": "MIT",
   "topics": [],
-  "stars": 374,
+  "stars": 375,
   "forks": 75,
   "open_issues": 3,
   "watchers": 9,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "A mobile application designed to provide a beautiful, fast, and privacy-respecting interface for on device LLM and local LLM servers and cloud providers",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

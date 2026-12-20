@@ -6,7 +6,7 @@
   "license": "MIT",
   "topics": [],
   "stars": 21,
-  "forks": 78,
+  "forks": 77,
   "open_issues": 19,
   "watchers": 0,
   "created_at": "2025-10-30T17:47:58Z",
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "RAG",
-  "sub_category": "rag framework",
-  "summary": "AI-powered meeting management platform with semantic search, automated meeting summaries, policy versioning, and institutional knowledge retention.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

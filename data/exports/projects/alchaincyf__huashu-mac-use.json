@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "",
-  "summary": "让任何 agent 操控 Mac 上没有 API 的原生 app，读后台、写不打扰、每步留取证 · Agent Skill for macOS computer use",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "server",
-  "summary": "🚀 All-in-one MCP server with AI search, RAG, and multi-service integrations (GitLab/Jira/Confluence/YouTube) for AI-enhanced development workflows",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

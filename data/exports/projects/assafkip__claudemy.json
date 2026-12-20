@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "MIT",
   "topics": [],
-  "stars": 748,
+  "stars": 751,
   "forks": 91,
   "open_issues": 4,
   "watchers": 3,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "",
-  "summary": "Claudemy: an open-source alternative to Udemy and Coursera. Give Claude a topic, it researches the web and builds a course of 2-minute audio lessons with cited sources. A free Claude Code skill.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

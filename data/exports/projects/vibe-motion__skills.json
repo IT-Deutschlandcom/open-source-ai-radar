@@ -5,7 +5,7 @@
   "language": "HTML",
   "license": null,
   "topics": [],
-  "stars": 2944,
+  "stars": 2958,
   "forks": 160,
   "open_issues": 0,
   "watchers": 3,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "",
-  "summary": "agent skills for vibe motion",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

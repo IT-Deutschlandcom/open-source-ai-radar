@@ -5,7 +5,7 @@
   "language": "HTML",
   "license": null,
   "topics": [],
-  "stars": 999,
+  "stars": 1004,
   "forks": 290,
   "open_issues": 1,
   "watchers": 2,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "muse.ai (Muse AI) skills and runtime snapshot: 68 skills, workflow guides, connector manifests. muse.ai 技能与运行环境文件；非官方存档 / Unofficial archive.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

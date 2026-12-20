@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "RAG",
-  "sub_category": "vector database",
-  "summary": "Easily compute clip embeddings and build a clip retrieval system with them",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

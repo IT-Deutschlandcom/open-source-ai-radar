@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "server",
-  "summary": "Self-hosted mock MCP server — test your MCP clients and agents with deterministic tools, resources and prompts, without connecting to real services. By Axium Lab.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

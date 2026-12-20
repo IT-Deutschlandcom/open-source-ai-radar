@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "Browser-side multilingual PII redaction: 2.6–15.5 MB models for 54 languages, run on-device in WebAssembly",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

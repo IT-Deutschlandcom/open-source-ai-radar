@@ -5,7 +5,7 @@
   "language": "JavaScript",
   "license": "NOASSERTION",
   "topics": [],
-  "stars": 612,
+  "stars": 614,
   "forks": 98,
   "open_issues": 0,
   "watchers": 1,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "An AI editor that watches its own cut: talking-head / AI-avatar video → auto-edited short video. 网感口播精剪：数字人/真人口播 → AI 自动精剪成网感动效短视频 → 可选剪映分层草稿",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

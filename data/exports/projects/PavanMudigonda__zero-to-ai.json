@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "inference engine",
-  "summary": "Free AI/ML course with 950+ Jupyter notebooks — Python, deep learning, LLMs, RAG, agents, prompt engineering, fine-tuning, MLOps",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

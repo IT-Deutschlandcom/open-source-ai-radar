@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "serving",
-  "summary": "Black-box LLM distillation for any verifiable task, with text or image inputs: teacher API -> rejection sampling -> SFT -> eval -> GRPO",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

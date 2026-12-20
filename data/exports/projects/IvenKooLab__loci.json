@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "tool",
-  "summary": "Shared memory for AI coding tools: hybrid search, cited Q&A, harness memory discovery and a built-in Web console. Local index, MCP + HTTP.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [],
-  "stars": 3100,
+  "stars": 3102,
   "forks": 270,
   "open_issues": 414,
   "watchers": 8,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "RAG",
-  "sub_category": "vector database",
-  "summary": "AI-powered cross-platform e-book reader with semantic search, RAG chat, local vector store, notes, TTS, and WebDAV sync.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

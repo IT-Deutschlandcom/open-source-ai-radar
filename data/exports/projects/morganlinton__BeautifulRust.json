@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "MIT",
   "topics": [],
-  "stars": 2359,
+  "stars": 2369,
   "forks": 117,
   "open_issues": 3,
   "watchers": 9,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "cli tool",
-  "summary": "Agent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config. Works with Claude Code, Codex, Copilot, Cursor, and Gemini CLI.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

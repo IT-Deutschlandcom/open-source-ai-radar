@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "",
-  "summary": "A user-friendly, multi-platform GUI for managing and running CrewAI agents and tasks. Supports Conda and virtual environments, no coding needed. ",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

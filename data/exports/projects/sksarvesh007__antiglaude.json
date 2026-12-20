@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "MIT",
   "topics": [],
-  "stars": 224,
+  "stars": 225,
   "forks": 34,
   "open_issues": 0,
   "watchers": 1,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "cli tool",
-  "summary": "Production compatibility gateway bridge & observability platform connecting Claude Code CLI with Google Antigravity & Gemini inference models via Anthropic Messages API",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

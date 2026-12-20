@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "",
-  "summary": "A desktop search engine for everything you write, read, and keep. Connect your Obsidian vault, projects, Calibre library, and code repos, then find anything with local hybrid search and expose through MCP.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

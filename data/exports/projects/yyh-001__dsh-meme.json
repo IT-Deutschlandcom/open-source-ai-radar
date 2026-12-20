@@ -5,7 +5,7 @@
   "language": "JavaScript",
   "license": "MIT",
   "topics": [],
-  "stars": 622,
+  "stars": 623,
   "forks": 14,
   "open_issues": 0,
   "watchers": 1,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "",
-  "summary": "DeepSeek Harness 表情包插件：输入框一键发图、文字 token 斗图、情绪主动发图、AI 自动学图，图库市场一键安装。 · Meme/sticker plugin for DeepSeek Harness: one-click picker in the composer, text-token memes, mood-driven sending, AI learns your images, marketplace packs.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

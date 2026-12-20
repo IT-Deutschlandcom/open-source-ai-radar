@@ -6,7 +6,7 @@
   "license": "Apache-2.0",
   "topics": [],
   "stars": 1311,
-  "forks": 199,
+  "forks": 200,
   "open_issues": 6,
   "watchers": 10,
   "created_at": "2026-02-04T00:52:46Z",
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "",
-  "summary": "AI speech toolkit for Apple Silicon — ASR, TTS, speech-to-speech, VAD, and diarization powered by MLX and CoreML",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

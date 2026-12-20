@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Safety & Alignment",
-  "sub_category": "guardrails",
-  "summary": "An open-source AI agent for the browser. Bring any model. It plans in the side panel, acts on real pages through tools, and verifies every claimed result against the live DOM — with guardrails and reusable skills.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

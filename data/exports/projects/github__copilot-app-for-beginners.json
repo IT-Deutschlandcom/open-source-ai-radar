@@ -5,7 +5,7 @@
   "language": null,
   "license": "MIT",
   "topics": [],
-  "stars": 214,
+  "stars": 216,
   "forks": 316,
   "open_issues": 0,
   "watchers": 7,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "code completion",
-  "summary": "Learn how to get started using the GitHub Copilot app!",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

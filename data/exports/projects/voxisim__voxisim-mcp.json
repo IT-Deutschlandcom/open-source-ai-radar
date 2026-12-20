@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "server",
-  "summary": "Hosted MCP server for AI agents: virtual phone numbers and SMS verification codes in 200+ countries. OAuth or API key, pay by balance or x402.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

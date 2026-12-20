@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "MIT",
   "topics": [],
-  "stars": 607,
+  "stars": 608,
   "forks": 52,
   "open_issues": 0,
   "watchers": 6,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "server",
-  "summary": "invisible playwright mcp: Playwright MCP server undetected by anti-bots and captchas: AI agent browses the web on anti-detect stealth Firefox, Python, undetected browser automation, scraping, computer use.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

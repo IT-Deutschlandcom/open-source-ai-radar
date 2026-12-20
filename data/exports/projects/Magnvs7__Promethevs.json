@@ -5,7 +5,7 @@
   "language": null,
   "license": "CC-BY-4.0",
   "topics": [],
-  "stars": 206,
+  "stars": 207,
   "forks": 15,
   "open_issues": 10,
   "watchers": 3,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Infrastructure",
-  "sub_category": "model serving",
-  "summary": "PROMETHEVS: run the full DeepSeek-V4.1-Flash-1017 (510 GB) on a gaming PC with 64 GB RAM and a 12 GB GPU. PROMETHEVS engine (compress-then-correct), OpenAI-compatible local server, report and logs.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

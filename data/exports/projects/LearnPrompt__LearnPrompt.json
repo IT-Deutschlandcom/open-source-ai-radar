@@ -5,8 +5,8 @@
   "language": "MDX",
   "license": "NOASSERTION",
   "topics": [],
-  "stars": 2803,
-  "forks": 239,
+  "stars": 2804,
+  "forks": 240,
   "open_issues": 1,
   "watchers": 20,
   "created_at": "2023-04-23T06:51:33Z",
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "code review",
-  "summary": "永久免费开源的 AIGC 课程, 目前已支持Claude Code，Codex，Hermes，OpenClaw，Obsidian，Prompt Engineering, ChatGPT, Midjourney, Runway, Stable Diffusion, AI数字人，AI声音&音乐，开源大模型",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "",
-  "summary": "明日方舟 MAA 自动作战控制台：AI Agent / CLI 调度，作业匹配、多账号、自动导航、抽卡统计。",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

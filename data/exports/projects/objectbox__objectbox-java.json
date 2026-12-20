@@ -5,7 +5,7 @@
   "language": "Java",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 4630,
+  "stars": 4631,
   "forks": 309,
   "open_issues": 143,
   "watchers": 97,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "RAG",
-  "sub_category": "vector database",
-  "summary": "Database for Android and JVM - first and fast, lightweight on-device vector database",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -5,7 +5,7 @@
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 810,
+  "stars": 818,
   "forks": 35,
   "open_issues": 4,
   "watchers": 4,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "",
-  "summary": "Private, provider-neutral context compression for LLMs. Reversibly compress schemas and logs inside your perimeter with zero third-party calls.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

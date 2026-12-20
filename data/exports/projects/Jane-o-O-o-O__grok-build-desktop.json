@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "cli tool",
-  "summary": "Grok Build Desktop GUI — open-source Electron AI coding agent for xAI Grok Build / grok CLI. Native tools, MCP, third-party models, parallel sessions. Windows, macOS, Linux.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

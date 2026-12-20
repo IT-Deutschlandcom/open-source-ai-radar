@@ -5,8 +5,8 @@
   "language": "Go",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 2343,
-  "forks": 501,
+  "stars": 2344,
+  "forks": 502,
   "open_issues": 74,
   "watchers": 13,
   "created_at": "2025-02-11T02:57:36Z",
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "server",
-  "summary": "Model Context Protocol (MCP) server for Kubernetes and OpenShift",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -5,7 +5,7 @@
   "language": null,
   "license": "MIT",
   "topics": [],
-  "stars": 25,
+  "stars": 26,
   "forks": 9,
   "open_issues": 1,
   "watchers": 0,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "inference engine",
-  "summary": "SLB-Agent — 桌面 AI Agent 与 Armor Engine 破限引擎。Multi-model AI client, LLM jailbreak research, MCP tools, refusal analysis and red-team workflows. Supports Claude, GPT, Gemini, DeepSeek, GLM, Ollama and custom API endpoints.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

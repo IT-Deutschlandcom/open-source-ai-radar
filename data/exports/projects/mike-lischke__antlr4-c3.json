@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "code completion",
-  "summary": "A grammar agnostic code completion engine for antlr-ng and ANTLR4 based parsers",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

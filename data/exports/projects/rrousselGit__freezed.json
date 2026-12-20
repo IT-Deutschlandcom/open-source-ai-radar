@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "code review",
-  "summary": "Code generation for immutable classes that has a simple syntax/API without compromising on the features.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

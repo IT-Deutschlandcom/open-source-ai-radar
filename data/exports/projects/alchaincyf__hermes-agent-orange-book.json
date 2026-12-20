@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "NOASSERTION",
   "topics": [],
-  "stars": 5122,
+  "stars": 5124,
   "forks": 502,
   "open_issues": 1,
   "watchers": 18,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "research agent",
-  "summary": "Hermes Agent 从入门到精通 · 橙皮书系列 · Nous Research 开源 AI Agent 框架实战指南",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

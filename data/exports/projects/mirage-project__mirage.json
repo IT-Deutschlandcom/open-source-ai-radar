@@ -5,7 +5,7 @@
   "language": "Cuda",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 2672,
+  "stars": 2674,
   "forks": 291,
   "open_issues": 222,
   "watchers": 29,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "",
-  "summary": "Mirage Persistent Kernel: Compiling LLMs into a MegaKernel",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

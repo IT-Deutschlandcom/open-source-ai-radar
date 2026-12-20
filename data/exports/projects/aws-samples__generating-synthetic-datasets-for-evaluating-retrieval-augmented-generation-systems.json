@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "RAG",
-  "sub_category": "rag framework",
-  "summary": "The repository guides you through generating a synthetic dataset for a QA-RAG application using the Bedrock API, Python and Langchain.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
-  "stars": 632,
+  "stars": 631,
   "forks": 73,
   "open_issues": 2,
   "watchers": 1,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "ide extension",
-  "summary": "mu (μ): most of what a coding agent decides isn't code. mu hands 40 kinds of yes/no calls to a small model: fewer wasted tokens, fewer approvals on autopilot, fewer runs that stop halfway. Built on pi.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

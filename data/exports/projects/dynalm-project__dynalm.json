@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "Run LLMs locally on Mac, Linux and Windows: an open-source llama.cpp and Ollama alternative with Metal GPU support, an OpenAI-compatible API server and continuous batching. Llama, Qwen, Gemma, Phi, Mistral, Granite (GGUF).",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

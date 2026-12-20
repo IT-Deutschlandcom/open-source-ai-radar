@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
-  "stars": 645,
+  "stars": 655,
   "forks": 1,
   "open_issues": 0,
   "watchers": 1,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "inference engine",
-  "summary": "Local-first engineering agent that deploys, benchmarks and tunes vLLM/SGLang inference services on your own GPUs, with auditable run evidence.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

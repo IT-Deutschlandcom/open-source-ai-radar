@@ -5,7 +5,7 @@
   "language": "Jupyter Notebook",
   "license": null,
   "topics": [],
-  "stars": 40,
+  "stars": 39,
   "forks": 2,
   "open_issues": 1,
   "watchers": 1,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "RAG",
-  "sub_category": "rag framework",
-  "summary": "MovieGPT: A RAG, Gen AI application for Movie Recommendations",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

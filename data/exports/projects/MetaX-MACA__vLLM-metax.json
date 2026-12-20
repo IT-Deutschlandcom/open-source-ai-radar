@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Infrastructure",
-  "sub_category": "model serving",
-  "summary": "Community maintained hardware plugin for vLLM on MetaX GPU",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

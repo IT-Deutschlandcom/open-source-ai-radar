@@ -5,7 +5,7 @@
   "language": "Rust",
   "license": "MIT",
   "topics": [],
-  "stars": 2026,
+  "stars": 2027,
   "forks": 145,
   "open_issues": 26,
   "watchers": 9,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "RAG",
-  "sub_category": "rag framework",
-  "summary": "Self-hosted, semantically-connected personal knowledge base",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

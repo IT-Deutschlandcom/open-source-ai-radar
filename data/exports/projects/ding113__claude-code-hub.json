@@ -6,7 +6,7 @@
   "license": "MIT",
   "topics": [],
   "stars": 3397,
-  "forks": 389,
+  "forks": 390,
   "open_issues": 14,
   "watchers": 4,
   "created_at": "2025-10-20T16:58:17Z",
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "",
-  "summary": "一个现代化的 Claude Code & Codex API 代理服务，提供智能负载均衡、用户管理和使用统计功能。",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

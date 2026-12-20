@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "inference engine",
-  "summary": "Offline inference engine for art, real-time voice conversations, LLM powered chatbots and automated workflows",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

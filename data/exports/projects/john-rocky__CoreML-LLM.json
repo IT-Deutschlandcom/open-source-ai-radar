@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "MIT",
   "topics": [],
-  "stars": 212,
+  "stars": 213,
   "forks": 29,
   "open_issues": 4,
   "watchers": 5,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "inference engine",
-  "summary": "Run LLMs on Apple devices with CoreML, optimized for Apple Neural Engine + GPU",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -5,7 +5,7 @@
   "language": "TeX",
   "license": null,
   "topics": [],
-  "stars": 66,
+  "stars": 67,
   "forks": 8,
   "open_issues": 0,
   "watchers": 0,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "《高级机器学习》：面向生成式人工智能时代的机器学习教材，涵盖强化学习、大模型训练与对齐、生成建模和多模态学习等内容。",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

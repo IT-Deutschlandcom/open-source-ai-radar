@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "",
-  "summary": "FtShare financial data MCP for AI Agents｜通过标准 MCP 接入基础金融数据与 FtShare 特色因子，返回结构化、可核对的结果。",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -6,8 +6,8 @@
   "license": "MIT",
   "topics": [],
   "stars": 2715,
-  "forks": 271,
-  "open_issues": 1,
+  "forks": 272,
+  "open_issues": 2,
   "watchers": 6,
   "created_at": "2026-02-28T18:31:38Z",
   "pushed_at": "2026-12-13T16:57:51Z",
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "A minimal meeting recorder for Mac. Press Start, and after Stop you get Notes and a You/Them transcript in one markdown file. On-device, free and open source.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

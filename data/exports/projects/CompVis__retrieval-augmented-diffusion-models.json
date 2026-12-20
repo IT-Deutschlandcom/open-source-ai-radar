@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Generative AI",
-  "sub_category": "image",
-  "summary": "Official codebase for the Paper “Retrieval-Augmented Diffusion Models”",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

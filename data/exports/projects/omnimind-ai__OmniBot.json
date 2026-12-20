@@ -5,7 +5,7 @@
   "language": "Dart",
   "license": "NOASSERTION",
   "topics": [],
-  "stars": 2143,
+  "stars": 2145,
   "forks": 163,
   "open_issues": 1,
   "watchers": 10,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "coding agent",
-  "summary": "Your on-phone / mobile AI Agent / Claw, capable of operating terminals and performing a wide range of tasks in the Android world || 你的手机 AI 代理，她可以操作终端，也可以完成 Android 世界的广泛任务 ",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

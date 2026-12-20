@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "",
-  "summary": "XiaoSeek LX04: 在小爱触屏音箱上运行 DeepSeek 问答与联网搜索，保留天气、穿衣建议和米家控制。完整源码、启动改造脚本与实机技术报告。",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

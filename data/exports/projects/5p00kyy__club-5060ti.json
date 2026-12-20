@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "Practical local LLM recipes and benchmarks for RTX 5060 Ti setups",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

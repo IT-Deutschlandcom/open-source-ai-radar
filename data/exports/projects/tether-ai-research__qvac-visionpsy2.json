@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "Official inference and deployment codebase for QVAC VisionPsy2 (490M & 850M) on-device VLMs across Transformers, vLLM, llama.cpp, and the QVAC SDK.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

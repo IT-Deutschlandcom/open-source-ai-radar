@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 1916,
+  "stars": 1920,
   "forks": 165,
   "open_issues": 0,
   "watchers": 124,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "An end-to-end growth tool that understands the product, fetch the data it needs, researches the market, executes campaigns, and reviews results to improve the next round of growth. 从代码到市场的开源端到端增长工具。理解产品、接入信息渠道、研究市场、执行增长行动，并基于真实数据自我改进。",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "Android 端的面部对称度测量原型：478 个关键点 + 几何通道，全部本地计算、照片不上传。不是诊断工具，不预测卒中。/ On-device facial asymmetry measurement prototype. Not a diagnostic tool.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

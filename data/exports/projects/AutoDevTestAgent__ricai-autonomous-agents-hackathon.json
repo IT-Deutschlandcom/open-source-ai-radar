@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "",
-  "summary": "An autonomous agent for software testing: concept",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

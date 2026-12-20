@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "code review",
-  "summary": "Non‑intrusive enhancements for Coding Agents, applying engineering best practices and a Testing‑Memory‑Documentation (TMD) loop to boost stability and  efficiency on complex projects.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

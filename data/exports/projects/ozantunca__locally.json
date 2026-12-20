@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "Locally is a localStorage manager that supports expirable items with timeout values and saves space by compressing them using LZW algorithm.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

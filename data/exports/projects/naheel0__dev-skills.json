@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "MIT",
   "topics": [],
-  "stars": 126,
+  "stars": 128,
   "forks": 1,
   "open_issues": 0,
   "watchers": 5,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "",
-  "summary": "Agent skills for dev.to - write in your voice, audit what worked, feed the results into the next draft.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -5,7 +5,7 @@
   "language": "JavaScript",
   "license": "AGPL-3.0",
   "topics": [],
-  "stars": 2191,
+  "stars": 2194,
   "forks": 54,
   "open_issues": 12,
   "watchers": 3,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "",
-  "summary": "DeepSeek Harness 本地视频制作与设计插件：多轨剪辑、模板与设计体系、原生预览画布和真实文件导出",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

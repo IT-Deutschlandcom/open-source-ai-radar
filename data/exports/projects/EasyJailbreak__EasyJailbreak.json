@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Safety & Alignment",
-  "sub_category": "",
-  "summary": "An easy-to-use Python framework to generate adversarial jailbreak prompts.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

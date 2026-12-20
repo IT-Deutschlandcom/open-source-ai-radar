@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "MIT",
   "topics": [],
-  "stars": 87,
+  "stars": 92,
   "forks": 5,
   "open_issues": 0,
   "watchers": 3,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "cli tool",
-  "summary": "Write one skill. Ship it to every agent. Zero-dependency CLI that compiles one canonical SKILL.md into the native formats of 45+ AI coding agents — Claude Code, Cursor, Codex, Gemini, Copilot, Cline, Aider — with a loss-aware mapping report.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

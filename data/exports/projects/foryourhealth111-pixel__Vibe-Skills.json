@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 3883,
+  "stars": 3882,
   "forks": 348,
   "open_issues": 41,
   "watchers": 121,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "task agent",
-  "summary": "Intelligent Skill routing and workflow orchestration for AI agents — +21.12 pp reward, −29.6% tokens on SkillsBench with DeepSeekV4Flash-VE.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

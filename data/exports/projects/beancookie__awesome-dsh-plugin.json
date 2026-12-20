@@ -6,11 +6,11 @@
   "license": "CC0-1.0",
   "topics": [],
   "stars": 205,
-  "forks": 210,
+  "forks": 212,
   "open_issues": 2,
   "watchers": 0,
   "created_at": "2026-08-14T09:35:25Z",
-  "pushed_at": "2026-12-19T05:08:40Z",
+  "pushed_at": "2026-12-20T04:57:14Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/beancookie.png",
   "radar_score": 0,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "",
-  "summary": "Awesome DeepSeek Harness (DSH) Plugin",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

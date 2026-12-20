@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Safety & Alignment",
-  "sub_category": "guardrails",
-  "summary": "AURA is a production-tested SRE agent platform you can deploy in minutes.  AURA handles the guardrails, APIs, state management, streaming, and failure handling required to put AI to work safely on production infrastructure.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

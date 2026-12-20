@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "Full-duplex, vision-enabled voice assistant for Windows — 100% local, on-device. Barge-in interrupts, desktop screenshots give the LLM visual context, and STT (whisper.cpp) + LLM (llama.cpp) run on Vulkan with no PyTorch/CUDA. Streaming Piper TTS in pt-BR. GGML edge AI.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

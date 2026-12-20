@@ -5,7 +5,7 @@
   "language": null,
   "license": null,
   "topics": [],
-  "stars": 891,
+  "stars": 892,
   "forks": 27,
   "open_issues": 0,
   "watchers": 10,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "Awesome List for On-Policy Distillation",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

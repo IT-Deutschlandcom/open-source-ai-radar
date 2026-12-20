@@ -5,7 +5,7 @@
   "language": "Rust",
   "license": "MIT",
   "topics": [],
-  "stars": 29,
+  "stars": 30,
   "forks": 5,
   "open_issues": 2,
   "watchers": 0,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "基于 Google DeepMind 的 EmbeddingGemma 2 的本地多模态文件语义搜索器：用一句话描述文件的内容，在你选定的文件夹中找到文档、照片、截图、录音和视频，也可以以图搜图。支持 Windows、Android。 ",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

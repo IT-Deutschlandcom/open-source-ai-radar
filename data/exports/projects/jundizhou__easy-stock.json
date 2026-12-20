@@ -5,7 +5,7 @@
   "language": "Go",
   "license": "NOASSERTION",
   "topics": [],
-  "stars": 2144,
+  "stars": 2146,
   "forks": 261,
   "open_issues": 10,
   "watchers": 8,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "A股行情分析与AI智能投研智能体：股票分析、量化交易分析、盘后复盘桌面工作台——easy stock",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

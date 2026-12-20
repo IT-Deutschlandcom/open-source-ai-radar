@@ -5,7 +5,7 @@
   "language": "Rust",
   "license": "MIT",
   "topics": [],
-  "stars": 239,
+  "stars": 240,
   "forks": 16,
   "open_issues": 4,
   "watchers": 1,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "Find your files by describing them, entirely on your computer.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

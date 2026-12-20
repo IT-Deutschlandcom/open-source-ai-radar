@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "Reverse differential backup tool, over a network or locally.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

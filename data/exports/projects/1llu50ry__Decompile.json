@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
-  "stars": 662,
+  "stars": 665,
   "forks": 120,
   "open_issues": 1,
   "watchers": 6,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "server",
-  "summary": "MCP (Model Context Protocol) server for game hacking & reverse engineering. A structured knowledge base of 6.000+ skills with full source code archives, specialized agents, and workflow tools - designed to be plugged into Claude, Codex, Cursor, or any MCP-compatible client.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

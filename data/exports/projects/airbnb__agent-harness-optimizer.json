@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Evaluation & Benchmarks",
-  "sub_category": "benchmark",
-  "summary": "A benchmark-agnostic framework for automatically optimizing LLM agent harnesses",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

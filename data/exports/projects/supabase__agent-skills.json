@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
-  "stars": 3256,
+  "stars": 3257,
   "forks": 310,
   "open_issues": 491,
   "watchers": 14,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "",
-  "summary": "Agent Skills to help developers using AI agents with Supabase",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

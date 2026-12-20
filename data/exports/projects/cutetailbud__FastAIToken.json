@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "NOASSERTION",
   "topics": [],
-  "stars": 322,
+  "stars": 326,
   "forks": 1,
   "open_issues": 0,
   "watchers": 1,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "",
-  "summary": "FastAIToken是实际面向程序员coding群体和企业的AI中转站：一个API Key 接入Claude Code、Codex、GPT、Claude、Gemini、DeepSeek 等模型，最低0.06折",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

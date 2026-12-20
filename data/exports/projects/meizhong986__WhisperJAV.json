@@ -5,8 +5,8 @@
   "language": "Python",
   "license": "MIT",
   "topics": [],
-  "stars": 2585,
-  "forks": 216,
+  "stars": 2590,
+  "forks": 215,
   "open_issues": 35,
   "watchers": 9,
   "created_at": "2023-10-18T20:37:14Z",
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "ASR/STT subtitle generator. Uses Qwen3-ASR, local LLM, Whisper, TEN-VAD. Noise-robust for JAV",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

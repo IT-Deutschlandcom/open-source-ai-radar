@@ -10,7 +10,7 @@
   "open_issues": 3,
   "watchers": 4,
   "created_at": "2024-11-03T17:21:41Z",
-  "pushed_at": "2026-12-19T16:58:12Z",
+  "pushed_at": "2026-12-20T11:32:52Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/stippi.png",
   "radar_score": 0,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "",
-  "summary": "An LLM-powered, autonomous coding assistant. Also offers an MCP and ACP mode.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

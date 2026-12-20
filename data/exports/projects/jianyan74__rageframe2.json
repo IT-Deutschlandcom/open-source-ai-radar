@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "一个基于 Yii2 高级框架的快速开发应用引擎",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

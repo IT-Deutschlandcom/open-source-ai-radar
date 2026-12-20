@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 159,
+  "stars": 161,
   "forks": 7,
   "open_issues": 4,
   "watchers": 1,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "coding agent",
-  "summary": "We introduce CodingDINO, a unified agentic reinforcement learning (RL) framework for learning internal visual representations through code-based reconstruction. Inspired by DINO, our approach uses observation-to-render consistency as a general learning principle across 2D and 3D images and videos.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

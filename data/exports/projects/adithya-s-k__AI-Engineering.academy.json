@@ -5,7 +5,7 @@
   "language": "Jupyter Notebook",
   "license": "MIT",
   "topics": [],
-  "stars": 2413,
+  "stars": 2412,
   "forks": 290,
   "open_issues": 6,
   "watchers": 22,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "Mastering Applied AI, One Concept at a Time ",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

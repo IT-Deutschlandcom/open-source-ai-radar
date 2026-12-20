@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
-  "stars": 897,
+  "stars": 896,
   "forks": 23,
   "open_issues": 30,
   "watchers": 0,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "Oxlint rules that keep AI-written code honest: real implementations, real signals, no flake masking.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

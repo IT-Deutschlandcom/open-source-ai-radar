@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "",
-  "summary": "Self-hosted agent control plane for the agent runtimes you already operate: identity, tasks, dependency plans, watchdog supervision, audit trail. MCP-native.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

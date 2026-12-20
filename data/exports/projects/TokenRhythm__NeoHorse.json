@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 1662,
+  "stars": 1663,
   "forks": 26,
   "open_issues": 2,
   "watchers": 3,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "",
-  "summary": "NeoHorse-1: Towards Recursive Self-Improvement via Agentic Post-Training with Routing Harness.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

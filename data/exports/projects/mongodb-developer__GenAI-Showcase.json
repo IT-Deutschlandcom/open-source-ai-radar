@@ -5,7 +5,7 @@
   "language": "Jupyter Notebook",
   "license": "MIT",
   "topics": [],
-  "stars": 4266,
+  "stars": 4265,
   "forks": 744,
   "open_issues": 7,
   "watchers": 86,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "RAG",
-  "sub_category": "rag framework",
-  "summary": "MongoDB's Generative AI Showcase: an exhaustive collection of examples and sample applications covering Retrieval-Augmented Generation (RAG), AI agents, and industry-specific use cases.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

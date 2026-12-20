@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "code review",
-  "summary": "An open-source collaborative developer sandbox. Features real-time CRDT synchronization and secure remote code execution for human-AI pair programming.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Infrastructure",
-  "sub_category": "model serving",
-  "summary": "Turn any Mac or GPU into an OpenAI-compatible inference node. One-command setup, automatic HTTPS, model management, and distributed request routing.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

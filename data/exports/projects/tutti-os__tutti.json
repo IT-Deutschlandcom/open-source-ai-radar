@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 4009,
+  "stars": 4010,
   "forks": 378,
   "open_issues": 58,
   "watchers": 110,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "Where people and agents build in tune.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

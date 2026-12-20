@@ -5,8 +5,8 @@
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 1479,
-  "forks": 168,
+  "stars": 1482,
+  "forks": 170,
   "open_issues": 6,
   "watchers": 5,
   "created_at": "2026-08-02T16:36:25Z",
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "AssetFurnace: the most complete open-source image-to-3D pipeline (Oct 2026). Prompt or picture → textured, rigged, animated game character, locally on Apple Silicon or NVIDIA. Pixal3D, TRELLIS.2, Hunyuan3D, SF3D, auto-rig and 21 moves. For indie game devs and 3D artists. Free, Apache-2.0.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

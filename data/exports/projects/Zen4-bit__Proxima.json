@@ -5,7 +5,7 @@
   "language": "JavaScript",
   "license": "NOASSERTION",
   "topics": [],
-  "stars": 1233,
+  "stars": 1234,
   "forks": 175,
   "open_issues": 16,
   "watchers": 13,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "server",
-  "summary": "Multi-AI MCP Server - Connect ChatGPT, Claude, Gemini & Perplexity to your coding tools without any API",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

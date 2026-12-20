@@ -7,10 +7,10 @@
   "topics": [],
   "stars": 4512,
   "forks": 522,
-  "open_issues": 110,
+  "open_issues": 121,
   "watchers": 39,
   "created_at": "2023-03-24T16:25:01Z",
-  "pushed_at": "2026-12-19T17:52:37Z",
+  "pushed_at": "2026-12-20T14:02:10Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/gptme.png",
   "radar_score": 0,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "coding agent",
-  "summary": "Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top!",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

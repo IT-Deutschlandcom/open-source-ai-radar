@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Multimodal AI",
-  "sub_category": "vision-language",
-  "summary": "Seed1.5-VL, a vision-language foundation model designed to advance general-purpose multimodal understanding and reasoning, achieving state-of-the-art performance on 38 out of 60 public benchmarks.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

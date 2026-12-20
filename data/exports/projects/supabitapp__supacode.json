@@ -5,7 +5,7 @@
   "language": "Swift",
   "license": "NOASSERTION",
   "topics": [],
-  "stars": 2408,
+  "stars": 2407,
   "forks": 276,
   "open_issues": 70,
   "watchers": 12,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "",
-  "summary": "worktree coding agents command center.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

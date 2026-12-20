@@ -5,8 +5,8 @@
   "language": "Swift",
   "license": "MIT",
   "topics": [],
-  "stars": 2310,
-  "forks": 261,
+  "stars": 2322,
+  "forks": 262,
   "open_issues": 0,
   "watchers": 16,
   "created_at": "2026-10-24T08:44:36Z",
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "research agent",
-  "summary": "BAMA: Build Any Mac App. Agent skills to research, clone, design, build, optimize, and test native macOS apps with Swift and SwiftUI.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "NOASSERTION",
   "topics": [],
-  "stars": 3652,
+  "stars": 3653,
   "forks": 349,
   "open_issues": 72,
   "watchers": 11,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "cli tool",
-  "summary": "Visible multi-agent CLI workspace for mixing Codex, Claude, Gemini, Kimi, Qwen, Cursor, Copilot, Pi, OpenCode, and other AI coding agents",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

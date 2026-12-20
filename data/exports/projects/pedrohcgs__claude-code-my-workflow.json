@@ -5,7 +5,7 @@
   "language": "HTML",
   "license": "MIT",
   "topics": [],
-  "stars": 1797,
+  "stars": 1799,
   "forks": 3174,
   "open_issues": 1,
   "watchers": 12,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "ide extension",
-  "summary": "A ready-to-fork Claude Code template for academic research — papers, data analysis (R, Stata, Python), slides and teaching — with multi-agent review, enforced quality gates and replication protocols. Codex and Antigravity can use it too.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -5,7 +5,7 @@
   "language": "Rust",
   "license": "MIT",
   "topics": [],
-  "stars": 517,
+  "stars": 521,
   "forks": 44,
   "open_issues": 2,
   "watchers": 1,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "cli tool",
-  "summary": "Track, visualize, and compete on your AI coding-assistant token usage — CLI + web leaderboard. A fork of junhoyeo/tokscale.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

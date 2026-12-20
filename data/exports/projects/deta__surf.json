@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 3677,
+  "stars": 3678,
   "forks": 254,
   "open_issues": 28,
   "watchers": 12,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "Personal AI Notebooks. Organize files & webpages and generate notes from them. Open source, local & open data, open model choice (incl. local).",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

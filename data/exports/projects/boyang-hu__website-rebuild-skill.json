@@ -5,7 +5,7 @@
   "language": "JavaScript",
   "license": "MIT",
   "topics": [],
-  "stars": 1983,
+  "stars": 1984,
   "forks": 342,
   "open_issues": 0,
   "watchers": 0,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "coding agent",
-  "summary": "复刻网站的 Agent Skill：抓只读镜像、从压缩代码逐行还原、自动比对验收。An agent skill that mirrors a website, rebuilds it from the minified code, and verifies the result with automated diffs.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

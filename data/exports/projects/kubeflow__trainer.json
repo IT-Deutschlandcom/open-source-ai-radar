@@ -7,7 +7,7 @@
   "topics": [],
   "stars": 2311,
   "forks": 1184,
-  "open_issues": 148,
+  "open_issues": 151,
   "watchers": 86,
   "created_at": "2017-06-28T18:38:14Z",
   "pushed_at": "2026-12-18T02:12:01Z",
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "fine-tuning",
-  "summary": "Distributed AI Model Training and LLM Fine-Tuning on Kubernetes",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

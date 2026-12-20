@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "code completion",
-  "summary": "Multi-agent remote dashboard for Claude Code, Copilot, and Codex. Approve permissions, answer questions, and monitor token usage in real-time from a GeekMagic screen, Android widget, GNOME Shell, or VS Code.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

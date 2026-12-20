@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "EUPL-1.2",
   "topics": [],
-  "stars": 324,
+  "stars": 325,
   "forks": 20,
   "open_issues": 0,
   "watchers": 5,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "server",
-  "summary": "MCP server connecting AI assistants to the Spanish National Statistics Institute (INE) public API. Enables access to official demographic, economic and social statistics, making it easy to search, retrieve and analyze reliable data using natural language.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

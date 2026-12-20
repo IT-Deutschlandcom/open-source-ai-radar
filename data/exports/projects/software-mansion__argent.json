@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 3406,
+  "stars": 3410,
   "forks": 175,
   "open_issues": 16,
   "watchers": 3,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "server",
-  "summary": "MCP server for AI agents to control, debug and profile iOS simulators, Android emulators, MacOS apps and TVs. Made by Software Mansion.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "task agent",
-  "summary": "DevAgents — a free, open-source agentic development environment (ADE). Orchestrates multiple models and agents with hard budgets and auditable governance. Apache-2.0.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

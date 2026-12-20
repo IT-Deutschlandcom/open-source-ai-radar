@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
-  "stars": 4757,
+  "stars": 4756,
   "forks": 661,
   "open_issues": 164,
   "watchers": 25,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "server",
-  "summary": "Official Notion MCP Server",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

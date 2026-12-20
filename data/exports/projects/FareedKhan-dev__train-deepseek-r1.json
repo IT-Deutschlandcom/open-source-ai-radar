@@ -5,7 +5,7 @@
   "language": "Jupyter Notebook",
   "license": "MIT",
   "topics": [],
-  "stars": 814,
+  "stars": 815,
   "forks": 136,
   "open_issues": 0,
   "watchers": 13,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "fine-tuning",
-  "summary": "Building DeepSeek R1 from Scratch",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

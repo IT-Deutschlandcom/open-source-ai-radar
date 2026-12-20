@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "QuickCover (秒遮) — On-device iOS 26+ privacy redaction app with Liquid Glass UI, Apple Intelligence semantic scan, Magic Erase, colored mosaics & 48+ emojis. 100% offline. | 端侧 iOS 隐私打码应用，自动遮住人脸、号码、二维码与语义隐私，图片不离开手机，飞行模式也能用。",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

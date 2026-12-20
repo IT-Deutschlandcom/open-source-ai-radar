@@ -5,7 +5,7 @@
   "language": "Jupyter Notebook",
   "license": "NOASSERTION",
   "topics": [],
-  "stars": 3130,
+  "stars": 3129,
   "forks": 527,
   "open_issues": 2,
   "watchers": 25,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "",
-  "summary": "LLMs-from-scratch项目中文翻译",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

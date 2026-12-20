@@ -5,7 +5,7 @@
   "language": "Jupyter Notebook",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 2745,
+  "stars": 2746,
   "forks": 201,
   "open_issues": 91,
   "watchers": 41,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "",
-  "summary": "The /llms.txt file, helping language models use your website",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

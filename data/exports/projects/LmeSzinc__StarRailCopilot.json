@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "GPL-3.0",
   "topics": [],
-  "stars": 4219,
+  "stars": 4220,
   "forks": 256,
   "open_issues": 216,
   "watchers": 13,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "崩坏：星穹铁道脚本 | Honkai: Star Rail auto bot (简体中文/繁體中文/English/Español)",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

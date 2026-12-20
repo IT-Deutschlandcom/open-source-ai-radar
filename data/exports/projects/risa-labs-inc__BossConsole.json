@@ -5,7 +5,7 @@
   "language": "Kotlin",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 815,
+  "stars": 816,
   "forks": 157,
   "open_issues": 256,
   "watchers": 2,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "cli tool",
-  "summary": "Open-source, multi-platform harness for AI agents - a native, multi-threaded operator's console (JVM, not Electron) to run Claude Code, Codex, Gemini or OpenCode with a real browser, terminal, editor, secrets & 200+ MCP tools. Built for enterprises, science & research.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

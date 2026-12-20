@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "license": null,
   "topics": [],
-  "stars": 1551,
+  "stars": 1552,
   "forks": 359,
   "open_issues": 4,
   "watchers": 16,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "server",
-  "summary": "一款全面的、便捷的cocos creator AI MCP服务插件，适用于3.8.0以上cocos版本，一键安装，一键启动。A comprehensive and convenient cocos creator AI MCP service plug-in, suitable for cocos versions above 3.8.0, one-click installation and one-click start.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

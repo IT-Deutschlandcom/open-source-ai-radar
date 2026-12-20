@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "",
-  "summary": "A 5-layer asynchronous AI agent framework with Docker-in-Docker sandboxing and hybrid memory.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

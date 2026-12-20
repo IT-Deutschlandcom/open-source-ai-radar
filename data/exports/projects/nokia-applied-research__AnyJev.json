@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 1744,
+  "stars": 1745,
   "forks": 193,
   "open_issues": 8,
   "watchers": 13,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "fine-tuning",
-  "summary": "Turn any LLM into a Jev-style decision model: typed decisions, real probabilities, no training. (continue updating, welcome any issue and PR request)",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

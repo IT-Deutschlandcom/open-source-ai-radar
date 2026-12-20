@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "license": null,
   "topics": [],
-  "stars": 5979,
+  "stars": 5987,
   "forks": 684,
   "open_issues": 14,
   "watchers": 45,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "",
-  "summary": "AI coding jargon, explained in plain English.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

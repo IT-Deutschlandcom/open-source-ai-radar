@@ -6,7 +6,7 @@
   "license": "Apache-2.0",
   "topics": [],
   "stars": 2119,
-  "forks": 280,
+  "forks": 279,
   "open_issues": 0,
   "watchers": 20,
   "created_at": "2026-04-05T17:33:55Z",
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Multimodal AI",
-  "sub_category": "omni-modal",
-  "summary": "On-device, real-time multimodal AI with features similar to GPT-Live",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -6,7 +6,7 @@
   "license": "BSD-3-Clause",
   "topics": [],
   "stars": 71,
-  "forks": 31,
+  "forks": 32,
   "open_issues": 31,
   "watchers": 4,
   "created_at": "2024-06-10T10:50:12Z",
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "Browser-based AI code completions and chat for JupyterLab, Notebook 7 and JupyterLite ✨",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 970,
+  "stars": 971,
   "forks": 92,
   "open_issues": 34,
   "watchers": 5,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "server",
-  "summary": "gcloud MCP server",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

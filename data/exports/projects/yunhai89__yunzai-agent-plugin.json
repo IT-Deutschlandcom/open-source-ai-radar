@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "tool",
-  "summary": "基于 Yunzai 的 AI Agent 插件框架：LLM 对话·工具调用·长期记忆·MCP·工具进化 | A modular AI Agent runtime for Yunzai with self-evolving tools",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

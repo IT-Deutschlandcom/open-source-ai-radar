@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
-  "stars": 3874,
+  "stars": 3876,
   "forks": 87,
   "open_issues": 17,
   "watchers": 7,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "An agent-first linter for Tailwind design systems. Write design system rules that agents can verify.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

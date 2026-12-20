@@ -10,7 +10,7 @@
   "open_issues": 0,
   "watchers": 0,
   "created_at": "2026-10-15T17:24:54Z",
-  "pushed_at": "2026-12-19T13:20:23Z",
+  "pushed_at": "2026-12-20T13:21:14Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/osbytes.png",
   "radar_score": 0,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "Self-hosted AI clipper: long-form video to vertical shorts with face-tracked reframing, verified filler cuts and captions",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

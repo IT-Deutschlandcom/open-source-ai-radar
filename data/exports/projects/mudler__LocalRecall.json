@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "RAG",
-  "sub_category": "rag framework",
-  "summary": ":brain: 100% Local Memory layer and Knowledge base for agents with WebUI ",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

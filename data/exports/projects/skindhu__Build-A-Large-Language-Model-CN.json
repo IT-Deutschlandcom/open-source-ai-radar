@@ -5,7 +5,7 @@
   "language": "HTML",
   "license": "NOASSERTION",
   "topics": [],
-  "stars": 4225,
+  "stars": 4226,
   "forks": 695,
   "open_issues": 12,
   "watchers": 43,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "",
-  "summary": "《Build a Large Language Model (From Scratch)》是一本深入探讨大语言模型原理与实现的电子书，适合希望深入了解 GPT 等大模型架构、训练过程及应用开发的学习者。为了让更多中文读者能够接触到这本极具价值的教材，我决定将其翻译成中文，并通过 GitHub 进行开源共享。",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

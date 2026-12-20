@@ -5,7 +5,7 @@
   "language": null,
   "license": "MIT",
   "topics": [],
-  "stars": 1179,
+  "stars": 1180,
   "forks": 192,
   "open_issues": 0,
   "watchers": 3,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "",
-  "summary": "21 个题材的 AI 漫剧全流程 Skill：一句点子生成企划案、资产图提示词、分集剧本、分镜与视频提示词。可用于 Claude Code、WorkBuddy、DeepSeek",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

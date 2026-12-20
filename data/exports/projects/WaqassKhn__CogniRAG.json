@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "RAG",
-  "sub_category": "vector database",
-  "summary": "Hybrid vector + knowledge graph RAG system for enterprise documents. Fuses Pinecone dense vectors, BM25 sparse reranking, and Neo4j multi-hop graph traversal with agentic query routing, cognitive multi-tier memory, and grounding audits",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

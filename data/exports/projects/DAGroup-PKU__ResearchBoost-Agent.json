@@ -5,7 +5,7 @@
   "language": "Python",
   "license": null,
   "topics": [],
-  "stars": 696,
+  "stars": 699,
   "forks": 47,
   "open_issues": 11,
   "watchers": 1,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "coding agent",
-  "summary": "An autonomous agent that profiles, optimizes, and validates AI training code.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

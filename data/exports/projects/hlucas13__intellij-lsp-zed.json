@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "ide extension",
-  "summary": "Zed extension that brings IntelliJ IDEA's LSP server for Java & Kotlin to the Zed editor — code completion, navigation, refactorings, inspections, and quick-fixes for Maven, Gradle, and Bazel projects.  Zero setup required.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

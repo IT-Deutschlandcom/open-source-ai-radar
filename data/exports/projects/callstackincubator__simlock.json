@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
-  "stars": 790,
+  "stars": 791,
   "forks": 52,
   "open_issues": 111,
   "watchers": 0,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "",
-  "summary": "A control plane so parallel coding agents stop fighting over the same simulator.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

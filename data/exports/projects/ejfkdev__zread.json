@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "MIT",
   "topics": [],
-  "stars": 49,
+  "stars": 50,
   "forks": 7,
   "open_issues": 0,
   "watchers": 1,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "server",
-  "summary": "AI-powered CLI and MCP server for browsing GitHub project documentation (unofficial tool)",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
-  "stars": 33,
+  "stars": 34,
   "forks": 3,
   "open_issues": 23,
   "watchers": 1,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "code completion",
-  "summary": "Self-hosted AI coding agent platform for GitLab and GitHub, built with LangGraph. An open-source alternative to the code review and coding agents in GitLab Duo and GitHub Copilot: reviews merge and pull requests, resolves issues autonomously, and chats with full project context.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "RAG",
-  "sub_category": "rag framework",
-  "summary": "📚 RAG 学习问答助手：完整实现检索增强生成全链路（混合检索 + RRF 融合 + Rerank 精排 + 父子文档召回），附 Streamlit 可视化界面。基于 Datawhale all-in-rag 改造。",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

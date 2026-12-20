@@ -10,7 +10,7 @@
   "open_issues": 0,
   "watchers": 1,
   "created_at": "2018-06-27T12:43:28Z",
-  "pushed_at": "2026-12-18T18:24:47Z",
+  "pushed_at": "2026-12-20T07:58:07Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Dan0sz.png",
   "radar_score": 0,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "OMGF automagically caches the Google Fonts used by your theme/plugins locally. No configuration (or brains) required!",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "NOASSERTION",
   "topics": [],
-  "stars": 1314,
+  "stars": 1316,
   "forks": 28,
   "open_issues": 1,
   "watchers": 2,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Multimodal AI",
-  "sub_category": "vision-language",
-  "summary": "A compact, unified multimodal model family with a single shared vision–language backbone, built for on-device and in-app intelligence.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

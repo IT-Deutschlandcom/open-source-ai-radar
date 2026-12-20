@@ -10,7 +10,7 @@
   "open_issues": 0,
   "watchers": 1,
   "created_at": "2026-04-14T16:35:17Z",
-  "pushed_at": "2026-12-19T17:41:59Z",
+  "pushed_at": "2026-12-20T13:47:00Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/CrispStrobe.png",
   "radar_score": 0,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "Lightweight text and scans processing: embedding, document processing, OCR, OMR, etc,  with inference via ggml in pure C++",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

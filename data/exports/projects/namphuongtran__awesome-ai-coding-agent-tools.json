@@ -6,7 +6,7 @@
   "license": "MIT",
   "topics": [],
   "stars": 13,
-  "forks": 28,
+  "forks": 29,
   "open_issues": 10,
   "watchers": 0,
   "created_at": "2026-05-10T12:29:21Z",
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "server",
-  "summary": "A curated list of tools, libraries, MCP servers, and frameworks that power AI coding agents.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "RAG",
-  "sub_category": "rag framework",
-  "summary": "Document search component to aid RAG",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

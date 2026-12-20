@@ -5,8 +5,8 @@
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
-  "stars": 894,
-  "forks": 61,
+  "stars": 896,
+  "forks": 62,
   "open_issues": 0,
   "watchers": 7,
   "created_at": "2026-09-08T09:41:33Z",
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "cli tool",
-  "summary": "Your coding agent paints pixel art in the Aseprite window you already have open. MCP server + skills for Claude Code, omp, Codex, Gemini CLI and Cursor — draws, looks at its work, animates and exports. Gallery and benchmark: pixeli.pebbly.space",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "Local, offline text-to-speech and voice cloning on audio.cpp — multi-voice narration, voice design, sound/music generation, and a real-time conversational voice loop with a web UI. Runs on AMD (ROCm), NVIDIA (CUDA), Vulkan, or CPU.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

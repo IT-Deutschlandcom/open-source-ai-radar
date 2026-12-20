@@ -5,7 +5,7 @@
   "language": "C#",
   "license": "MIT",
   "topics": [],
-  "stars": 3945,
+  "stars": 3948,
   "forks": 715,
   "open_issues": 285,
   "watchers": 47,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "server",
-  "summary": "Catalog of official Microsoft MCP (Model Context Protocol) server implementations for AI-powered data access and tool integration",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -5,7 +5,7 @@
   "language": "JavaScript",
   "license": "MIT",
   "topics": [],
-  "stars": 3652,
+  "stars": 3654,
   "forks": 150,
   "open_issues": 3,
   "watchers": 4,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "ide extension",
-  "summary": "Synchronize Codex session provider metadata across rollout files and SQLite state.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "cli tool",
-  "summary": "An architectural FinOps and payment-clearing guide for autonomous multi-agent coding (Claude Code / GPT-6 Parallel Agents), solving Stripe Radar 402 declines, Ghost Cancels, and reasoning-token capital drain via USDT-funded CoreGold commercial Virtual Cards (VCC) and Apple Pay.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "MIT",
   "topics": [],
-  "stars": 1176,
+  "stars": 1175,
   "forks": 93,
   "open_issues": 6,
   "watchers": 14,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Evaluation & Benchmarks",
-  "sub_category": "benchmark",
-  "summary": "A reading path for CPU performance engineering, from one instruction to production inference. Primary sources only, with a runnable benchmark for every section.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

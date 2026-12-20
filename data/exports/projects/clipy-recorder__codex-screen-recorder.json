@@ -5,7 +5,7 @@
   "language": "PowerShell",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 502,
+  "stars": 520,
   "forks": 0,
   "open_issues": 0,
   "watchers": 0,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "cli tool",
-  "summary": "Screen recorder for OpenAI Codex: show Codex your screen and talk it through, or let it watch any video. One-command setup. Open source, powered by Clipy.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

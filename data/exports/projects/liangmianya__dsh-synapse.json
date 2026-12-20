@@ -5,7 +5,7 @@
   "language": "JavaScript",
   "license": "MIT",
   "topics": [],
-  "stars": 1331,
+  "stars": 1341,
   "forks": 98,
   "open_issues": 36,
   "watchers": 3,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "",
-  "summary": "A visual, non-linear conversation workspace plugin for DeepSeek Harness ; A canvas-based session explorer and branching workspace for DeepSeek Harness.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "",
-  "summary": "Makra is a memory layer between the web and your AI agents. It serves real-time structured data from the open web at the cost of a vector search.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

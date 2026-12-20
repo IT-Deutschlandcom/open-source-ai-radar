@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "AGPL-3.0",
   "topics": [],
-  "stars": 1002,
+  "stars": 1003,
   "forks": 153,
   "open_issues": 14,
   "watchers": 4,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "A production-oriented AI workflow runtime for building, validating, recovering, and shipping complex AI workflows as dependable services. 面向生产的 AI 工作流运行时：快速开发、验证和恢复复杂 AI 工作流，并将其稳定交付为服务。",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

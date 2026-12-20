@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "code completion",
-  "summary": "分镜助手 - 基于节点画布的 AI 分镜工作台，一站式完成图片生成、编辑与分镜流程",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "RAG",
-  "sub_category": "rag framework",
-  "summary": "中国制造业行业知识库：31 个大类、51 个行业库，术语、参数、工艺成本、标准认证、报价、外贸、AI 落地场景，条条带出处｜China manufacturing industry knowledge base by Wen Xu (徐汶)",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

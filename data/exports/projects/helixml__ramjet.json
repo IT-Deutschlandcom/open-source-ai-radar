@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "Local inference stack (DeepSeek-V4-flash, DeepSeek-V4.1-Flash:, qwen3.8-27b, GLM 5.3, qwen3.8-next, )",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

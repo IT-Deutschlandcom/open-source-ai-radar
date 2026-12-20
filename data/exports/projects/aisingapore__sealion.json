@@ -5,7 +5,7 @@
   "language": "Jupyter Notebook",
   "license": null,
   "topics": [],
-  "stars": 427,
+  "stars": 428,
   "forks": 34,
   "open_issues": 3,
   "watchers": 26,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "South-East Asia Large Language Models",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

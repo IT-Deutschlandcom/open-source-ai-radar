@@ -5,8 +5,8 @@
   "language": null,
   "license": "MIT",
   "topics": [],
-  "stars": 1257,
-  "forks": 3901,
+  "stars": 1258,
+  "forks": 3949,
   "open_issues": 37,
   "watchers": 10,
   "created_at": "2025-04-06T07:33:18Z",
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "server",
-  "summary": "Remote MCP Servers",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

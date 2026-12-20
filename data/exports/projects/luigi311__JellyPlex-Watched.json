@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "GPL-3.0",
   "topics": [],
-  "stars": 1068,
+  "stars": 1067,
   "forks": 45,
   "open_issues": 29,
   "watchers": 4,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "Sync watched status between jellyfin, plex and emby locally",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

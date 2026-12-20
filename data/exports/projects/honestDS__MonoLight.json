@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "",
-  "summary": "MonoLight is a General Autonomous Agent runtime with IM interaction as its primary interaction modality, focusing on safe execution and human-machine collaboration.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

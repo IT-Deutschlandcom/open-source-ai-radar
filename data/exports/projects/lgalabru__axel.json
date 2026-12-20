@@ -5,7 +5,7 @@
   "language": "Rust",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 377,
+  "stars": 378,
   "forks": 25,
   "open_issues": 7,
   "watchers": 0,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "task agent",
-  "summary": "Agent orchestration, designed for Rex.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

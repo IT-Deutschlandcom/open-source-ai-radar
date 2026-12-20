@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "",
-  "summary": "Eternal memory, alive and lightning fast, for AI coding agents. One Rust binary, one SQLite file, automatic recall. Stable since 1.0.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

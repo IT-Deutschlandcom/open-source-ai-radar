@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Infrastructure",
-  "sub_category": "model serving",
-  "summary": "GPU worker client for the Talos network. Pairs with your Talos account, serves open-model inference jobs over a WebSocket, and reports uptime for payouts.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

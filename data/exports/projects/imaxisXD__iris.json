@@ -5,8 +5,8 @@
   "language": "Rust",
   "license": "MIT",
   "topics": [],
-  "stars": 75,
-  "forks": 3,
+  "stars": 85,
+  "forks": 5,
   "open_issues": 2,
   "watchers": 0,
   "created_at": "2026-11-07T08:14:40Z",
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "Iris grammar app — free, 100% offline local-AI grammar checker & tone rewriter for Mac (MLX) and Windows (GGUF). No cloud, no account.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

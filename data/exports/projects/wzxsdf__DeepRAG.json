@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "MIT",
   "topics": [],
-  "stars": 109,
+  "stars": 110,
   "forks": 4,
   "open_issues": 2,
   "watchers": 0,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "RAG",
-  "sub_category": "rag framework",
-  "summary": "基于 LangGraph 的 Agentic RAG 智能问答系统: CRAG 纠正式检索 + 混合召回RRF + Cross-Encoder重排 + 多租户JWT + 断点续跑消融评测 | Agentic RAG (CRAG) framework with hybrid search, rerank & eval harness",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

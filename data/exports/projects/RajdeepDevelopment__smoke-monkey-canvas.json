@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "client",
-  "summary": "Local-first visual multi-agent AI swarm canvas & MCP client in TypeScript with SQLite persistence, cron scheduling, and native desktop apps",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

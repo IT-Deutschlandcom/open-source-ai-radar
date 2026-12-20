@@ -5,7 +5,7 @@
   "language": null,
   "license": null,
   "topics": [],
-  "stars": 108,
+  "stars": 109,
   "forks": 88,
   "open_issues": 3,
   "watchers": 10,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "",
-  "summary": "Discussions and README for Model Context Protocol",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

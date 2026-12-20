@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "license": "AGPL-3.0",
   "topics": [],
-  "stars": 1137,
+  "stars": 1138,
   "forks": 111,
   "open_issues": 17,
   "watchers": 5,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "NativeMind: Your fully private, open-source, on-device AI assistant",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

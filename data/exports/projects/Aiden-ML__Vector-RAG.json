@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
-  "stars": 23,
+  "stars": 25,
   "forks": 1,
   "open_issues": 0,
   "watchers": 2,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "RAG",
-  "sub_category": "vector database",
-  "summary": "企业知识库与数据工作台，提供数据中台、运行轨迹和回归评测",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

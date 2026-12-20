@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "NOASSERTION",
   "topics": [],
-  "stars": 1867,
+  "stars": 1868,
   "forks": 207,
   "open_issues": 66,
   "watchers": 20,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "Model compression toolkit engineered for enhanced usability, comprehensiveness, and efficiency.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "CC-BY-SA-4.0",
   "topics": [],
-  "stars": 1775,
+  "stars": 1780,
   "forks": 124,
   "open_issues": 47,
   "watchers": 12,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "",
-  "summary": "🏆 Ranked list of 187 AI agent harnesses, plus templates, playbooks, MCP, and learning resources. Rescored weekly.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "Run DeepSeek R1 AI Locally on Your Android Device! Experience DeepSeek R1, a cutting-edge AI model, on Android—no internet needed! Install and run it using Termux and Arch Linux.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

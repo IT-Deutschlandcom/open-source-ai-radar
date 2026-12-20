@@ -5,10 +5,10 @@
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 4068,
-  "forks": 624,
+  "stars": 4083,
+  "forks": 628,
   "open_issues": 1,
-  "watchers": 404,
+  "watchers": 407,
   "created_at": "2025-08-09T09:56:55Z",
   "pushed_at": "2026-12-02T10:57:52Z",
   "owner_login": "",
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Evaluation & Benchmarks",
-  "sub_category": "benchmark",
-  "summary": "[NeurIPS 2026] DataFlex: A Unified Benchmark and Evaluation Platform for Data-Centric Training of Large Language Models",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

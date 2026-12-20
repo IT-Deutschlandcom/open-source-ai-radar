@@ -5,8 +5,8 @@
   "language": "Go",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 5828,
-  "forks": 809,
+  "stars": 5829,
+  "forks": 808,
   "open_issues": 46,
   "watchers": 33,
   "created_at": "2025-06-24T00:26:28Z",
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "",
-  "summary": "Next-generation AI Agent Optimization Platform: Cozeloop addresses challenges in AI agent development by providing full-lifecycle management capabilities from development, debugging, and evaluation to monitoring.  ",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

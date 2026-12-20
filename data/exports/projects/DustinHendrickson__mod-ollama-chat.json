@@ -5,7 +5,7 @@
   "language": "C++",
   "license": "AGPL-3.0",
   "topics": [],
-  "stars": 140,
+  "stars": 141,
   "forks": 109,
   "open_issues": 1,
   "watchers": 7,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "serving",
-  "summary": " mod-ollama-chat is an AzerothCore module that enhances the Player Bots module by integrating external language model (LLM) support via the Ollama API.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

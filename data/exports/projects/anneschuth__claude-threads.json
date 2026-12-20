@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "code review",
-  "summary": "Think of it as screen-sharing for AI pair programming, but everyone can type.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

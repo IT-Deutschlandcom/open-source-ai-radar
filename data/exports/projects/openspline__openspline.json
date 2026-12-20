@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "Give a face to your voice AI in 5 lines of code. Generate realtime avatar video connected to your voice AI locally",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

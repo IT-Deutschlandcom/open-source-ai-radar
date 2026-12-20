@@ -5,10 +5,10 @@
   "language": "Python",
   "license": "GPL-3.0",
   "topics": [],
-  "stars": 852,
+  "stars": 854,
   "forks": 140,
   "open_issues": 22,
-  "watchers": 11,
+  "watchers": 12,
   "created_at": "2026-09-12T15:55:04Z",
   "pushed_at": "2026-12-17T08:28:46Z",
   "owner_login": "",
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "短剧工作台 | 无限时长视频的 MiniMax H3 工作流 | ComfyUI 本地短剧与长视频生成插件",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

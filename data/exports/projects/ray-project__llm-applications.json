@@ -5,7 +5,7 @@
   "language": "Jupyter Notebook",
   "license": "CC-BY-4.0",
   "topics": [],
-  "stars": 1871,
+  "stars": 1872,
   "forks": 258,
   "open_issues": 10,
   "watchers": 16,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "RAG",
-  "sub_category": "rag framework",
-  "summary": "A comprehensive guide to building RAG-based LLM applications for production.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

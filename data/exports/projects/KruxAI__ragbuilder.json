@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "RAG",
-  "sub_category": "rag framework",
-  "summary": "A toolkit to create optimal Production-readyRetrieval Augmented Generation(RAG) setup for your data",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

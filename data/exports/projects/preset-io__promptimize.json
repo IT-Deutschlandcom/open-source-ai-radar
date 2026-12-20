@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "inference engine",
-  "summary": "Promptimize is a prompt engineering evaluation and testing toolkit.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

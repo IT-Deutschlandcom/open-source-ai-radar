@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "task agent",
-  "summary": "轻量自包含的开源 AI Agent 教学项目：agent loop / MCP 工具 / Agent Skills / 定时任务 / 多 Agent 管理，代码可一晚读完。Lightweight self-contained AI agent for learning agent engineering: agent loop, MCP tools, Agent Skills, scheduled tasks, multi-agent management.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

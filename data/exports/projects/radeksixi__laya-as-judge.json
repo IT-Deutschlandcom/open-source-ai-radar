@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Infrastructure",
-  "sub_category": "gpu management",
-  "summary": "Zero-output-token Decision, Judge, 6.7 ms Drop-In & ActionGate API (v1.2.0 on PyPI, Apache-2.0) — closed Attack→Guard→Prove loop with sixi-scanner, FastMCP/LangGraph middleware, 100% local $0 GPU",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

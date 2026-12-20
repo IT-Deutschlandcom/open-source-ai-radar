@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "MVP of an idea using multiple local LLM models to simulate and play D&D",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

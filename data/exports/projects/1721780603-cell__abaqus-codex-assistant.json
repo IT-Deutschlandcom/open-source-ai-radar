@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "",
-  "summary": "非官方社区项目：面向初学者的 Codex 辅助 Abaqus 建模、运行、结果提取与中文报告工具",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

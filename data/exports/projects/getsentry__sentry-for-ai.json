@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
-  "stars": 290,
+  "stars": 291,
   "forks": 42,
   "open_issues": 25,
   "watchers": 0,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "",
-  "summary": "Teach your AI coding assistant how to use Sentry - setup, debugging, alerts, and more",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

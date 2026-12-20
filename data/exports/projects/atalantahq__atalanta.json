@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "",
-  "summary": "Mobile, web and API tests in YAML. One Rust binary runs suites on Android emulators, iOS simulators and Chrome, with no JVM, Node or Appium. An AI agent can write the tests, and they replay in CI without calling a model.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

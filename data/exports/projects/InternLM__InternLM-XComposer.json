@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Multimodal AI",
-  "sub_category": "audio-language",
-  "summary": "InternLM-XComposer2.5-OmniLive: A Comprehensive Multimodal System for Long-term Streaming Video and Audio Interactions",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

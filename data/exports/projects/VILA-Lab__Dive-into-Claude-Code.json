@@ -5,7 +5,7 @@
   "language": null,
   "license": "NOASSERTION",
   "topics": [],
-  "stars": 2291,
+  "stars": 2292,
   "forks": 343,
   "open_issues": 0,
   "watchers": 27,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "",
-  "summary": "A Systematic Analysis and Discussion of Claude Code for Designing Today's and Future AI Agent Systems",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -5,7 +5,7 @@
   "language": "JavaScript",
   "license": "MIT",
   "topics": [],
-  "stars": 5261,
+  "stars": 5262,
   "forks": 807,
   "open_issues": 40,
   "watchers": 59,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "Emulate AWS λ and API Gateway locally when developing your Serverless project",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "Optimized Whisper models for streaming and on-device use",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

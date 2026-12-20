@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "AGPL-3.0",
   "topics": [],
-  "stars": 3541,
+  "stars": 3542,
   "forks": 165,
   "open_issues": 4,
   "watchers": 23,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "A unified interface for AI in your terminal.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "RAG",
-  "sub_category": "rag framework",
-  "summary": "Implementation of my RAG system that won all categories in Enterprise RAG Challenge 2",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

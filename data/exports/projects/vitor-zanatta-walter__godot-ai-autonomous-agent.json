@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "",
-  "summary": "Create your own autonomous agent to help with the development of Godot Engine games.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -5,7 +5,7 @@
   "language": "MATLAB",
   "license": "NOASSERTION",
   "topics": [],
-  "stars": 1472,
+  "stars": 1476,
   "forks": 167,
   "open_issues": 3,
   "watchers": 35,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "task agent",
-  "summary": "The MATLAB Agentic Toolkit brings proven MATLAB capabilities to AI agents, making engineering and scientific workflows agent-ready.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

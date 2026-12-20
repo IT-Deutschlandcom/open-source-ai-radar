@@ -5,7 +5,7 @@
   "language": "Python",
   "license": null,
   "topics": [],
-  "stars": 3133,
+  "stars": 3134,
   "forks": 479,
   "open_issues": 15,
   "watchers": 8,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "cli tool",
-  "summary": "A lightweight Python tool to clean AI refusal responses from Codex CLI session files",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

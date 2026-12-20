@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "RAG",
-  "sub_category": "rag framework",
-  "summary": " Chat with multiple PDFs locally",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

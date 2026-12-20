@@ -7,10 +7,10 @@
   "topics": [],
   "stars": 1395,
   "forks": 491,
-  "open_issues": 104,
+  "open_issues": 99,
   "watchers": 42,
   "created_at": "2018-10-26T14:02:29Z",
-  "pushed_at": "2026-12-18T18:08:03Z",
+  "pushed_at": "2026-12-20T02:10:29Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/open-edge-platform.png",
   "radar_score": 0,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Multimodal AI",
-  "sub_category": "vision-language",
-  "summary": "Build, train, optimize, and run computer vision models locally, from raw images to live inference. Open source, optimized for Intel® XPU (CUDA also supported).",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

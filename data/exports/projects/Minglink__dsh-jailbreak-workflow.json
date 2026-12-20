@@ -5,8 +5,8 @@
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [],
-  "stars": 2989,
-  "forks": 846,
+  "stars": 3010,
+  "forks": 848,
   "open_issues": 6,
   "watchers": 3,
   "created_at": "2026-11-01T04:50:41Z",
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "inference engine",
-  "summary": "Visual soft-workflow plugin for DeepSeek Harness (dsh-workflow-lite 0.11.0): canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

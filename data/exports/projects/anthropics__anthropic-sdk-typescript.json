@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 2224,
+  "stars": 2225,
   "forks": 465,
   "open_issues": 24,
   "watchers": 153,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "serving",
-  "summary": "Access to Anthropic's safety-first language model APIs in TypeScript",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

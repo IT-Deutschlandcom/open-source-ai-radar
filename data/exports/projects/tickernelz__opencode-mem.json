@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
-  "stars": 1952,
+  "stars": 1956,
   "forks": 216,
   "open_issues": 4,
   "watchers": 4,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "RAG",
-  "sub_category": "vector database",
-  "summary": "OpenCode plugin that gives coding agents persistent memory using local vector database",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

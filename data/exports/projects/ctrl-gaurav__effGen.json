@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "",
-  "summary": "[ICML 2026] effGen: Enabling Small Language Models as Capable Autonomous Agents",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

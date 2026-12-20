@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "",
-  "summary": "Langchain + Docker + Neo4j + Ollama",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

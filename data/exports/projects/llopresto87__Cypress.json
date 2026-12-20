@@ -5,7 +5,7 @@
   "language": "Rust",
   "license": "MIT",
   "topics": [],
-  "stars": 142,
+  "stars": 143,
   "forks": 8,
   "open_issues": 0,
   "watchers": 0,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "code review",
-  "summary": "CYPRESS (Contextual Yield Protocol for Routed Expert Seed Systems) — a project- and vendor-agnostic multi-agent seed for AI coding tools. Drop it into any repo to give agents a large number of  per-role expert team, named protocols, a progressive-discovery knowledge graph, and spec- and test-driven ",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

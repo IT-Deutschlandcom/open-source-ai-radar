@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "NOASSERTION",
   "topics": [],
-  "stars": 4696,
+  "stars": 4699,
   "forks": 330,
   "open_issues": 26,
   "watchers": 54,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "An open-source document parsing model with SOTA accuracy and speed, using an RSI loop during post-training.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

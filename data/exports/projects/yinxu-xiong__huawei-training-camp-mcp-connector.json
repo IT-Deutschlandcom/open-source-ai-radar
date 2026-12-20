@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "server",
-  "summary": "An MCP server built on top of Huawei Training Camp (HTC) APIs, enabling AI agents to access and analyze Huawei Health training data.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

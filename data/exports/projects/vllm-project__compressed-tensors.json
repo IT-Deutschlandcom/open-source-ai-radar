@@ -6,11 +6,11 @@
   "license": "Apache-2.0",
   "topics": [],
   "stars": 343,
-  "forks": 166,
+  "forks": 168,
   "open_issues": 20,
   "watchers": 9,
   "created_at": "2024-04-02T15:12:29Z",
-  "pushed_at": "2026-12-18T05:50:57Z",
+  "pushed_at": "2026-12-20T03:29:38Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/vllm-project.png",
   "radar_score": 0,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "quantization",
-  "summary": "A safetensors extension to efficiently store sparse quantized tensors on disk",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

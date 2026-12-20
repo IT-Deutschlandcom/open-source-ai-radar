@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "server",
-  "summary": "A Binary Ninja plugin containing an MCP server that enables seamless integration with your favorite LLM/MCP client.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

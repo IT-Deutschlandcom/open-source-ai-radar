@@ -5,10 +5,10 @@
   "language": "TypeScript",
   "license": "GPL-3.0",
   "topics": [],
-  "stars": 765,
-  "forks": 189,
+  "stars": 777,
+  "forks": 191,
   "open_issues": 4,
-  "watchers": 2,
+  "watchers": 3,
   "created_at": "2026-10-22T06:42:14Z",
   "pushed_at": "2026-12-19T16:21:33Z",
   "owner_login": "",
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "",
-  "summary": "更自由的探索未至之境.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

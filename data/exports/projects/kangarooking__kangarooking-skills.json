@@ -5,7 +5,7 @@
   "language": "Python",
   "license": null,
   "topics": [],
-  "stars": 797,
+  "stars": 798,
   "forks": 131,
   "open_issues": 2,
   "watchers": 5,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "",
-  "summary": "My custom AI Agent skills",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

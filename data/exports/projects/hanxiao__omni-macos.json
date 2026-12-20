@@ -5,7 +5,7 @@
   "language": "Swift",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 360,
+  "stars": 361,
   "forks": 31,
   "open_issues": 9,
   "watchers": 4,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "RAG",
-  "sub_category": "vector database",
-  "summary": "Native macOS semantic search over your local files - text, images, audio, video in one vector space, on-device on Apple silicon.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

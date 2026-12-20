@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "Locally sparse travel time tomography (LST) is a tomography algorithm which uses sparse modeling and dictionary learning to estimate 2D geophysical images based on wave travel times across sensor arrays. This repository is an implementation of the IEEE paper: M.J. Bianco and P. Gerstoft, \"Travel tim",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

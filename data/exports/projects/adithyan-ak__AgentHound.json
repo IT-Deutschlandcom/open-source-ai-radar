@@ -5,7 +5,7 @@
   "language": "Go",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 474,
+  "stars": 475,
   "forks": 88,
   "open_issues": 2,
   "watchers": 2,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "",
-  "summary": "Offensive security framework for AI agent infrastructure - recon, credential looting, model exfiltration, poisoning, and attack-path analysis across MCP, A2A, gateways, and AI services. BloodHound for the agentic stack.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

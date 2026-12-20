@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
-  "stars": 131,
+  "stars": 130,
   "forks": 0,
   "open_issues": 0,
   "watchers": 0,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "",
-  "summary": "CLI for TODO for AI — run an AI agent on your own machine from the terminal. Any model, your tools, your logins.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

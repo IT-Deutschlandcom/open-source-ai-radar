@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "RAG",
-  "sub_category": "rag framework",
-  "summary": "Azure AI Search + Azure OpenAI Accelerator to build Agents",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

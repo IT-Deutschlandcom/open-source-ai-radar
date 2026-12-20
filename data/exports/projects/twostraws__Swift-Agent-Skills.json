@@ -5,7 +5,7 @@
   "language": null,
   "license": "MIT",
   "topics": [],
-  "stars": 3155,
+  "stars": 3157,
   "forks": 121,
   "open_issues": 2,
   "watchers": 65,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "",
-  "summary": "A curated directory of open-source AI agent skills for Swift and Apple platform development.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

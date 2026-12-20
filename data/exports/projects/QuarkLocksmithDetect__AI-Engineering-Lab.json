@@ -5,7 +5,7 @@
   "language": null,
   "license": null,
   "topics": [],
-  "stars": 121,
+  "stars": 145,
   "forks": 3,
   "open_issues": 0,
   "watchers": 0,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "RAG",
-  "sub_category": "rag framework",
-  "summary": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

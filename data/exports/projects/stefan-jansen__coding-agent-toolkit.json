@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "code review",
-  "summary": "Cross-agent workflow toolkit (Claude Code + Codex) — align/plan/ship/handoff verbs with shared .workspace/ as the host-swap primitive",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

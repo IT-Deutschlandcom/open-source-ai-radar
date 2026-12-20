@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "cli tool",
-  "summary": "Turn your phone into the control center for an AI coding assistant CLI session (Claude or Codex) running on your computer.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -5,7 +5,7 @@
   "language": null,
   "license": "MIT",
   "topics": [],
-  "stars": 749,
+  "stars": 752,
   "forks": 66,
   "open_issues": 1,
   "watchers": 6,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "ide extension",
-  "summary": "Threat modeling for AI coding agents: point Claude Code, Codex or any agent at your repo and get an evidence-traced threat model. 36 architectures, 29 methods, MIT.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

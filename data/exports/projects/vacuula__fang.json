@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "Control your Neato vacuum locally with the fang of vacuula",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

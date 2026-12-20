@@ -5,7 +5,7 @@
   "language": "JavaScript",
   "license": "NOASSERTION",
   "topics": [],
-  "stars": 1117,
+  "stars": 1120,
   "forks": 87,
   "open_issues": 0,
   "watchers": 1,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "",
-  "summary": "澜姿：从姿势线稿和衣装集给社区鲸鱼娘大肥鱼模特出图，调整姿势加变装，也可装进 DeepSeek Harness。Lanpose generates images of the community whale-girl Dafeiyu from pose sketches and costumes, and installs into DeepSeek Harness.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

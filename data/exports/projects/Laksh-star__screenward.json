@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "client",
-  "summary": "Movie and TV discovery, watch planning, and streaming availability—for browsers and MCP clients.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

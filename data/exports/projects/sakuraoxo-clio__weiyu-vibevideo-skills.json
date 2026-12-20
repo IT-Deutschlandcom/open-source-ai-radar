@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [],
-  "stars": 579,
+  "stars": 588,
   "forks": 82,
   "open_issues": 0,
   "watchers": 3,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "cli tool",
-  "summary": "喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -5,7 +5,7 @@
   "language": "Rust",
   "license": "MIT",
   "topics": [],
-  "stars": 334,
+  "stars": 335,
   "forks": 19,
   "open_issues": 3,
   "watchers": 1,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "",
-  "summary": "Native agent knowledge base for Claude Code, Codex, OpenCode, Pi and 40+ agents",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -5,7 +5,7 @@
   "language": "Astro",
   "license": "MIT",
   "topics": [],
-  "stars": 931,
+  "stars": 929,
   "forks": 323,
   "open_issues": 47,
   "watchers": 40,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "code completion",
-  "summary": "Examples of prompts for Microsoft Copilot",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

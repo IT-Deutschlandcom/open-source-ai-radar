@@ -5,8 +5,8 @@
   "language": "Rust",
   "license": "MIT",
   "topics": [],
-  "stars": 1250,
-  "forks": 89,
+  "stars": 1252,
+  "forks": 90,
   "open_issues": 5,
   "watchers": 2,
   "created_at": "2026-08-18T10:48:39Z",
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "cli tool",
-  "summary": "Watch a Claude Code or Codex session as a live flow graph, in your terminal or your browser.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

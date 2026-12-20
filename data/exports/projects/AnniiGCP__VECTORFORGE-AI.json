@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "RAG",
-  "sub_category": "vector database",
-  "summary": "A custom-built Java vector database and local Retrieval-Augmented Generation (RAG) engine built from first principles with interactive vector visualization and algorithmic benchmarking.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

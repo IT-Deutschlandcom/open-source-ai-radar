@@ -5,8 +5,8 @@
   "language": "Emacs Lisp",
   "license": "GPL-3.0",
   "topics": [],
-  "stars": 3580,
-  "forks": 464,
+  "stars": 3582,
+  "forks": 463,
   "open_issues": 137,
   "watchers": 42,
   "created_at": "2023-03-06T00:25:52Z",
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "",
-  "summary": "A simple, extensible LLM client for Emacs",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "GPL-3.0",
   "topics": [],
-  "stars": 100,
+  "stars": 101,
   "forks": 18,
   "open_issues": 0,
   "watchers": 0,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "【LLMs千面郎君】AIGC 求职面试指南项目涵盖了 **📚 AIGC 求职面经**、**提示词工程**、**大模型面试题专题**、**计算机视觉与感知算法专题**、**深度学习基础与框架专题**、**手撕项目代码专题**、**优异开源资源推荐专题** 等 AIGC 求职你所需要知道的一切~",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

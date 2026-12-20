@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "Free OpenAI-compatible LLM API gateway: 15 free providers, 103 models, ~1B tokens/month. One key, automatic fallback, self-hosted.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -5,7 +5,7 @@
   "language": "Shell",
   "license": "MIT",
   "topics": [],
-  "stars": 344,
+  "stars": 345,
   "forks": 47,
   "open_issues": 20,
   "watchers": 6,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "",
-  "summary": "OpenCode AI coding assistant for Android/Termux - cross-compiled Bun + WebKit/JSC for aarch64",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

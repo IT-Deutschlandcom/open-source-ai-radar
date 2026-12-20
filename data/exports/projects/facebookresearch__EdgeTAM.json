@@ -5,7 +5,7 @@
   "language": "Jupyter Notebook",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 1034,
+  "stars": 1035,
   "forks": 90,
   "open_issues": 22,
   "watchers": 10,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "[CVPR 2025] Official PyTorch implementation of \"EdgeTAM: On-Device Track Anything Model\"",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

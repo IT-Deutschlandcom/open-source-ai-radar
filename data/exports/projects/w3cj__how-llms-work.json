@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "license": null,
   "topics": [],
-  "stars": 753,
+  "stars": 754,
   "forks": 253,
   "open_issues": 1,
   "watchers": 10,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "fine-tuning",
-  "summary": "An interactive app that walks through every stage of the LLM pipeline, from pattern matching to training a transformer from scratch, with working code you can run locally.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

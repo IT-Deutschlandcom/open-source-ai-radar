@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "license": "MIT",
   "topics": [],
-  "stars": 3014,
+  "stars": 3015,
   "forks": 250,
   "open_issues": 0,
   "watchers": 8,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "MCP",
-  "sub_category": "server",
-  "summary": "A Model Context Protocol server for converting almost anything to Markdown",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

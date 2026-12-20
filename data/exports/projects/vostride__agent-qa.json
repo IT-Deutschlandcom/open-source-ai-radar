@@ -5,7 +5,7 @@
   "language": "TypeScript",
   "license": "NOASSERTION",
   "topics": [],
-  "stars": 842,
+  "stars": 843,
   "forks": 28,
   "open_issues": 6,
   "watchers": 4,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "Open-source self-improving QA agent for software teams. A test harness with memory. Write tests in natural language for web and mobile. agent-qa learns from every run, adapts to UI changes, and catches regressions before you ship.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

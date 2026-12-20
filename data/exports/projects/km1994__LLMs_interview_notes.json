@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "",
-  "summary": "该仓库主要记录 大模型（LLMs） 算法工程师相关的面试题",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

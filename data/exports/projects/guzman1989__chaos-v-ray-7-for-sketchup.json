@@ -5,7 +5,7 @@
   "language": "Rust",
   "license": "NOASSERTION",
   "topics": [],
-  "stars": 362,
+  "stars": 392,
   "forks": 0,
   "open_issues": 0,
   "watchers": 0,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Infrastructure",
-  "sub_category": "gpu management",
-  "summary": "Chaos V Ray 7 is a rendering plugin for SketchUp on Windows. Includes GPU and CPU render modes, material library presets, and denoiser post-processing.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

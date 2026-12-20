@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 142,
+  "stars": 143,
   "forks": 16,
   "open_issues": 0,
   "watchers": 1,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "fine-tuning",
-  "summary": "Train LLMs with RLVR cheaply: 7B RL on one RTX 5090, 27B on four.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

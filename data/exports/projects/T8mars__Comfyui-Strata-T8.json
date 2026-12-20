@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "ComfyUI nodes for Strata: text, structured prompts, vision and managed local inference with GPU handoff. Publisher: t8star.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

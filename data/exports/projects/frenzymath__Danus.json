@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 520,
+  "stars": 522,
   "forks": 77,
   "open_issues": 0,
   "watchers": 3,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "Orchestrating Mathematical Reasoning Agents with Fact-Graph Memory",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

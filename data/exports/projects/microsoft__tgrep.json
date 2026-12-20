@@ -5,7 +5,7 @@
   "language": "Rust",
   "license": "MIT",
   "topics": [],
-  "stars": 3567,
+  "stars": 3566,
   "forks": 147,
   "open_issues": 1,
   "watchers": 16,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "Trigram-indexed grep with a client/server architecture for fast regex search in large codebases locally",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

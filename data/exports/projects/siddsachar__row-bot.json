@@ -10,7 +10,7 @@
   "open_issues": 22,
   "watchers": 10,
   "created_at": "2026-03-06T19:50:36Z",
-  "pushed_at": "2026-12-19T18:03:02Z",
+  "pushed_at": "2026-12-20T13:50:53Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/siddsachar.png",
   "radar_score": 0,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "local runner",
-  "summary": "Row-Bot - Personal AI Sovereignty. A local-first AI assistant with integrated tools, a personal knowledge graph, voice, vision, shell, browser automation, scheduled tasks, health tracking, and messaging channels. Run locally via Ollama or add opt-in cloud models. Your data stays on your machine.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

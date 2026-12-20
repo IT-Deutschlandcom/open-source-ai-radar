@@ -5,7 +5,7 @@
   "language": "C",
   "license": "MIT",
   "topics": [],
-  "stars": 2086,
+  "stars": 2085,
   "forks": 189,
   "open_issues": 45,
   "watchers": 26,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
-  "sub_category": "",
-  "summary": "llama and other  large language models on iOS and MacOS offline using GGML library.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

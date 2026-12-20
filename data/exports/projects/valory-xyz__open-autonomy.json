@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Agents",
-  "sub_category": "",
-  "summary": "A framework for the creation of autonomous agent services.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

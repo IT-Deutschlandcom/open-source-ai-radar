@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "serving",
-  "summary": "Developer APIs to Accelerate LLM Projects",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

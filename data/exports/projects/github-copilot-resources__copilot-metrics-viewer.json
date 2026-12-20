@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "AI Coding Tools",
-  "sub_category": "ide extension",
-  "summary": "Tool to visualize the Copilot metrics provided via the Copilot Business Metrics API ",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

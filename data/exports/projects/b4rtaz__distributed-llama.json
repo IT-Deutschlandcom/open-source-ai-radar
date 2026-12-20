@@ -5,7 +5,7 @@
   "language": "C++",
   "license": "MIT",
   "topics": [],
-  "stars": 3160,
+  "stars": 3161,
   "forks": 270,
   "open_issues": 39,
   "watchers": 51,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "LLM Frameworks",
-  "sub_category": "inference engine",
-  "summary": "Distributed LLM inference. Connect home devices into a powerful cluster to accelerate LLM inference. More devices means faster inference.",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }

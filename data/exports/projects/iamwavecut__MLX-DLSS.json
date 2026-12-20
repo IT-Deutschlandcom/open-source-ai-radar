@@ -5,7 +5,7 @@
   "language": "Swift",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 160,
+  "stars": 162,
   "forks": 20,
   "open_issues": 3,
   "watchers": 2,
@@ -18,9 +18,5 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "",
-  "summary": "NVIDIA DLSS 5 neural rendering and DLSS frame generation on Apple Silicon (MLX/Metal, Core ML) and PyTorch; weights extracted from your own DLSS libraries",
-  "maturity": "Unknown",
   "snapshot_count": 0
 }
