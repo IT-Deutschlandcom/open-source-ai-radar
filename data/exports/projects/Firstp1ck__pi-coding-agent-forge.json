@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "ide extension",
+  "summary": "Extensions, skills and packages for the Pi coding agent, including a Web UI, agent memory, web search, code review, automation and themes. Selected packages support Oh My Pi (OMP). Use portable skills in Codex, Claude Code and Antigravity via @firstpick/agent-skills.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

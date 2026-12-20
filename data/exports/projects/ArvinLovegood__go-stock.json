@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "",
+  "summary": "🦄 基于大语言模型的桌面智能分析工作台：A股/港股/美股/ETF/合约行情与专业 K 线分析，AI 智能体深度研究、每日复盘与盘前策略、15 路买卖点信号监控与预警推送、提示词回测，本地 REST + MCP 接入，数据全部保留在本地。支持 DeepSeek、Gemini、GLM、Kimi、Ollama 等主流模型与平台。",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

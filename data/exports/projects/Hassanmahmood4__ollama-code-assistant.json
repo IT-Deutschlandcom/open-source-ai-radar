@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "code review",
+  "summary": "A privacy-focused AI Code Assistant that uses locally hosted LLMs via Ollama to explain, debug, refactor, and document code. Built with Gradio for a clean web interface, ensuring fast, secure, and fully offline code assistance.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "RAG",
+  "sub_category": "rag framework",
+  "summary": "可溯源、带时效判断的企业知识库问答：每条结论标明出自哪份文档的哪个版本、哪一处，以及在目标时间是否有效（Traceable, version- and time-aware enterprise RAG）",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

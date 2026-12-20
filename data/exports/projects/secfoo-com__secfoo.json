@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "code completion",
+  "summary": "The open-source cybersecurity digital worker: an AI security engineer for developers, citizen developers and security teams. Design review, threat modeling, SAST, SCA and secret scanning through Claude Code, Copilot, Codex, Cursor, Gemini or your own LLM key. Catches flaws at design time; learns fro",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

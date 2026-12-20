@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "RAG",
+  "sub_category": "rag framework",
+  "summary": "自托管 AI Agent 平台：拖拽式工作流 + 知识库 RAG + 27 个内置技能，默认 SQLite 单机可跑，一条 docker compose 私有化部署。Self-hosted, OpenAI-compatible.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "code review",
+  "summary": "Native, local-only agentic development environment (ADE) for Claude Code, Codex, OpenCode, pi and Grok on macOS (Windows beta). A software factory takes a request through spec, build, agent review and in-app verification to a draft PR. Parallel Git worktrees, embedded Zed editor, no telemetry. Rust ",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

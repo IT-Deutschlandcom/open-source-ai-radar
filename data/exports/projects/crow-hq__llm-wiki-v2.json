@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "server",
+  "summary": "An LLM wiki for your documents and your agents' memory, as linked Markdown notes you can open and edit. A small classifier decides where each thing is filed and what it merges into; the LLM only writes. Filing takes 63% fewer LLM tokens than letting the LLM decide. Answers cite the notes. MCP server",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

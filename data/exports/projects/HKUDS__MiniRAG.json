@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "RAG",
+  "sub_category": "rag framework",
+  "summary": "[ACL2026] \"MiniRAG: Making RAG Simpler with Small and Open-Sourced Language Models\"",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

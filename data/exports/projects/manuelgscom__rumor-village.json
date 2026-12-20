@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "A rumor simulation game with an AI trained for it: 100 villagers driven by a fine-tuned local LLM, in real time on one consumer GPU (llama.cpp, CUDA or Vulkan). Offline, no accounts. Linux and Windows.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

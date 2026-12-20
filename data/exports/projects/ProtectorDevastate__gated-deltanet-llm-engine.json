@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "inference engine",
+  "summary": "Gated DeltaNet LLM Engine is a linear-attention sequence engine that updates a fixed recurrent state with delta-rule edits and decay gates to cut long-context compute and KV-cache cost. AI researchers and LLM engineers use it to scale long-context training and inference efficiently alongside full-at",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

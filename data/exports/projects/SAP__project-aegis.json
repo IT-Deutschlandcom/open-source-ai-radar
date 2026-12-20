@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Safety & Alignment",
+  "sub_category": "guardrails",
+  "summary": "Run pluggable guardrails that block, flag, or redact unsafe content and sensitive data in your AI workflow.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

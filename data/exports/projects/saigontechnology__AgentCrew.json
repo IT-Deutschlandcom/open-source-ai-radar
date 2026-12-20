@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "",
+  "summary": "Chat application with multi-agents system supports multi-models and MCP",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

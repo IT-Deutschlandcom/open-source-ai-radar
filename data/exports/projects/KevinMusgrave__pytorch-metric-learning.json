@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "RAG",
+  "sub_category": "vector database",
+  "summary": "Train and evaluate embeddings for similarity search with PyTorch. Includes contrastive losses, hard example mining, samplers, and retrieval metrics.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

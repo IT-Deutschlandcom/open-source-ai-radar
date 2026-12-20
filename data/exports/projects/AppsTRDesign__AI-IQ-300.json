@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "server",
+  "summary": "🚀 Give your AI assistant a team. Orchestrate local models, cloud LLMs and coding agents through one MCP server. Parallel execution, model reviews, live quotas and performance tracking. Open source. Local-first.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

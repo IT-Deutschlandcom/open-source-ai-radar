@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "RAG",
+  "sub_category": "rag framework",
+  "summary": "Everything you need to know to build your own RAG application",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

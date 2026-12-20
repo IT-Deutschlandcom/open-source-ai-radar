@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Agents",
+  "sub_category": "task agent",
+  "summary": "Open-source AI agent harness: Mainplane lets you orchestrate bots with your own subscriptions, run them on your own machines, and access them on your desktop and mobile devices.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

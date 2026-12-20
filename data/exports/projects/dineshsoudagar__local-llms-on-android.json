@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Generative AI",
+  "sub_category": "image",
+  "summary": "Run local LLMs (Gemma 4, Qwen, Llama) on Android: offline private chat, photo and PDF Q&A, offline translator, on-device image generation. LiteRT, ONNX Runtime, GGUF.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "tool",
+  "summary": "Self-hosted platform for persistent AI agents — memory, tools, schedules and messengers built as one system. Laravel, Docker, MCP, any LLM.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

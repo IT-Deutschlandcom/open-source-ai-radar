@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "On-device subtitle generation that connects directly to DaVinci Resolve, Premiere, and After Effects.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

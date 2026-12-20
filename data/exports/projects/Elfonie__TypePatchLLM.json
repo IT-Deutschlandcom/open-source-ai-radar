@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "",
+  "summary": "Recover C and C++ types locally in Ghidra. Query saved structs from your coding agent over MCP. No API key needed for type recovery.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

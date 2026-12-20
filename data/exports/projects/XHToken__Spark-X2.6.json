@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "Spark-x2.6 open model series. Pushing the Limits of Agentic Capabilities in On-Device Models",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

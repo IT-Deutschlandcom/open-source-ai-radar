@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "ide extension",
+  "summary": "ChatGPT Pro 国内开通、充值与续费指南，涵盖 Pro100（10x，原5x）与 Pro200（20x）。Pro100 的 Work／Codex 套餐内用量翻倍、售价不变；支持本人账号代充、支付宝付款及自助或人工办理，提供30天订阅保障。含中文、English、Русский。Codex 中文指南涵盖 GPT-6.2 Astra／Sol 选型、套餐用量与 API 计费。",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

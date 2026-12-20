@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Agents",
+  "sub_category": "coding agent",
+  "summary": "Proof-Carrying Messages: a protocol for AI agents whose claims carry evidence the receiver checks offline",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

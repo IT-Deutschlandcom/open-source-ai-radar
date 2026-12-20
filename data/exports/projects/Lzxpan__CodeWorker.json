@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "",
+  "summary": "離線 Windows 本地 LLM 程式碼助理，支援 Gemma4、Qwen 3.5 影音、圖文分析，可分析整個專案或釘選檔案針對單檔分析，隱私優先的本機專案補助LLM。",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

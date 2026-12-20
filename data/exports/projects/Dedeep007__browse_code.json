@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "",
+  "summary": "No API keys required. Transform the native ChatGPT, Claude, and Gemini web interfaces into fully autonomous local coding agents.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

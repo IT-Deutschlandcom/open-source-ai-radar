@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Agents",
+  "sub_category": "task agent",
+  "summary": "Lightweight, zero-broker hybrid retrieval engine for RAG. Combines vector search, local Personalized PageRank (PPR) over Atomic Entity Graphs (AEG), and Reciprocal Rank Fusion (RRF). Features SLA-driven cost-aware routing and strict SQLite WAL persistence. Built for extreme low-latency and AI agent ",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

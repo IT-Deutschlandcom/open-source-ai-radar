@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "艾景特工作（又称艾景特办公）Aijentra Work · 原 OpenWorkBuddy｜本地 AI 办公智能体，交付可编辑的 PPT、Word、Excel，支持企业私有化部署与商业授权 · Self-hosted AI office agent",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

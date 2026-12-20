@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "Fast local LLM engine for consumer GPUs. Runs Qwen3.8-Flash-Next (125B MoE) and Inkling 2 Mini up to 1M context on one or two cards, with OpenAI and Anthropic APIs. Day-one Qwen4 support in the works. NVIDIA builds included, AMD (HIP) experimental. A tuned, benchmarked fork of Strata.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

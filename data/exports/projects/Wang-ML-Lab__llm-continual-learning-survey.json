@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "",
+  "summary": "[CSUR 2025] Continual Learning of Large Language Models: A Comprehensive Survey",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

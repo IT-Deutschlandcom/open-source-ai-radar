@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "ide extension",
+  "summary": "An opinionated software factory for coding agents. Fix the invariants, set the constraints, ask for one change and inspect the evidence before you publish.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

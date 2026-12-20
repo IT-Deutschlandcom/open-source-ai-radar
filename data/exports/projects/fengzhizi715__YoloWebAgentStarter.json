@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "Local-first YOLO workbench for annotation, training, evaluation, and AI assistance.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

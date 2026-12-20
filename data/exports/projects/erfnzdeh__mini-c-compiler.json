@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "code review",
+  "summary": "A compiler for a small C-like language, written from scratch in Python: table-driven DFA scanner, transition-diagram predictive parser generated from a plain-text grammar with FIRST/FOLLOW sets, semantic analysis and three-address code generation onto a 12-instruction stack VM.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

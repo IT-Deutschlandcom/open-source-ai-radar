@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Evaluation & Benchmarks",
+  "sub_category": "benchmark",
+  "summary": "[NeurIPS 2026] DataFlex: A Unified Benchmark and Evaluation Platform for Data-Centric Training of Large Language Models",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "",
+  "summary": "Build your go-to-market engine with coding agents instead of a $2K/mo tool stack. 21 chapters, nine forkable starters, four installable skills, GTM-OS skeleton, and Python scripts. Includes the Clearbox Reddit buyer-signal engine: find buyers without getting banned.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

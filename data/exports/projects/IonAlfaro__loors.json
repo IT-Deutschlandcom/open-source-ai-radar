@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "Local-first platform for AI agents and repeatable workflows: desktop studio, CLI and self-hosted web panel (Tauri + Rust + llama.cpp). Alpha.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

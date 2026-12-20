@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "",
+  "summary": "Independent, open-source engine of Agent Commerce Ratings: scores an online store's readiness for AI shopping agents (UCP, MCP, A2A, llms.txt, product data, AI user agents) with one public grid for every platform.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "server",
+  "summary": "A curated directory of Model Context Protocol (MCP) servers, plus runnable reference implementations in Python.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

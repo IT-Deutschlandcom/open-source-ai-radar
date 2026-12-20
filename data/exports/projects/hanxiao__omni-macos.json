@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "RAG",
+  "sub_category": "vector database",
+  "summary": "Native macOS semantic search over your local files - text, images, audio, video in one vector space, on-device on Apple silicon.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

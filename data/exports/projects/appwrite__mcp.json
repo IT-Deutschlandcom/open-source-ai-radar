@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "server",
+  "summary": "Appwrite’s MCP server. Operating your backend has never been easier.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

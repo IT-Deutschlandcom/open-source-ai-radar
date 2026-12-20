@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when the site changes.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

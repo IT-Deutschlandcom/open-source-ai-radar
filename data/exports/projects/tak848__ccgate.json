@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "",
+  "summary": "LLM-powered PermissionRequest hook for coding agents (e.g. Claude Code)",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "",
+  "summary": "真正更好用的 DeepSeek Harness 侧边栏——开箱即用的全能开发工作台，高度可自定义 ｜ A genuinely better sidebar for DeepSeek Harness — an out-of-the-box, deeply customizable dev workbench.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

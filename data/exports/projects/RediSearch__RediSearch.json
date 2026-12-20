@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "A query and indexing engine for Redis, providing secondary indexing, full-text search, vector similarity search and aggregations.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

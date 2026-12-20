@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "",
+  "summary": "LangChain for Go, the easiest way to write LLM-based programs in Go",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

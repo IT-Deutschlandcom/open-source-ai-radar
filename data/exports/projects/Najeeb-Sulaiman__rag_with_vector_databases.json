@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "RAG",
+  "sub_category": "vector database",
+  "summary": "Implementation of a Q&A Chatbot with RAG using the Data Engineering Community WhatsApp group messages.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

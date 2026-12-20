@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Agents",
+  "sub_category": "coding agent",
+  "summary": "Local-first, open-source AI agent desktop IDE. Autonomous subagents edit code, run terminal commands, and automate browsers natively on your machine with 100% privacy and zero cloud telemetry.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

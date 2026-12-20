@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "cli tool",
+  "summary": "Codex CLI + Skydive Android virtual screen + Dot/Muse cloud companion + self-compiling APK source (BYOK, no root). | 手机 Codex + 虚拟屏 + 云电脑 Dot/Muse + 内置可自编译源码。",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

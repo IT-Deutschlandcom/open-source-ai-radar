@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "See why your local LLM is slow: a top for Ollama, llama.cpp, vLLM, LM Studio, MLX and 12 more engines, with memory, paging, GPU and tokens/s",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "server",
+  "summary": "Agentic AI Security Audit Harness — Necessary Security Audit Skills, Tool Phase-Gated MCP Server, Multi-Language Taint SAST & Proof Oracle for Antigravity, Claude Code, Codex & Cursor.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

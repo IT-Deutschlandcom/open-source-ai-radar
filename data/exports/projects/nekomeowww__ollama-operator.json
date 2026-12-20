@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "",
+  "summary": "🚢 Yet another operator for running large language models on Kubernetes with ease. Powered by Ollama! 🐫",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

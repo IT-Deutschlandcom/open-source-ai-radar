@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Safety & Alignment",
+  "sub_category": "",
+  "summary": "One Rust binary for Linux and macOS. Controls iPhones and iPads over USB or Wi-Fi. No Xcode, no paid developer account, no jailbreak. From iOS 27 on, no Apple ID either.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

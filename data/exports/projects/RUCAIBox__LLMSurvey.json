@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "The official GitHub page for the survey paper \"A Survey of Large Language Models\".",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

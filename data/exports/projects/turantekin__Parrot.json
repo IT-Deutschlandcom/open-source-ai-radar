@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "Meeting recorder for your Mac with a live AI assistant. On-device transcription, answers from your own docs mid-call. Local-first and open source.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

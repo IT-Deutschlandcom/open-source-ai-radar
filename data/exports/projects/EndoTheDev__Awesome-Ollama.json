@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "",
+  "summary": "An opinionated list of awesome Ollama web and desktop uis, frameworks, libraries, software and resources.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

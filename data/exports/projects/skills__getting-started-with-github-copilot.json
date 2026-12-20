@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "code completion",
+  "summary": "Learn, build, debug, and ship faster than ever with your favorite AI pair programmer.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

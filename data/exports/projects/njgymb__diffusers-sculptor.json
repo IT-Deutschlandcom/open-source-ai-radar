@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Generative AI",
+  "sub_category": "image",
+  "summary": "Efficient Stable Diffusion Fine-Tuning Framework 2026: Lightweight Config-Driven Pipeline",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

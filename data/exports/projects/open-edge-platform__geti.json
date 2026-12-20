@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Multimodal AI",
+  "sub_category": "vision-language",
+  "summary": "Build, train, optimize, and run computer vision models locally, from raw images to live inference. Open source, optimized for Intel® XPU (CUDA also supported).",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

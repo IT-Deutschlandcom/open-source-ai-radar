@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Generative AI",
+  "sub_category": "image",
+  "summary": "Pure MLX port of LTX-2 (LTX-2.3 & LTX-2.5) for Apple Silicon — text/image/audio-to-video generation with audio, natively on Metal",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

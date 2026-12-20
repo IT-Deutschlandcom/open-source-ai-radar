@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "RAG",
+  "sub_category": "vector database",
+  "summary": "Vector database with logarithmic-time similarity search.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

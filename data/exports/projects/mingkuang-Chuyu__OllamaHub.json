@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "code completion",
+  "summary": "将多个AI模型挂载为一个虚拟的本地Ollama服务，方便Vistual Studio Copilot Chat接入。",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "cli tool",
+  "summary": "FastMCP server exposing Google Antigravity as an autonomous background coding worker for architect agents (Claude Code, Cursor, Cline, Roo Code)",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

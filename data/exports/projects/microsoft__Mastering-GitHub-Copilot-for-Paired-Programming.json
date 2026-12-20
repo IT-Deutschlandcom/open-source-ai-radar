@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "code completion",
+  "summary": "A multi-module course teaching everything you need to know about using GitHub Copilot as an AI Peer Programming resource.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

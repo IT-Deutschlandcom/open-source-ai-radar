@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "Local PDF RAG app built with Streamlit, ChromaDB, PyMuPDF4LLM/Docling, selectable chunking, and support for Ollama, OpenAI, Groq, OpenRouter, and SambaNova.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "The micro-agent framework that monitors anything for you. Running on local models. Open Source.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

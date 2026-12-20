@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "",
+  "summary": "The #1 benchmarked open-source AI memory at 99.1% LongMemEval recall. See mem ✓ in your footer, sit back and relax. Handles handoffs and decision reversals, with receipts. Works in Claude Code, Codex, Antigravity, pi and opencode. Runs on your machine, no account, no API key.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "The paper and implementation code of Locally Weighted Ensemble Clustering , IEEE TRANSACTIONS ON CYBERNETICS, VOL. 48, NO. 5, MAY 2018",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "integration",
+  "summary": "Connect AI to WeChat desktop: Windows GUI automation, local message reading, and a VPS bridge. ChatGPT Work / MCP Events edition.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

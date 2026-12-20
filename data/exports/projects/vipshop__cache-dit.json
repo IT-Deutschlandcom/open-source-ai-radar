@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "inference engine",
+  "summary": "A PyTorch-native inference engine with cache, parallelism, quantization and cpu offload for DiTs.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "📜 诗泉：支持语义搜索的高性能中国古诗词 API 服务",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

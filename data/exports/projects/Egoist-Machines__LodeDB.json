@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "RAG",
+  "sub_category": "vector database",
+  "summary": "World's fastest and most compact embedded vector database: exact by default, multimodal, local-first, and GPU-accelerated",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

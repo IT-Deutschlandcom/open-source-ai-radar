@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "server",
+  "summary": "MCP server exposing SSH control for Linux servers via Model Context Protocol.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

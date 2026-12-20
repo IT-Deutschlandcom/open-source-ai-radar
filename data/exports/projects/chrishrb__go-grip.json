@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "Preview Markdown files locally before committing them.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

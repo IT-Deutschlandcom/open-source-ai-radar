@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "RAG",
+  "sub_category": "rag framework",
+  "summary": "Example RAG project built using Langchain and Cloudflare's AI stack",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

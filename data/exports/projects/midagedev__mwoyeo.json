@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "Live, in-place screen translation for macOS — a lens that rewrites the text under it in your language, on-device.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

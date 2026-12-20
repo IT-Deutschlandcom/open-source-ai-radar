@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Infrastructure",
+  "sub_category": "model serving",
+  "summary": "Native C++/HIP and Rust inference engine for AMD Strix Halo (gfx1151). Serves Mistral 5 Nano (NemoChonk), Qwen4, Qwen3.8 Flash-Next, GLM-5.3, and DeepSeek-V4.1 over OpenAI and Anthropic APIs with exact speculative decoding and a unified dynamic GPU KV pool.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

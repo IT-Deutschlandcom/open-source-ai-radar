@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "RAG",
+  "sub_category": "vector database",
+  "summary": "dynavec — serverless hybrid vector database on DynamoDB + Amazon S3 Vectors.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Infrastructure",
+  "sub_category": "gpu management",
+  "summary": "Snapshot gets GPU pods ready in seconds instead of minutes — by restoring a fully initialized GPU worker instead of starting one from scratch. Kubernetes-native checkpoint & restore that runs alongside your existing stack.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

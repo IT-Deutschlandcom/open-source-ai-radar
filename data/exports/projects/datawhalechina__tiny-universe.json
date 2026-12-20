@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "《大模型白盒子构建指南》：一个全手搓的Tiny-Universe",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

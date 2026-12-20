@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Safety & Alignment",
+  "sub_category": "",
+  "summary": "Suijin is an open-source fully autonomous red teaming / web app pentesting framework for AI models. Powered by LangGraph, designed for bug bounty hunters and CTF players.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "RAG",
+  "sub_category": "",
+  "summary": "AI-powered GitHub stars manager with semantic search, auto-categorization, and release tracking",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

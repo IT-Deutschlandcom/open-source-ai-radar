@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "server",
+  "summary": "连接 AI 与 Aseprite 的 MCP 服务，支持实时读取和编辑未保存画布、图像预览、撤销重做及基础动画，保留 CLI 文件批处理能力，让人与 AI 在同一文档中协作创作像素画；An MCP server connecting AI to Aseprite for collaborative pixel art, with live canvas editing, unsaved document access, image previews, undo/redo, basic animation, and CLI batch processing",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

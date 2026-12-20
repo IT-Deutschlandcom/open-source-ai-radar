@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "Rewrites AI drafts so they read like a person wrote them — runs locally, keeps the facts",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "Turn your harness into a personal agent that remembers your goals and proactively follows up.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

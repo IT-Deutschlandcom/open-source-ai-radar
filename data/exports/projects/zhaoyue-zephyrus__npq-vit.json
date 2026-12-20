@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "quantization",
+  "summary": "[ICLR 2025] Binary Spherical Quantization + [CVPR 2026] Leech Spherical Quantization",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "",
+  "summary": "An implementation of the Nvidia's Parakeet models for Apple Silicon using MLX.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

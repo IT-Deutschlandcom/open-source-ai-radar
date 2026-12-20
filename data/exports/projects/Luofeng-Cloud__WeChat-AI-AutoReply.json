@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "基于视觉感知与 Win32 无痕挂载的 PC 微信 AI 自动回复 —— 100% 鼠标 0 移动、虚拟离屏隐形、毫秒级响应与白名单硬核防火墙 (Zero-Mouse, Virtual Off-Screen AI Auto-Reply Assistant for WeChat PC)",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

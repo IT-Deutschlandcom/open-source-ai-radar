@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Agents",
+  "sub_category": "",
+  "summary": "仕事の日本語を、読みやすくわかりやすく書く・直すための Agent Skill です。",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

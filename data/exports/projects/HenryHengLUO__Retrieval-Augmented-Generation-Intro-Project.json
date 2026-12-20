@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "RAG",
+  "sub_category": "rag framework",
+  "summary": "This project aims to introduce and demonstrate the practical applications of RAG using Python code in a Jupyter Notebook environment.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

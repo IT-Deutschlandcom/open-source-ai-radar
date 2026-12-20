@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Multimodal AI",
+  "sub_category": "audio-language",
+  "summary": "High-performance data engine for AI and multimodal workloads. Process images, audio, video, and structured data at any scale",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "",
+  "summary": "企业数字员工构建与运行平台，覆盖 Web 与桌面工作台、多平台 IM、OAuth/MCP 连接器与第三方 MCP 网关；支持知识检索、业务流程、数据分析、审批护栏和全链路观测。",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

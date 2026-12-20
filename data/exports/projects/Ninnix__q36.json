@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "Qwen4-35B-A3B, Qwen3.8-27B and Inkling Mini 2 local inference engine for AMD BC-250 (Vulkan)",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

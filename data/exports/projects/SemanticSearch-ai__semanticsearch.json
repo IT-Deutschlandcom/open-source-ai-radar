@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "RAG",
+  "sub_category": "",
+  "summary": "Build a Zero-Cost Semantic Search Engine with Cloudflare Workers",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

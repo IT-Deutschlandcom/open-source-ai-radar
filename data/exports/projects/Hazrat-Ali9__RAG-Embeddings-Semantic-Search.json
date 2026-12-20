@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "RAG",
+  "sub_category": "vector database",
+  "summary": "🐯 RAG 🦊 Embeddings 🐷 Semantic 🦫 Search 🐣 Engineering 🦜 is 🐸 a 🦖 comprehensive 🐲 knowledge 🦋 and 🐍 engineering 🐙 dedicated 🌺 to 🐛 designing 🌹 implementing 🪲 evaluating 🏵 and 🐳 optimizing 🦆 intelligent 🦃 information 🐁 retrieval 🦥 systems 🦒",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

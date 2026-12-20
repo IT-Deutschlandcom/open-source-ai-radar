@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "RAG",
+  "sub_category": "",
+  "summary": "File picker with thumbnails, semantic search, and image viewer",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "inference engine",
+  "summary": "Run bolt.new locallly with any LLM API key. Prompt, run, edit, and deploy full-stack web applications using any LLM you want!",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

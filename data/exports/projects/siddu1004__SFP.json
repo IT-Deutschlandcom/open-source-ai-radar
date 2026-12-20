@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "",
+  "summary": "Stop burning 41% of your agent's context on unused skills (96% saved). 1,065 curated skills across 24 categories, 121 bundles, and 20 AI coding tools. One local hive equipping the exact 1-3 skills you need in 3ms with 0.0% junk and adaptive taste.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

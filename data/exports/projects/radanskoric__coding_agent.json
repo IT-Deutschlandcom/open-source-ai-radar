@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "code review",
+  "summary": "A prototype coding agent in Ruby, implemented as an exercise accompanying a blog post.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

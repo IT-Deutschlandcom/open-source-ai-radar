@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "inference engine",
+  "summary": "A  collection of 114 notebooks covering modern prompt engineering techniques. Hands-on, runnable examples with real-world use cases, benchmarks, and failure analysis. Supports multiple LLMs, practical experimentation and systematic prompt optimization.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

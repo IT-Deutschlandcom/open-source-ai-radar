@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "",
+  "summary": "Papers, benchmarks, datasets, and tools for 3D coding, from parametric CAD to interactive worlds.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

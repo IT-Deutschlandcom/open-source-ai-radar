@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "An extension of flutter local notification, to simplify local notifications",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

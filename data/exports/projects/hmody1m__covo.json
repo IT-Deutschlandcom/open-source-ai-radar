@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "Open-source alternative to Claude Duet: a self-hosted autonomous AI agent that runs tasks end to end — tools, approvals, routines, background tasks, MCP, Telegram. Desktop (Electron) + Android (Capacitor) + web PWA. Claude or any OpenAI-compatible model (Ollama, LM Studio, OpenRouter). MIT. Not affi",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Generative AI",
+  "sub_category": "image",
+  "summary": "GGUF loader nodes for ComfyUI: all 35 ggml quant types in torch, more diffusion models and text encoders. Fork of city96/ComfyUI-GGUF.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

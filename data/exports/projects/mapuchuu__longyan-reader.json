@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "The free Chinese pop-up reader for Mac and Windows. Highlight Chinese in any app and see what each word means in that sentence. Open source, works offline.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

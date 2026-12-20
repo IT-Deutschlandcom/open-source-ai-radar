@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "",
+  "summary": "ReachAI · 面向企业（ERP/CRM/OA等业务系统）的开源智能体开发底座。提供六语言 SDK 与前端页面操控组件，让 AI 按员工权限查数据、操作页面、办业务，支持 Workflow 编排、流程进化、写操作审批与运营监管。Self-hosted enterprise AI agent platform for existing apps (Java / Spring Boot / MCP).",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

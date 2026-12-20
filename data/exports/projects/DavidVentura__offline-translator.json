@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "Use Firefox Translation Models for on-device translation on Android",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "Agent Native 一站式 AI 小说，短剧桌面创作工作台",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

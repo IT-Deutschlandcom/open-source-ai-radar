@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Agents",
+  "sub_category": "",
+  "summary": "Agentic AI is the fast evolving technology landscape and this repository is an effort to consolidate the accelerators, frameworks, patterns, and more.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

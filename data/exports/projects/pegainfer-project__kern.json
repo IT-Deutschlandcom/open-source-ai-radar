@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "inference engine",
+  "summary": "Model-agnostic GPU runtime for LLM inference in Rust. Ship models as verified manifests + CUDA kernels — run standalone or drop into vLLM & SGLang.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

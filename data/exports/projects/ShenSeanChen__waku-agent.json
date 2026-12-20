@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Evaluation & Benchmarks",
+  "sub_category": "benchmark",
+  "summary": "Waku Agent is an open-source AI agent harness you own: loop, memory, evals, and an always-on layer (event inbox, timers, approvals, outbox), in code that stays readable.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

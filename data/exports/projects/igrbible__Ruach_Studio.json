@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "Ruach Studio: a free, open-source, local AI music generator, an open alternative to SUNO, powered by YuE2-RS-FTW-4.6B. YuE2 Musician, Drama 3 Narrator, QWEN Writer, Refiner (30+ nodes, Piano Roll, DAW), QWEN IMAGE Cover Artist, MiniMax H3 Videographer, LoRA Trainer, Librarian.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

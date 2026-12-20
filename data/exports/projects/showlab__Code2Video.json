@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Generative AI",
+  "sub_category": "video",
+  "summary": "[ICML 2026] Video generation via code",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

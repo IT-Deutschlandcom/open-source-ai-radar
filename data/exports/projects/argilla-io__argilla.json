@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "Argilla is a collaboration tool for AI engineers and domain experts to build high-quality datasets",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

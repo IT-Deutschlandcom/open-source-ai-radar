@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "RAG",
+  "sub_category": "rag framework",
+  "summary": "Self-hosted AI governance, document intelligence, RAG, privacy and auditable decision evidence — with local-first deployment and optional Full Rizzo PII detection.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

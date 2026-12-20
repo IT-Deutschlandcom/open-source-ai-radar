@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "ide extension",
+  "summary": "You're the boss. Set a goal, organize AI agents into teams, assign roles and decide how they communicate. Teams can coordinate directly. Ask your leads for results, blockers and decisions that need you. Free, open-source desktop app for Claude Code, Codex, OpenCode and more. 300+ models, 200+ provid",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

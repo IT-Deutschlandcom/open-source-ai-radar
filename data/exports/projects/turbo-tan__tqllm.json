@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "inference engine",
+  "summary": "Fast C++ LLM inference engine for NVIDIA (CUDA), Apple Silicon (Metal) and AMD (Vulkan): Qwen4, DeepSeek-V4.1-Flash, Qwen3.8, Gemma 4, Inkling-2, GLM and MiniMax on your own GPUs, with TurboQuant weights, MoE experts in RAM, multi-GPU, exact speculative decoding and an OpenAI-compatible server",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

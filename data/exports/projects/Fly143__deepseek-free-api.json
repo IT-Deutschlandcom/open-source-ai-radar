@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "serving",
+  "summary": "将 DeepSeek 网页端免费对话（chat.deepseek.com）转换为 OpenAI + Anthropic 兼容 API（Chat Completions / Responses / Anthropic Messages）支持工具调用（Function Calling）、动态模型发现、PoW 自动求解、Token 自动刷新。",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "Chromium Embedded Framework (CEF). A simple framework for embedding Chromium-based browsers in other applications.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

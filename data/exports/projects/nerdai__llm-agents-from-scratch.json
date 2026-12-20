@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "",
+  "summary": "Build LLM agents and multi-agent systems from scratch, with MCP, Skills, and A2A",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

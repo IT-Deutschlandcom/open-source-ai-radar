@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Agents",
+  "sub_category": "coding agent",
+  "summary": "[NSDI '27] Monza: Causality-Guided Scheduling and Resource Coordination for Agentic RL Post-Training",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

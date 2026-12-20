@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "",
+  "summary": "Causal AI Scientist (CAIS) is an LLM-powered tool for generating data-driven answers to natural language causal queries.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

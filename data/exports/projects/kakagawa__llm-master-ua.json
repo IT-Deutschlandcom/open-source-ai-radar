@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "RAG",
+  "sub_category": "rag framework",
+  "summary": "Українська адаптація повного курсу з інженерії великих мовних моделей: RAG, агенти, донавчання, деплой, Transformer і матеріали до співбесід. 126 статей, код, який запускається, і власні заміри токенізації української. Форк youngyangyang04/llm-master.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

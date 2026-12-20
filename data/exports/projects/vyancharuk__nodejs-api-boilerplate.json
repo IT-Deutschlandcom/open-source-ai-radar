@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "serving",
+  "summary": "🛠️ A production-ready LLM-Powered Node.js & TypeScript REST API template, with a focus on Clean Architecture",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "server",
+  "summary": "A Model Context Protocol (MCP) server that enables secure interaction with MySQL databases",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

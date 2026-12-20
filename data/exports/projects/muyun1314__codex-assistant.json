@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "",
+  "summary": "Codex代理：一键兼容 DeepSeek/MiMo/OpenAI，支持1M上下文，Web 管理界面 + 桌面应用，API Key 加密存储，",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

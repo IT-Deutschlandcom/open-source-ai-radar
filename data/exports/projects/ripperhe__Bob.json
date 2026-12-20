@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "Bob 是一款 macOS 平台的翻译和 OCR 软件。",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "cli tool",
+  "summary": "The open-source alternative to Granola. Records your calls on a Mac, transcribes them on your own machine, lets your own AI agent in the terminal (Claude Code, Codex or any other) follow and question a call while it runs, and saves the notes to your own tools. Also runs as a self-hosted transcriptio",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

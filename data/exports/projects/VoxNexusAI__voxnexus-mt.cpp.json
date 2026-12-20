@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "On-device machine translation with VoxNexus-MT-0.6B (33 languages and script variants): a small C library and command line tool built on llama.cpp, with prebuilt packages for Linux and Android.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

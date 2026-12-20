@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "cli tool",
+  "summary": "Find, benchmark and install in CLI 170+ FREE coding LLM models across 15+ providers in real time",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

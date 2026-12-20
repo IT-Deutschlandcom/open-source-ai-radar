@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "短剧工作台 | 无限时长视频的 MiniMax H3 工作流 | ComfyUI 本地短剧与长视频生成插件 | 2026-11-30：未授权的社区提示词模板库 prompt_presets 已移除，详见 THIRD_PARTY_NOTICES.md 第5节",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

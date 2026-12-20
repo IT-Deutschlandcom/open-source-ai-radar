@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "从 0 训练大模型，单卡训练一个 200M 参数模型的全流程（train a 200M‑parameter model from scratch）",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

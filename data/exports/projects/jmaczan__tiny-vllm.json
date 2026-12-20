@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "inference engine",
+  "summary": "Build your own high performance LLM inference engine in C++ and CUDA - a smaller version of vLLM",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "",
+  "summary": "GAT — Godot Agent Team: a full-cycle (design→implementation) Godot game-development agent / 游戏制作智能体. Multi-agent, style-locked asset generation, self-evolving knowledge base; runs under both Claude Code and Codex.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

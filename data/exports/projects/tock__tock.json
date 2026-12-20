@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "A secure embedded operating system for microcontrollers",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

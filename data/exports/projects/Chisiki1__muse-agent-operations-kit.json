@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Agents",
+  "sub_category": "",
+  "summary": "An adoption kit for operating a personal AI agent (Muse) over time: a self-improvement loop, verification discipline, and lifecycle management for operating mechanisms, enforced by mechanical gates — with reference-implementation scripts included.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

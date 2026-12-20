@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "Codes for the AAAI 2021 paper \"Locate Globally, Segment locally: A Progressive Architecture With Knowledge Review Network for Salient Object Detection\"",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

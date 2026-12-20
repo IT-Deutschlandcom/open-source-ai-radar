@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "An Open Index of RSI Papers",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

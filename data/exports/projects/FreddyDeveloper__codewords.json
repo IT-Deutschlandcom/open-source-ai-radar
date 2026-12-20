@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "ide extension",
+  "summary": "A local-first AI coding IDE and agent for Windows. Code, search, edit, run tests, and ship with a private AI assistant powered by Ollama.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

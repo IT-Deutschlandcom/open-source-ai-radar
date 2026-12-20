@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "cli tool",
+  "summary": "一个Codex cli 账号管理与切换工具。为 Codex cli提供本地网关转发。",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

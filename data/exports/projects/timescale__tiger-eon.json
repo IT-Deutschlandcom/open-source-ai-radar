@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "",
+  "summary": "An LLM-powered Slack bot for your internal knowledge, powered by tiger-agents-for-work libraries.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

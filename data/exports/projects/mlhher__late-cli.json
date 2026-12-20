@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "cli tool",
+  "summary": "Coding agent that orchestrates an entire dev team in under 5GB VRAM. Solve complex tasks with a single prompt, left running overnight in a rootless container. Define your own team roles in Markdown.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

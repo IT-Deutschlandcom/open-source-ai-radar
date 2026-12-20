@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "An AI-powered data science team of agents to help you perform common data science tasks 10X faster.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

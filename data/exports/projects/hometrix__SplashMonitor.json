@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "First native macOS desktop app and menu bar monitor for Inco AI's Splash local inference engine on Apple Silicon",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

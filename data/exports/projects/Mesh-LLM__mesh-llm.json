@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "",
+  "summary": "Distributed AI/LLM for the people. Share compute privately or publicly to power your agents and chat.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

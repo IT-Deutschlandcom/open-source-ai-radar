@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "RAG",
+  "sub_category": "vector database",
+  "summary": "基于Spring AI 和 PGvector 实现的检索增强生成（RAG）对话接口demo",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

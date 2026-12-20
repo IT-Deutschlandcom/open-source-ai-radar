@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Agents",
+  "sub_category": "task agent",
+  "summary": "Build agentic AI that survives failures. Dapr Agents is a Python framework for AI agents and multi-agent systems, with durable agentic workflows, agent memory, AI agent orchestration, MCP support, and built-in observability. Runs on Kubernetes.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

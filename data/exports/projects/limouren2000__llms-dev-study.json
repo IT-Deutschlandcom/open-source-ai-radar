@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "RAG",
+  "sub_category": "rag framework",
+  "summary": "小李的大模型应用开发学习路线，涵盖 RAG、Agent、面试八股与论文速读。",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

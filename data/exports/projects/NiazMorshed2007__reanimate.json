@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "code review",
+  "summary": "A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

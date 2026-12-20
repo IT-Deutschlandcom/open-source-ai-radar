@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "qwengine 2.1 — Fast C++20/CUDA NVFP4 engine for Qwen4-35B-A3B on RTX 3090/4090/5090 & DGX Spark — 32K pp/s, 1,618 tok/s DFlash2, Vision, DMTP",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

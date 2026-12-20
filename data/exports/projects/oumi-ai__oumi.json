@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Multimodal AI",
+  "sub_category": "vision-language",
+  "summary": "Easily fine-tune (SFT/RL), evaluate, and deploy Qwen, Gemma, or any open agentic LLM/VLM!",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

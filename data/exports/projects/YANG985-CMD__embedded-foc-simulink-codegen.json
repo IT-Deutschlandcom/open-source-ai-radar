@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "面向 STM32/ARM 的 Simulink FOC 建模与嵌入式代码生成 Skill：双闭环、SVPWM、启动状态机、Hall/无感观测器、多速率、ERT/C99 与自动审计。",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

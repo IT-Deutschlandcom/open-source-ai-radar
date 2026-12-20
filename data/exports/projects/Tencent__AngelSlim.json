@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "Model compression toolkit engineered for enhanced usability, comprehensiveness, and efficiency.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

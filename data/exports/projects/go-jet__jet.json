@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "",
+  "summary": "Type safe SQL builder with code generation and automatic query result data mapping",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

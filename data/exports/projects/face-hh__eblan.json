@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Evaluation & Benchmarks",
+  "sub_category": "benchmark",
+  "summary": "A chatbot trained on Counter-Strike 2 game chat, plus the toxicity benchmark and training pipeline behind it.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

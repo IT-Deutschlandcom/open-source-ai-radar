@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "Spark-optimized MLX LM for local inference and deployment on Apple Silicon",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

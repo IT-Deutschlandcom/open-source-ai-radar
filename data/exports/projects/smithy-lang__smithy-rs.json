@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "cli tool",
+  "summary": "Code generation for the AWS SDK for Rust, as well as server and generic smithy client generation.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

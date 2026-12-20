@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "使用MCP，让你几乎所有的Agent访问QQ/微信/B站，甚至亲自下场水群和发消息！",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

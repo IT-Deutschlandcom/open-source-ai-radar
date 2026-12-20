@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "inference engine",
+  "summary": "INT4/INT5/INT8 and FP16 inference on CPU for RWKV language model",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

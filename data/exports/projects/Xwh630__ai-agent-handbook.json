@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "31 章中文手册 + 一个能给任何 Agent 项目打分的 CLI：`uvx agent-handbook doctor .` 看你的 Agent 缺哪根柱子（任务边界/上下文/状态/恢复/权限）",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

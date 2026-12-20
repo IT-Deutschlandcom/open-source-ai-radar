@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "code review",
+  "summary": "CodexAssistant 是一个对 Codex App 的外部增强工具：它不会修改 Codex 的安装文件 (app.asar、可执行文件等)，而是通过 Chromium DevTools Protocol (CDP) 在 Codex 渲染进程中按需注入脚本，实现插件入口解锁、会话删除、Markdown 导出、自定义中转、用户脚本等能力。",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "Lightweight text and scans processing: embedding, document processing, OCR, OMR, etc,  with inference via ggml in pure C++",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

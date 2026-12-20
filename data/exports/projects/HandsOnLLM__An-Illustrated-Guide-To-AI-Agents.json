@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Agents",
+  "sub_category": "coding agent",
+  "summary": "Official code repo for the O'Reilly Book - \"An Illustrated Guide to AI Agents\"",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

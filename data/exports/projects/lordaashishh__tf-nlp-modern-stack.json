@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "",
+  "summary": "Complete TensorFlow NLP Guide 2026: BERT, GPT and LLM Downstream Tasks Explained",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

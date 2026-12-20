@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "tool",
+  "summary": "Your AI searches every tool you use. Email, calendar, docs, chat and CRM in one place you own, over MCP. A Forkable template, mirrored from withoneai/forkable.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

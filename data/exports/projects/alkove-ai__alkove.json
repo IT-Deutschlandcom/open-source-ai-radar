@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "On-device voice models and SDK: voice isolation, wake words, voice activity and voiceprints. In the browser (WebAssembly), Python, Android, iOS, React Native and Flutter, with plugins for LiveKit Agents, Pipecat and Home Assistant (ESPHome, Wyoming). No server, no key. Apache-2.0 code and weights.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

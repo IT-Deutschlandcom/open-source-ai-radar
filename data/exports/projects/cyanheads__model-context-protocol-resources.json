@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "",
+  "summary": "Technical overview of the Model Context Protocol, current to the 2026-07-28 spec.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

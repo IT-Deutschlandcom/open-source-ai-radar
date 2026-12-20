@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "code review",
+  "summary": "A curated list of games that can teach you how to learn a programming language.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

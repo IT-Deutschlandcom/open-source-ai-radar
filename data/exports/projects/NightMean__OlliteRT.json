@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "inference engine",
+  "summary": "Turn your Android phone into an OpenAI-compatible LLM inference server - Fully local, private and Open Source",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

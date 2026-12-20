@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "code review",
+  "summary": "Make your own -anything tool: describe it in a line, your coding agent builds it in any stack, its own examples prove it works.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

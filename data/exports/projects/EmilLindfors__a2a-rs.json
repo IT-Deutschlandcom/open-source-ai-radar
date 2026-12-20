@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "",
+  "summary": "MIT-licensed Rust framework for multi-agent systems: A2A 1.0, MCP 2026-07-28, three transports",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

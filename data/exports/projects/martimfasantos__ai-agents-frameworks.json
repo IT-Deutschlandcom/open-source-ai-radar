@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Agents",
+  "sub_category": "",
+  "summary": "The ultimate playground to learn, experiment with, and compare modern open-source AI agent frameworks — from basics to production-ready setups.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

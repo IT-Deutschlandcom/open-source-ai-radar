@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "RAG",
+  "sub_category": "rag framework",
+  "summary": "适合中国求职者的 AI 求职助手，基于 LangChain、DrissonPage、RAG、LLM 、Streamlit 等技术，纯 Python 项目，支持简历分析、职业规划、BOSS 直聘岗位采集、AI 人岗匹配、岗位打分与数据可视化，帮助求职者高效搜索、筛选和分析招聘岗位。",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

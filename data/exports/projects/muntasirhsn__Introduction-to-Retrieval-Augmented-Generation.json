@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "RAG",
+  "sub_category": "vector database",
+  "summary": "This is an introduction to Retrieval-Augmented Generation (RAG) for beginners . It uses Llama 2 LLM, FAISS vector store, and LangChain as the orchestrator to perform generative question answering (QA) to a knowledge base/data source.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

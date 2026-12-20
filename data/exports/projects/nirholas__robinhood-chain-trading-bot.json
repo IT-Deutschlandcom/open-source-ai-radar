@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "",
+  "summary": "Autonomous trading agents for Robinhood Chain (chain ID 4663): launch sniper, momentum, Stock Token premium watch and an optional LLM strategist, with hard risk caps, a kill switch and a live dashboard. Paper mode by default. npm: hood-traders.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

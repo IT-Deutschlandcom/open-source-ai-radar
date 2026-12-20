@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "",
+  "summary": "README design skill for Claude Code & Codex. 帮你把 GitHub README 做得好看又好懂。",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

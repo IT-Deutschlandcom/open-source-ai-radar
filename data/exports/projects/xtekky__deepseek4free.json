@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "serving",
+  "summary": "Deepseek V3 and R1 private API, deep thinking, search, full requests. pow challenge reversed. deepseek api.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

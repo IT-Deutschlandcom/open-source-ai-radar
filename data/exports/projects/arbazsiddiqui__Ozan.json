@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "fine-tuning",
+  "summary": "Ozan — an open, reproducible pipeline for a low-slop long-form creative-writing LLM (Mistral-Nemo-12B finetune). Measured before/after slop deltas.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

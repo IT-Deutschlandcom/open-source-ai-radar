@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "",
+  "summary": "Fenix Ai Trading Bot with LangGraph and ollama and multipe providers",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

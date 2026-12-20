@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Agents",
+  "sub_category": "",
+  "summary": "面向 AI Agent 的个人知识库底座：11 个 Skills、原件保护、来源追溯与飞书录音同步。",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

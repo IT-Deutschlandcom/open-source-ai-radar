@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "",
+  "summary": "Code, Build and Evaluate agents - excellent Model and Skills/MCP/ACP/A2A Support",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

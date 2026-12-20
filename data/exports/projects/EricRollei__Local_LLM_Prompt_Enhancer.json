@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Generative AI",
+  "sub_category": "image",
+  "summary": "AI-powered prompt enhancement nodes for ComfyUI using local LLMs via LM-Studio, Ollama etc.  Enhances prompts for Text to Video, Image to Video, Text to Image  for Wan, Wan-Image, Qwen, Qwen-edit, Flux, SDXL, Pony, ",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

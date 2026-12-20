@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "A minimal, extensible, agent-native knowledge repository that keeps shared context current and inspectable",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "code completion",
+  "summary": "Data-Copilot: Bridging Billions of Data and Humans with Autonomous Workflow",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

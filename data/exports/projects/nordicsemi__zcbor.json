@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "code review",
+  "summary": "Low footprint C/C++ CBOR library and Python tool providing code generation from CDDL descriptions.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

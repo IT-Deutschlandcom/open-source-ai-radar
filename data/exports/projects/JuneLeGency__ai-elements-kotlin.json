@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "tool",
+  "summary": "Kotlin Compose AI Elements: chat UI elements and agent toolkit on open protocols (AI SDK, AG-UI, MCP, A2A, A2UI, MCP Apps)",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

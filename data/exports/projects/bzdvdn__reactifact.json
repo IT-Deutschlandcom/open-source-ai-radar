@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Evaluation & Benchmarks",
+  "sub_category": "benchmark",
+  "summary": "Typed Flow graph runtime for auditable Python agents: typed nodes and lifecycle ports, stages, versioned artifacts, provenance, deterministic replay, contracts, traces and evals built in.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

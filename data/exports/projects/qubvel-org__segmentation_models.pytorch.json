@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "Semantic segmentation models with 500+ pretrained convolutional and transformer-based backbones.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

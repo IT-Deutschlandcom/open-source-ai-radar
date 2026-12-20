@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "RAG",
+  "sub_category": "vector database",
+  "summary": "This repo is for LinkedIn Learning course: Advanced RAG Applications with Vector Databases",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

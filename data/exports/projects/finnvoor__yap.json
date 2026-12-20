@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "🗣️ A CLI for on-device speech transcription using Speech.framework on macOS 26",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

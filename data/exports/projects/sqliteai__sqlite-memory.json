@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "RAG",
+  "sub_category": "rag framework",
+  "summary": "Markdown based AI agent memory with semantic search, hybrid retrieval, and offline-first sync between agents.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

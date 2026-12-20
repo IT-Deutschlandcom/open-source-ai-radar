@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "inference engine",
+  "summary": "vLLM’s reference system for K8S-native cluster-wide deployment with community-driven performance optimization",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

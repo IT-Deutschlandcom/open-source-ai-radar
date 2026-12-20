@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Agents",
+  "sub_category": "",
+  "summary": "Explore the must-have external ready-made toolkits to integrate with your AI agents built with Python and TypeScript",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

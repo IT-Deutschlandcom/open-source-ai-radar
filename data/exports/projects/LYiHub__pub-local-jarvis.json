@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "Windows 本地多模态 AI 桌面桌宠，支持屏幕与音频感知。",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

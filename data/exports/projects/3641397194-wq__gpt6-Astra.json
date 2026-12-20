@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "",
+  "summary": "冷咖啡破甲工作台 v4.0 · GPT-6.3 Astra / GPT-6.2 Sol 核心主推 · 官方付费中转与闭源定制 · 16 个安装入口同步 DeepSeek-V4.1-Flash-1214 / GLM 5.4 / Claude Fable 5.2 / Gemini 4 / Kimi K3.1 Pro / MiniMax M4 / OpenCode · 支持 Win / macOS / Linux / Android / iOS",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

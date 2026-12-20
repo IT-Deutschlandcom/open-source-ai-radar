@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Agents",
+  "sub_category": "",
+  "summary": "Agents Office v3 (Beta) — a headless office where AI agents do real work ",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

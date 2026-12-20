@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "ide extension",
+  "summary": "A collection of nREPL middleware to enhance Clojure editors with common functionality like definition lookup, code completion, etc. ",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

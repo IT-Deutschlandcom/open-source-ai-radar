@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "",
+  "summary": "MLX-compatible Vulkan and ANE backends for Apple Silicon running Linux.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

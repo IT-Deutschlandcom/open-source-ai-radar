@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "OMGF automagically caches the Google Fonts used by your theme/plugins locally. No configuration (or brains) required!",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

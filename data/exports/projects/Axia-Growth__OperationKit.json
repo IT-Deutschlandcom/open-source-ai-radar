@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "server",
+  "summary": "AI transformation infrastructure. A self-hosted knowledge base, agent board and MCP connection for putting AI to work inside a business. Run it in-house, license it as a consultant, or have us set up your server and run it for you. Works with Claude, Codex, Grok or open-weight models. Apache-2.0.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

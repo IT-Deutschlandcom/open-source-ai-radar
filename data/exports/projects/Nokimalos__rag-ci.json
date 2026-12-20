@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "RAG",
+  "sub_category": "rag framework",
+  "summary": "Regression testing and configuration sweeps for RAG pipelines, with the statistics to know whether a change actually helped.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

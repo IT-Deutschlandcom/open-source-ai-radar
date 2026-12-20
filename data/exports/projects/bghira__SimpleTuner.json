@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Generative AI",
+  "sub_category": "image",
+  "summary": "A general fine-tuning kit geared toward image/video/audio diffusion models.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

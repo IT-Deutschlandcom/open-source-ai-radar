@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Agents",
+  "sub_category": "",
+  "summary": "AI scripter lab: generator and reviewer for Linux and Linux Mint, with optional project memory using Bitácora Dev - Dev Log and Scriptya for the deployment. 14 script languages, ShellCheck/Ruff analysis, agentic plan and skills, atomic installers with cron or systemd. One HTML file, bring your own m",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

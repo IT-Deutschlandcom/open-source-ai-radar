@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "漫剧老李 · MiniMax H3（海螺 3.0）短剧全流程 Skill v3.3.1 · forest-laoli-h3 — 剧本 → 资产参考图 → H3 分镜 → 三字段/六段式投喂稿 → 机检 → 交付包。通用型不绑定渲染端 · 导演思维 + 叙事引擎 · 多段清单逐段校验 · 去字幕双保险 H41 · 机检 H1~H42 · 41 用例全绿 · 9:16 推荐 / 16:9 可用 | Platform-agnostic MiniMax H3 short-drama prompt pipeline with machine QC.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

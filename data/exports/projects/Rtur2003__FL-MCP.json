@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "server",
+  "summary": "Open-source MCP server & desktop studio for FL Studio. Control plugins in real dB/Hz, compose in 12 genres, chop and treat samples, write .flp projects with automation, and master to a BS.1770 LUFS target from Claude, Cursor, Codex & Gemini.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

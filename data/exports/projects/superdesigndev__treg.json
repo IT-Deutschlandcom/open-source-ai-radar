@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

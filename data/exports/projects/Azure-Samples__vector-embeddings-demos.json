@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "RAG",
+  "sub_category": "vector database",
+  "summary": "Demos of vector embeddings with Azure OpenAI and GitHub Models - ada002, text-embedding-3.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

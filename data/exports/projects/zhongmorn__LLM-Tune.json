@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "fine-tuning",
+  "summary": "A project for fine-tuning small language models. It lets you compare methods such as supervised fine-tuning and reinforcement learning across models and datasets.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

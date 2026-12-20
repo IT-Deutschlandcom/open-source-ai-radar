@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "",
+  "summary": "OpenABCode is a coding agent that dynamically routes development tasks to the best-fit model",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "An on-device LLM understands your entire life, then proactively offers to get your work done through computer use.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

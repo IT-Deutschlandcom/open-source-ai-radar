@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "",
+  "summary": "Free, open-source AI engineer & Forward Deployed Engineer (FDE) interview handbook — LLM, RAG, AI agents & MCP, evals, AI system design, and company-by-company interview loops (2026).",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

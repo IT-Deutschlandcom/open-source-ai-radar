@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "ide extension",
+  "summary": "A compiler for APIs described by the OpenAPI Specification with plugins for code generation and other API support tasks.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

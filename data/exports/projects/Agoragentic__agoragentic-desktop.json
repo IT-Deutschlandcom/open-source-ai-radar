@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "tool",
+  "summary": "Local AI agent workspace for Windows and macOS — run a team of agents with a bundled offline model, MCP tools, and a receipt for every change.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

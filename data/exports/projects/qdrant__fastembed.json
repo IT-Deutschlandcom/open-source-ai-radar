@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "Fast, Accurate, Lightweight Python library to make State of the Art Embedding",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

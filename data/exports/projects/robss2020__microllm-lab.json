@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "",
+  "summary": "Tiny LLMs, Q4, in the browser. WebGPU lab inspired by yangqi0/petitgpt.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

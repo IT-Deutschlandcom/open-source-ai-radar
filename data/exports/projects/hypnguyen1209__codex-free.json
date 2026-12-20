@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "",
+  "summary": "Local MCP bridge server that turns ChatGPT into a Codex-like coding agent",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

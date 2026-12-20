@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "inference engine",
+  "summary": "Namaste AI — Free handwritten notes and study material covering AI concepts from the Namaste AI course. Explore the history of AI, neural networks, deep learning, transformers, LLMs, prompt engineering, RAG, AI agents, and more. An open-source learning resource by Chetan Nada.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "Use OCR in Windows quickly and easily with Text Grab. With optional background process and notifications.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

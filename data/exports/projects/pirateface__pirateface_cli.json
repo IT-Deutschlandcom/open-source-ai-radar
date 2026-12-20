@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "Your BitTorrent swiss army knife for AI model P2P sharing",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

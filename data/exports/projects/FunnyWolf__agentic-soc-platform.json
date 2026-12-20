@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Agents",
+  "sub_category": "",
+  "summary": "Agentic SOC Platform: A powerful, flexible, open-source, and agent-centric automated security operations platform (AI SOC)",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

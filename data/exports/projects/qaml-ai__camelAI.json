@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "",
+  "summary": "camelAI — an AI coding assistant platform built on Cloudflare Workers and Durable Objects",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

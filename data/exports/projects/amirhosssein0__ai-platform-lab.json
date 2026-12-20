@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "Production-grade, security-first AI platform on a single local K8s cluster — GitOps (ArgoCD), Vault, Kyverno, Falco, self-hosted GPU LLM serving, and full observability. No cloud.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "",
+  "summary": "Brain-like memory for AI coding agents via mcp. Uses about 1/12 of the tokens reading full md files would use. ",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

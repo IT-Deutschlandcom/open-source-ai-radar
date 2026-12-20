@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "",
+  "summary": "A finite ontology of 115 recurring software elements and a composition framework for LLM-based coding agents",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

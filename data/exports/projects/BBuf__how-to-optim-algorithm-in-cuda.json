@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "inference engine",
+  "summary": "CUDA kernel experiments, annotated reductions, and field notes on CuTe, Triton, and LLM inference.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "Open Source Pre-training Model Framework in PyTorch & Pre-trained Model Zoo",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

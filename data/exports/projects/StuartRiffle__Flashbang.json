@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "A local inference server for select language models, including Qwen 3.8 Flash Next, DeepSeek 4.1 Flash 1214, Inkling 2 Mini, GLM 5.3 Flash, and Mistral 5 Nano",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

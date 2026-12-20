@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Coding Tools",
+  "sub_category": "",
+  "summary": "🤖 AI-powered code generation tool for scratch development of web applications with a team collaboration of autonomous AI agents.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

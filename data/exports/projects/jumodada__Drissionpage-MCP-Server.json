@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "server",
+  "summary": "DrissionPage MCP Server · Browser automation for Claude Code, Codex, and MCP clients",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

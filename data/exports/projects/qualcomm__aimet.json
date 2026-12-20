@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "fine-tuning",
+  "summary": "AIMET is a library that provides advanced quantization and compression techniques for trained neural network models.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

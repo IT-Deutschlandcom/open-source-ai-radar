@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "LLM Frameworks",
+  "sub_category": "inference engine",
+  "summary": "Awesome-Prompt-Engineering - This repository includes resources for prompt engineering. 🌟 Star if you like it!",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }
