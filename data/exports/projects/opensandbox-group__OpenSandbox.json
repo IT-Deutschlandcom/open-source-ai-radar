@@ -4,15 +4,8 @@
   "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
   "language": "Go",
   "license": "Apache-2.0",
-  "topics": [
-    "ai",
-    "ai-infra",
-    "kubernetes",
-    "sandbox",
-    "ai-agent",
-    "aaif"
-  ],
-  "stars": 18536,
+  "topics": [],
+  "stars": 18538,
   "forks": 1866,
   "open_issues": 126,
   "watchers": 65,

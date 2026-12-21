@@ -4,12 +4,8 @@
   "description": "Agent Skills for Google products and technologies",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [
-    "google",
-    "googlecloud",
-    "skills"
-  ],
-  "stars": 26337,
+  "topics": [],
+  "stars": 26344,
   "forks": 2189,
   "open_issues": 53,
   "watchers": 162,
