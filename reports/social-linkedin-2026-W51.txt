@@ -1,0 +1,27 @@
+AI Open Source Radar -
+Weekly Intelligence Report (Week 51)
+
+I track 5,463 open-source AI repos on GitHub.
+Here is what I found this week:
+
+Fastest Growing Projects:
+
+1. ZhuLinsen/daily_stock_analysis - 77.8k stars
+   velocity: 84, category: MCP
+2. walidboulanouar/freefall - 36.6k stars
+   velocity: 84, category: LLM Frameworks
+3. NanmiCoder/cc-haha - 15.9k stars
+   velocity: 83, category: LLM Frameworks
+4. BaaRai/ARTEX - 47.9k stars
+   velocity: 82, category: MCP
+5. claude-code-best/claude-code - 23.7k stars
+   velocity: 81, category: AI Coding Tools
+
+The signal is not just star count -
+its velocity, acceleration, and project health.
+
+Full analysis: erbharatmalhotra.github.io/
+open-source-ai-radar/
+
+#AI #OpenSource #GitHub
+#MachineLearning #DeepLearning #TechTrends
