@@ -18,10 +18,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/Piebald-AI.png",
   "radar_score": 70.74,
-  "impact": 88.86,
-  "velocity": 59.66,
+  "impact": 88.87,
+  "velocity": 59.65,
   "health": 57.25,
-  "global_percentile": 30.29,
+  "global_percentile": 31.57,
   "category": "AI Coding Tools",
   "sub_category": "code review",
   "summary": "All parts of Claude Code's system prompt, builtin tool descriptions, subagent prompts (Plan/Explore/Task), and utility prompts.  Updated for each Claude Code version.",
@@ -36,5 +36,5 @@
   "forks_30d": 0,
   "days_since_last_push": 3,
   "freshness_score": 0.9704455335485082,
-  "snapshot_count": 3
+  "snapshot_count": 4
 }

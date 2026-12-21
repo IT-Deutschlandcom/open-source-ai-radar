@@ -34,11 +34,11 @@
   "pushed_at": "2025-11-10T09:27:42Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/chatchat-space.png",
-  "radar_score": 62.62,
+  "radar_score": 62.61,
   "impact": 95.9,
   "velocity": 45.44,
   "health": 33.41,
-  "global_percentile": 3.86,
+  "global_percentile": 6.43,
   "category": "RAG",
   "sub_category": "vector database",
   "summary": "Langchain-Chatchat（原Langchain-ChatGLM）基于 Langchain 与 ChatGLM, Qwen 与 Llama 等语言模型的 RAG 与 Agent 应用 | Langchain-Chatchat (formerly langchain-ChatGLM), local knowledge based LLM (like ChatGLM, Qwen and Llama) RAG and Agent app with langchain ",
@@ -51,7 +51,7 @@
   "star_growth_acceleration": 1.0,
   "forks_7d": 0,
   "forks_30d": 0,
-  "days_since_last_push": 405,
-  "freshness_score": 0.017422374639493515,
-  "snapshot_count": 2
+  "days_since_last_push": 406,
+  "freshness_score": 0.017249019115346265,
+  "snapshot_count": 3
 }

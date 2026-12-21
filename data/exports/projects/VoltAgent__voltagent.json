@@ -38,7 +38,7 @@
   "impact": 86.14,
   "velocity": 56.23,
   "health": 59.32,
-  "global_percentile": 19.71,
+  "global_percentile": 22.71,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "AI Agent Engineering Platform built on an Open Source TypeScript AI Agent Framework",
@@ -53,5 +53,5 @@
   "forks_30d": 1,
   "days_since_last_push": 13,
   "freshness_score": 0.8780954309205613,
-  "snapshot_count": 2
+  "snapshot_count": 3
 }

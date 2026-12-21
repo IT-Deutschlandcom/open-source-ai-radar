@@ -20,7 +20,7 @@
     "presentation",
     "word"
   ],
-  "stars": 34183,
+  "stars": 34190,
   "forks": 2355,
   "open_issues": 25,
   "watchers": 88,
@@ -30,16 +30,16 @@
   "owner_avatar": "https://github.com/iOfficeAI.png",
   "radar_score": 72.56,
   "impact": 92.12,
-  "velocity": 61.89,
+  "velocity": 61.9,
   "health": 56.2,
-  "global_percentile": 42.86,
+  "global_percentile": 44.57,
   "category": "AI Coding Tools",
   "sub_category": "cli tool",
   "summary": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
   "maturity": "Unknown",
-  "stars_7d": 5,
-  "stars_30d": 5,
-  "stars_90d": 5,
+  "stars_7d": 12,
+  "stars_30d": 12,
+  "stars_90d": 12,
   "star_growth_rate_7d": 0.0,
   "star_growth_rate_30d": 0.0,
   "star_growth_acceleration": 1.0,
@@ -47,5 +47,5 @@
   "forks_30d": -1,
   "days_since_last_push": 6,
   "freshness_score": 0.9417645335842487,
-  "snapshot_count": 3
+  "snapshot_count": 4
 }

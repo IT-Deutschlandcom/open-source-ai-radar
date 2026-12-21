@@ -26,7 +26,7 @@
     "llama",
     "mcp"
   ],
-  "stars": 30044,
+  "stars": 30047,
   "forks": 1718,
   "open_issues": 128,
   "watchers": 74,
@@ -38,14 +38,14 @@
   "impact": 90.55,
   "velocity": 64.3,
   "health": 63.75,
-  "global_percentile": 60.71,
+  "global_percentile": 61.57,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more.",
   "maturity": "Unknown",
-  "stars_7d": 8,
-  "stars_30d": 8,
-  "stars_90d": 8,
+  "stars_7d": 11,
+  "stars_30d": 11,
+  "stars_90d": 11,
   "star_growth_rate_7d": 0.0,
   "star_growth_rate_30d": 0.0,
   "star_growth_acceleration": 1.0,
@@ -53,5 +53,5 @@
   "forks_30d": 1,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 3
+  "snapshot_count": 4
 }

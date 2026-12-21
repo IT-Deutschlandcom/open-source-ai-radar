@@ -29,7 +29,7 @@
   "impact": 78.02,
   "velocity": 42.68,
   "health": 50.14,
-  "global_percentile": 0.29,
+  "global_percentile": 2.29,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "🎨 The exhaustive Pattern Matching library for TypeScript, with smart type inference.",
@@ -44,5 +44,5 @@
   "forks_30d": 1,
   "days_since_last_push": 30,
   "freshness_score": 0.7408182206817179,
-  "snapshot_count": 2
+  "snapshot_count": 3
 }

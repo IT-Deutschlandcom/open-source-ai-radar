@@ -38,7 +38,7 @@
   "impact": 97.79,
   "velocity": 56.84,
   "health": 52.27,
-  "global_percentile": 39.29,
+  "global_percentile": 40.71,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE! - AI SYSTEMS TRANSPARENCY FOR ALL! 👐",
@@ -53,5 +53,5 @@
   "forks_30d": 0,
   "days_since_last_push": 41,
   "freshness_score": 0.6636502501363194,
-  "snapshot_count": 3
+  "snapshot_count": 4
 }

@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T08:01:58.725391+00:00",
-  "total_repos": 5463,
-  "total_stars": 40352113,
+  "generated_at": "2026-12-21T10:23:07.973606+00:00",
+  "total_repos": 5464,
+  "total_stars": 40378024,
   "top_languages": {
     "Python": 1963,
     "TypeScript": 933,
-    "JavaScript": 373,
+    "JavaScript": 374,
     "Rust": 372,
     "Unknown": 350,
     "Go": 232,

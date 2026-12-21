@@ -25,10 +25,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/NVIDIA-NeMo.png",
   "radar_score": 73.39,
-  "impact": 92.51,
+  "impact": 92.52,
   "velocity": 58.42,
   "health": 63.75,
-  "global_percentile": 50.43,
+  "global_percentile": 51.57,
   "category": "Generative AI",
   "sub_category": "audio",
   "summary": "A scalable generative AI framework built for researchers and developers working on Large Language Models, Multimodal, and Speech AI (Automatic Speech Recognition and Text-to-Speech)",
@@ -43,5 +43,5 @@
   "forks_30d": 1,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 3
+  "snapshot_count": 4
 }

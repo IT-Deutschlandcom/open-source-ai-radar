@@ -15,7 +15,7 @@
     "agentic-rag",
     "deep-research"
   ],
-  "stars": 32079,
+  "stars": 32080,
   "forks": 3036,
   "open_issues": 73,
   "watchers": 187,
@@ -25,16 +25,16 @@
   "owner_avatar": "https://github.com/stanford-oval.png",
   "radar_score": 64.98,
   "impact": 93.75,
-  "velocity": 50.82,
+  "velocity": 50.81,
   "health": 38.78,
-  "global_percentile": 8.29,
+  "global_percentile": 10.86,
   "category": "RAG",
   "sub_category": "rag framework",
   "summary": "An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations.",
   "maturity": "Unknown",
-  "stars_7d": 7,
-  "stars_30d": 7,
-  "stars_90d": 7,
+  "stars_7d": 8,
+  "stars_30d": 8,
+  "stars_90d": 8,
   "star_growth_rate_7d": 0.0,
   "star_growth_rate_30d": 0.0,
   "star_growth_acceleration": 1.0,
@@ -42,5 +42,5 @@
   "forks_30d": -1,
   "days_since_last_push": 446,
   "freshness_score": 0.011562363287468536,
-  "snapshot_count": 3
+  "snapshot_count": 4
 }

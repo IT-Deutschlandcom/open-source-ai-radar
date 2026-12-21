@@ -31,14 +31,14 @@
   "open_issues": 141,
   "watchers": 102,
   "created_at": "2024-03-13T06:18:20Z",
-  "pushed_at": "2026-12-21T02:42:03Z",
+  "pushed_at": "2026-12-21T05:50:41Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Canner.png",
   "radar_score": 73.32,
-  "impact": 89.96,
-  "velocity": 63.3,
+  "impact": 89.95,
+  "velocity": 63.29,
   "health": 60.75,
-  "global_percentile": 49.86,
+  "global_percentile": 51.14,
   "category": "MCP",
   "sub_category": "",
   "summary": "GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language questions into trusted dashboards, charts, and SQL across 20+ data sources, such as BigQuery, Snowflake, PostgreSQL, ClickHouse, Amazon Redshift, Databricks and more.",
@@ -53,5 +53,5 @@
   "forks_30d": 0,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 2
+  "snapshot_count": 3
 }

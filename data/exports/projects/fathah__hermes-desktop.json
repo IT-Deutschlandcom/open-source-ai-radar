@@ -20,11 +20,11 @@
   "pushed_at": "2026-12-14T10:18:11Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/fathah.png",
-  "radar_score": 73.73,
+  "radar_score": 73.64,
   "impact": 87.72,
   "velocity": 66.41,
-  "health": 61.6,
-  "global_percentile": 53.14,
+  "health": 61.26,
+  "global_percentile": 53.71,
   "category": "AI Agents",
   "sub_category": "conversational agent",
   "summary": "Desktop Companion for Hermes Agent",
@@ -37,7 +37,7 @@
   "star_growth_acceleration": 1.0,
   "forks_7d": 1,
   "forks_30d": 1,
-  "days_since_last_push": 6,
-  "freshness_score": 0.9417645335842487,
-  "snapshot_count": 2
+  "days_since_last_push": 7,
+  "freshness_score": 0.9323938199059483,
+  "snapshot_count": 3
 }

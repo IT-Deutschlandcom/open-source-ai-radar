@@ -29,11 +29,11 @@
   "pushed_at": "2026-12-18T17:21:10Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/mindsdb.png",
-  "radar_score": 71.5,
-  "impact": 96.39,
-  "velocity": 52.97,
+  "radar_score": 71.49,
+  "impact": 96.38,
+  "velocity": 52.96,
   "health": 57.61,
-  "global_percentile": 35.0,
+  "global_percentile": 36.43,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "The unified workspace where open-source models get things done for you.",
@@ -48,5 +48,5 @@
   "forks_30d": 0,
   "days_since_last_push": 2,
   "freshness_score": 0.9801986733067553,
-  "snapshot_count": 2
+  "snapshot_count": 3
 }
