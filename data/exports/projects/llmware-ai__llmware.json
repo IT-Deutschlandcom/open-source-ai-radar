@@ -27,7 +27,7 @@
   "impact": 88.26,
   "velocity": 50.68,
   "health": 46.17,
-  "global_percentile": 8.29,
+  "global_percentile": 9.14,
   "category": "RAG",
   "sub_category": "rag framework",
   "summary": "Unified framework for building enterprise RAG pipelines with small, specialized models",
@@ -42,5 +42,5 @@
   "forks_30d": 0,
   "days_since_last_push": 81,
   "freshness_score": 0.4448580662229411,
-  "snapshot_count": 3
+  "snapshot_count": 4
 }

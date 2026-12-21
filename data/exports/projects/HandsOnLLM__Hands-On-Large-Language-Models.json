@@ -25,7 +25,7 @@
   "impact": 95.21,
   "velocity": 53.41,
   "health": 39.42,
-  "global_percentile": 14.14,
+  "global_percentile": 13.86,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "Official code repo for the O'Reilly Book - \"Hands-On Large Language Models\"",
@@ -40,5 +40,5 @@
   "forks_30d": 1,
   "days_since_last_push": 241,
   "freshness_score": 0.08981529457224763,
-  "snapshot_count": 4
+  "snapshot_count": 5
 }

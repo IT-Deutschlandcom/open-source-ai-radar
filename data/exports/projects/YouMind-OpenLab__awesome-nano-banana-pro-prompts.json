@@ -34,7 +34,7 @@
   "impact": 87.75,
   "velocity": 44.05,
   "health": 48.06,
-  "global_percentile": 4.14,
+  "global_percentile": 4.86,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with preview images, 16 languages. Google Gemini AI image generation. Free & open source.",
@@ -49,5 +49,5 @@
   "forks_30d": 4,
   "days_since_last_push": 23,
   "freshness_score": 0.794533602503334,
-  "snapshot_count": 4
+  "snapshot_count": 5
 }

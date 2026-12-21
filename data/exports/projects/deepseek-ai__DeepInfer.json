@@ -14,10 +14,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/deepseek-ai.png",
   "radar_score": 71.19,
-  "impact": 91.64,
+  "impact": 91.65,
   "velocity": 58.26,
   "health": 56.54,
-  "global_percentile": 32.29,
+  "global_percentile": 33.71,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
@@ -32,5 +32,5 @@
   "forks_30d": 6,
   "days_since_last_push": 5,
   "freshness_score": 0.951229424500714,
-  "snapshot_count": 5
+  "snapshot_count": 6
 }

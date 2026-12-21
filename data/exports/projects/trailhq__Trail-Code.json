@@ -35,7 +35,7 @@
   "impact": 83.71,
   "velocity": 68.94,
   "health": 63.75,
-  "global_percentile": 50.43,
+  "global_percentile": 52.29,
   "category": "AI Coding Tools",
   "sub_category": "",
   "summary": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.",
@@ -50,5 +50,5 @@
   "forks_30d": 2,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 3
+  "snapshot_count": 4
 }

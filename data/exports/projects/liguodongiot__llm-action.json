@@ -19,11 +19,11 @@
   "pushed_at": "2026-10-14T14:28:31Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/liguodongiot.png",
-  "radar_score": 64.9,
-  "impact": 92.76,
+  "radar_score": 64.89,
+  "impact": 92.75,
   "velocity": 49.15,
   "health": 42.36,
-  "global_percentile": 8.71,
+  "global_percentile": 9.71,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "本项目旨在分享大模型相关技术原理以及实战经验（大模型工程化、大模型应用落地）",
@@ -38,5 +38,5 @@
   "forks_30d": 0,
   "days_since_last_push": 68,
   "freshness_score": 0.5066169923655895,
-  "snapshot_count": 2
+  "snapshot_count": 3
 }

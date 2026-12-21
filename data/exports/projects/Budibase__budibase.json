@@ -35,10 +35,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/Budibase.png",
   "radar_score": 72.73,
-  "impact": 92.77,
-  "velocity": 58.38,
+  "impact": 92.78,
+  "velocity": 58.37,
   "health": 60.75,
-  "global_percentile": 43.29,
+  "global_percentile": 45.57,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "AI agents, automations and apps that run your operations. Model agnostic.",
@@ -53,5 +53,5 @@
   "forks_30d": 2,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 4
+  "snapshot_count": 5
 }

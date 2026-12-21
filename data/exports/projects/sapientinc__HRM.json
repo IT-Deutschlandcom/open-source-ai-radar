@@ -11,7 +11,7 @@
     "reasoning"
   ],
   "stars": 12673,
-  "forks": 1804,
+  "forks": 1803,
   "open_issues": 61,
   "watchers": 267,
   "created_at": "2025-07-09T02:09:32Z",
@@ -22,7 +22,7 @@
   "impact": 89.42,
   "velocity": 51.25,
   "health": 39.23,
-  "global_percentile": 5.86,
+  "global_percentile": 6.71,
   "category": "LLM Frameworks",
   "sub_category": "serving",
   "summary": "Hierarchical Reasoning Model Official Release",
@@ -33,9 +33,9 @@
   "star_growth_rate_7d": 0.0,
   "star_growth_rate_30d": 0.0,
   "star_growth_acceleration": 1.0,
-  "forks_7d": -1,
-  "forks_30d": -1,
+  "forks_7d": -2,
+  "forks_30d": -2,
   "days_since_last_push": 264,
   "freshness_score": 0.07136126955638605,
-  "snapshot_count": 2
+  "snapshot_count": 3
 }

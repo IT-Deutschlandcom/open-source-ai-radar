@@ -21,11 +21,11 @@
   "pushed_at": "2026-12-14T07:16:32Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/cachethq.png",
-  "radar_score": 63.85,
+  "radar_score": 63.84,
   "impact": 90.06,
   "velocity": 41.73,
   "health": 52.86,
-  "global_percentile": 6.43,
+  "global_percentile": 7.43,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "🚦 Cachet, the open source, self-hosted status page system.",
@@ -40,5 +40,5 @@
   "forks_30d": 1,
   "days_since_last_push": 7,
   "freshness_score": 0.9323938199059483,
-  "snapshot_count": 2
+  "snapshot_count": 3
 }

@@ -25,11 +25,11 @@
   "pushed_at": "2026-12-18T21:41:20Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/AsyncFuncAI.png",
-  "radar_score": 74.22,
-  "impact": 89.35,
+  "radar_score": 74.12,
+  "impact": 89.34,
   "velocity": 64.93,
-  "health": 63.01,
-  "global_percentile": 55.71,
+  "health": 62.65,
+  "global_percentile": 56.14,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "Open Source DeepWiki: AI-Powered Wiki Generator for GitHub/Gitlab/Bitbucket Repositories. Join the discord: https://discord.gg/gMwThUMeme",
@@ -42,7 +42,7 @@
   "star_growth_acceleration": 1.0,
   "forks_7d": 2,
   "forks_30d": 2,
-  "days_since_last_push": 2,
-  "freshness_score": 0.9801986733067553,
-  "snapshot_count": 4
+  "days_since_last_push": 3,
+  "freshness_score": 0.9704455335485082,
+  "snapshot_count": 5
 }
