@@ -4,7 +4,18 @@
   "description": "Talk to any LLM with hands-free voice interaction, voice interruption, and Live2D avatar running locally across platforms",
   "language": "Python",
   "license": "NOASSERTION",
-  "topics": [],
+  "topics": [
+    "ai-vtuber",
+    "ai-waifu",
+    "ai",
+    "neuro-sama",
+    "chatbots",
+    "live2d",
+    "live2d-web",
+    "llm",
+    "ollama",
+    "ai-companion"
+  ],
   "stars": 15361,
   "forks": 1895,
   "open_issues": 116,
@@ -13,11 +24,11 @@
   "pushed_at": "2026-05-15T07:18:04Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Open-LLM-VTuber.png",
-  "radar_score": 61.17,
-  "impact": 88.92,
-  "velocity": 46.96,
+  "radar_score": 61.21,
+  "impact": 88.99,
+  "velocity": 46.97,
   "health": 36.69,
-  "global_percentile": 4.14,
+  "global_percentile": 1.57,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "Talk to any LLM with hands-free voice interaction, voice interruption, and Live2D avatar running locally across platforms",
@@ -32,5 +43,5 @@
   "forks_30d": 1,
   "days_since_last_push": 219,
   "freshness_score": 0.11191674861732888,
-  "snapshot_count": 2
+  "snapshot_count": 3
 }

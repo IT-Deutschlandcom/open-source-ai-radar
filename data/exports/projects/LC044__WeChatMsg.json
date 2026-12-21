@@ -4,7 +4,12 @@
   "description": "",
   "language": null,
   "license": null,
-  "topics": [],
+  "topics": [
+    "wechat",
+    "pyqt",
+    "chatgpt",
+    "llms"
+  ],
   "stars": 42381,
   "forks": 5424,
   "open_issues": 0,
@@ -13,11 +18,11 @@
   "pushed_at": "2025-12-30T13:31:16Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/LC044.png",
-  "radar_score": 58.88,
-  "impact": 95.88,
+  "radar_score": 58.89,
+  "impact": 95.9,
   "velocity": 39.04,
   "health": 27.47,
-  "global_percentile": 1.14,
+  "global_percentile": 0.43,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "",
@@ -28,9 +33,9 @@
   "star_growth_rate_7d": 0.0,
   "star_growth_rate_30d": 0.0,
   "star_growth_acceleration": 1.0,
-  "forks_7d": 0,
-  "forks_30d": 0,
+  "forks_7d": -1,
+  "forks_30d": -1,
   "days_since_last_push": 355,
   "freshness_score": 0.028724639654239423,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

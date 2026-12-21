@@ -4,7 +4,13 @@
   "description": "An AI-powered research assistant that performs iterative, deep research on any topic by combining search engines, web scraping, and large language models.  The goal of this repo is to provide the simplest implementation of a deep research agent - e.g. an agent that can refine its research direction overtime and deep dive into a topic.",
   "language": "TypeScript",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "agent",
+    "ai",
+    "gpt",
+    "o3-mini",
+    "research"
+  ],
   "stars": 19995,
   "forks": 2010,
   "open_issues": 71,
@@ -13,11 +19,11 @@
   "pushed_at": "2026-04-11T23:58:25Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/dzhng.png",
-  "radar_score": 63.71,
-  "impact": 90.15,
-  "velocity": 50.92,
-  "health": 39.32,
-  "global_percentile": 7.57,
+  "radar_score": 63.74,
+  "impact": 90.22,
+  "velocity": 50.94,
+  "health": 39.31,
+  "global_percentile": 5.43,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "An AI-powered research assistant that performs iterative, deep research on any topic by combining search engines, web scraping, and large language models.  The goal of this repo is to provide the simplest implementation of a deep research agent - e.g. an agent that can refine its research direction ",
@@ -30,7 +36,7 @@
   "star_growth_acceleration": 1.0,
   "forks_7d": 0,
   "forks_30d": 0,
-  "days_since_last_push": 252,
-  "freshness_score": 0.08045960674953244,
-  "snapshot_count": 2
+  "days_since_last_push": 253,
+  "freshness_score": 0.07965902028589801,
+  "snapshot_count": 3
 }

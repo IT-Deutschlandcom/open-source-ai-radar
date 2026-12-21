@@ -4,7 +4,17 @@
   "description": "Agent Reinforcement Trainer: train multi-step agents for real-world tasks using GRPO. Give your agents on-the-job training. Reinforcement learning for Qwen3.6, GPT-OSS, Llama, and more!",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "llms",
+    "lora",
+    "reinforcement-learning",
+    "agent",
+    "agentic-ai",
+    "grpo",
+    "rl",
+    "qwen",
+    "qwen3"
+  ],
   "stars": 10955,
   "forks": 1029,
   "open_issues": 67,
@@ -13,11 +23,11 @@
   "pushed_at": "2026-12-18T20:53:31Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/OpenPipe.png",
-  "radar_score": 70.5,
-  "impact": 84.79,
-  "velocity": 59.51,
+  "radar_score": 70.53,
+  "impact": 84.86,
+  "velocity": 59.53,
   "health": 63.01,
-  "global_percentile": 31.0,
+  "global_percentile": 28.57,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "Agent Reinforcement Trainer: train multi-step agents for real-world tasks using GRPO. Give your agents on-the-job training. Reinforcement learning for Qwen3.6, GPT-OSS, Llama, and more!",
@@ -32,5 +42,5 @@
   "forks_30d": 0,
   "days_since_last_push": 2,
   "freshness_score": 0.9801986733067553,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

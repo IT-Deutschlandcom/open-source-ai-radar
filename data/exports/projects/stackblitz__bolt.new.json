@@ -4,7 +4,12 @@
   "description": "Prompt, run, edit, and deploy full-stack web applications. -- bolt.new -- Help Center: https://support.bolt.new/ -- Community Support: https://discord.com/invite/stackblitz",
   "language": "TypeScript",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "anthropic",
+    "chatbot",
+    "webcontainers-api",
+    "ai-playground"
+  ],
   "stars": 16630,
   "forks": 14852,
   "open_issues": 0,
@@ -13,11 +18,11 @@
   "pushed_at": "2024-12-17T06:29:27Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/stackblitz.png",
-  "radar_score": 63.36,
-  "impact": 92.67,
+  "radar_score": 63.38,
+  "impact": 92.72,
   "velocity": 53.16,
   "health": 30.75,
-  "global_percentile": 7.0,
+  "global_percentile": 5.0,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "Prompt, run, edit, and deploy full-stack web applications. -- bolt.new -- Help Center: https://support.bolt.new/ -- Community Support: https://discord.com/invite/stackblitz",
@@ -32,5 +37,5 @@
   "forks_30d": 0,
   "days_since_last_push": 733,
   "freshness_score": 0.0006555735871256958,
-  "snapshot_count": 2
+  "snapshot_count": 3
 }

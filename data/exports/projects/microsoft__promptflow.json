@@ -4,7 +4,16 @@
   "description": "Build high-quality LLM apps - from prototyping, testing to production deployment and monitoring.",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "ai",
+    "llm",
+    "chatgpt",
+    "gpt",
+    "prompt",
+    "prompt-engineering",
+    "ai-application-development",
+    "ai-applications"
+  ],
   "stars": 11297,
   "forks": 1125,
   "open_issues": 61,
@@ -13,11 +22,11 @@
   "pushed_at": "2026-11-22T21:33:23Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/microsoft.png",
-  "radar_score": 65.06,
-  "impact": 86.29,
-  "velocity": 47.85,
+  "radar_score": 65.09,
+  "impact": 86.36,
+  "velocity": 47.86,
   "health": 55.18,
-  "global_percentile": 10.43,
+  "global_percentile": 8.71,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "Build high-quality LLM apps - from prototyping, testing to production deployment and monitoring.",
@@ -32,5 +41,5 @@
   "forks_30d": 0,
   "days_since_last_push": 28,
   "freshness_score": 0.7557837414557255,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

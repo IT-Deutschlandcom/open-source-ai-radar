@@ -5,7 +5,7 @@
     <link>https://erbharatmalhotra.github.io/open-source-ai-radar/</link>
     <description>Trending open-source AI projects ranked by velocity</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 02:21:45 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 04:15:42 +0000</lastBuildDate>
     <atom:link href="https://erbharatmalhotra.github.io/open-source-ai-radar/api/feed.xml"
                rel="self" type="application/rss+xml"/>
     <item>
@@ -15,6 +15,14 @@
       <category>MCP</category>
       <pubDate>2026-12-20T20:35:37Z</pubDate>
       <guid>https://github.com/ZhuLinsen/daily_stock_analysis</guid>
+    </item>
+    <item>
+      <title>walidboulanouar/freefall</title>
+      <link>https://github.com/walidboulanouar/freefall</link>
+      <description>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.</description>
+      <category>LLM Frameworks</category>
+      <pubDate>2026-12-21T03:58:22Z</pubDate>
+      <guid>https://github.com/walidboulanouar/freefall</guid>
     </item>
     <item>
       <title>NanmiCoder/cc-haha</title>
@@ -33,14 +41,6 @@
       <guid>https://github.com/BaaRai/ARTEX</guid>
     </item>
     <item>
-      <title>walidboulanouar/freefall</title>
-      <link>https://github.com/walidboulanouar/freefall</link>
-      <description>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.</description>
-      <category>LLM Frameworks</category>
-      <pubDate>2026-12-18T07:10:27Z</pubDate>
-      <guid>https://github.com/walidboulanouar/freefall</guid>
-    </item>
-    <item>
       <title>claude-code-best/claude-code</title>
       <link>https://github.com/claude-code-best/claude-code</link>
       <description>原汁原昧 Claude Code 可运行,可构建, 可调试版; 生产级工程化, 企业级可靠性; 安全无毒, 内存泄露修复</description>
@@ -49,27 +49,27 @@
       <guid>https://github.com/claude-code-best/claude-code</guid>
     </item>
     <item>
-      <title>Kuberwastaken/claurst</title>
-      <link>https://github.com/Kuberwastaken/claurst</link>
-      <description>Agentic Coding for Builders who Ship</description>
-      <category>AI Coding Tools</category>
-      <pubDate>2026-12-14T12:59:51Z</pubDate>
-      <guid>https://github.com/Kuberwastaken/claurst</guid>
-    </item>
-    <item>
       <title>rocketride-org/rocketride-server</title>
       <link>https://github.com/rocketride-org/rocketride-server</link>
       <description>RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.</description>
       <category>MCP</category>
-      <pubDate>2026-12-21T01:52:58Z</pubDate>
+      <pubDate>2026-12-21T04:08:24Z</pubDate>
       <guid>https://github.com/rocketride-org/rocketride-server</guid>
+    </item>
+    <item>
+      <title>wrong-nebula/sculta</title>
+      <link>https://github.com/wrong-nebula/sculta</link>
+      <description>A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server</description>
+      <category>MCP</category>
+      <pubDate>2026-12-21T03:32:08Z</pubDate>
+      <guid>https://github.com/wrong-nebula/sculta</guid>
     </item>
     <item>
       <title>kingcharleslzy-ai/dsh-purge</title>
       <link>https://github.com/kingcharleslzy-ai/dsh-purge</link>
       <description>dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。</description>
       <category>AI Safety & Alignment</category>
-      <pubDate>2026-12-20T23:58:35Z</pubDate>
+      <pubDate>2026-12-21T02:31:07Z</pubDate>
       <guid>https://github.com/kingcharleslzy-ai/dsh-purge</guid>
     </item>
     <item>
@@ -85,7 +85,7 @@
       <link>https://github.com/tangency-labs/solidcraft</link>
       <description>SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.</description>
       <category>MCP</category>
-      <pubDate>2026-12-21T02:13:51Z</pubDate>
+      <pubDate>2026-12-21T03:26:19Z</pubDate>
       <guid>https://github.com/tangency-labs/solidcraft</guid>
     </item>
     <item>
@@ -93,7 +93,7 @@
       <link>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</link>
       <description>A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-20T22:56:15Z</pubDate>
+      <pubDate>2026-12-21T02:38:08Z</pubDate>
       <guid>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</guid>
     </item>
     <item>
@@ -109,32 +109,8 @@
       <link>https://github.com/yetone/magpie</link>
       <description>Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-21T02:01:05Z</pubDate>
+      <pubDate>2026-12-21T04:04:00Z</pubDate>
       <guid>https://github.com/yetone/magpie</guid>
-    </item>
-    <item>
-      <title>wrong-nebula/sculta</title>
-      <link>https://github.com/wrong-nebula/sculta</link>
-      <description>A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server</description>
-      <category>MCP</category>
-      <pubDate>2026-12-14T15:15:39Z</pubDate>
-      <guid>https://github.com/wrong-nebula/sculta</guid>
-    </item>
-    <item>
-      <title>anhao/ai-pose-gallery-zh</title>
-      <link>https://github.com/anhao/ai-pose-gallery-zh</link>
-      <description>Open-source AI Character Reference Workbench (React/TS/Cloudflare Workers) &amp; ComfyUI Custom Node Plugin — Pose, Costume &amp; Portrait 3-in-1 studio with OpenAI GPT Image, Gemini, PixAI &amp; ComfyUI support </description>
-      <category>Uncategorized</category>
-      <pubDate>2026-12-19T07:51:30Z</pubDate>
-      <guid>https://github.com/anhao/ai-pose-gallery-zh</guid>
-    </item>
-    <item>
-      <title>Fei-Craft/DS-Bot</title>
-      <link>https://github.com/Fei-Craft/DS-Bot</link>
-      <description>A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.</description>
-      <category>LLM Frameworks</category>
-      <pubDate>2026-12-21T02:11:20Z</pubDate>
-      <guid>https://github.com/Fei-Craft/DS-Bot</guid>
     </item>
     <item>
       <title>wangzan101/Mika</title>
@@ -165,8 +141,32 @@
       <link>https://github.com/morluto/rea</link>
       <description>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools</description>
       <category>MCP</category>
-      <pubDate>2026-12-21T02:12:11Z</pubDate>
+      <pubDate>2026-12-21T02:46:44Z</pubDate>
       <guid>https://github.com/morluto/rea</guid>
+    </item>
+    <item>
+      <title>ccch1mneyyy/dsh-Go</title>
+      <link>https://github.com/ccch1mneyyy/dsh-Go</link>
+      <description>dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。</description>
+      <category>LLM Frameworks</category>
+      <pubDate>2026-12-21T03:28:41Z</pubDate>
+      <guid>https://github.com/ccch1mneyyy/dsh-Go</guid>
+    </item>
+    <item>
+      <title>Gathin23/cleanyourtv</title>
+      <link>https://github.com/Gathin23/cleanyourtv</link>
+      <description>Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-12-17T04:47:53Z</pubDate>
+      <guid>https://github.com/Gathin23/cleanyourtv</guid>
+    </item>
+    <item>
+      <title>sgl-project/sglang</title>
+      <link>https://github.com/sgl-project/sglang</link>
+      <description>SGLang is a high-performance serving framework for large language models and multimodal models.</description>
+      <category>LLM Frameworks</category>
+      <pubDate>2026-12-21T04:02:03Z</pubDate>
+      <guid>https://github.com/sgl-project/sglang</guid>
     </item>
   </channel>
 </rss>

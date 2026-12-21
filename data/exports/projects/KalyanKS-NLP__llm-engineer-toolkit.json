@@ -4,7 +4,13 @@
   "description": "A curated list of  120+ LLM libraries category wise. ",
   "language": null,
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "ai-engineer",
+    "generative-ai",
+    "large-language-models",
+    "llms",
+    "llm-engineer"
+  ],
   "stars": 11229,
   "forks": 1795,
   "open_issues": 7,
@@ -13,11 +19,11 @@
   "pushed_at": "2026-10-25T07:08:30Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/KalyanKS-NLP.png",
-  "radar_score": 62.95,
-  "impact": 88.21,
-  "velocity": 47.52,
+  "radar_score": 62.99,
+  "impact": 88.28,
+  "velocity": 47.54,
   "health": 44.14,
-  "global_percentile": 6.86,
+  "global_percentile": 4.43,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "A curated list of  120+ LLM libraries category wise. ",
@@ -32,5 +38,5 @@
   "forks_30d": 0,
   "days_since_last_push": 56,
   "freshness_score": 0.5712090638488149,
-  "snapshot_count": 1
+  "snapshot_count": 2
 }

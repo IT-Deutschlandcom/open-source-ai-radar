@@ -4,7 +4,13 @@
   "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "agent",
+    "gpt",
+    "llm",
+    "metagpt",
+    "multi-agent"
+  ],
   "stars": 71825,
   "forks": 9171,
   "open_issues": 12,
@@ -13,11 +19,11 @@
   "pushed_at": "2026-01-21T10:12:33Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/FoundationAgents.png",
-  "radar_score": 64.67,
-  "impact": 98.18,
-  "velocity": 48.63,
+  "radar_score": 64.62,
+  "impact": 98.19,
+  "velocity": 48.48,
   "health": 33.52,
-  "global_percentile": 9.71,
+  "global_percentile": 7.71,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
@@ -32,5 +38,5 @@
   "forks_30d": 0,
   "days_since_last_push": 333,
   "freshness_score": 0.0357931050676553,
-  "snapshot_count": 2
+  "snapshot_count": 3
 }

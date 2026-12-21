@@ -4,7 +4,15 @@
   "description": "Official code repo for the O'Reilly Book - \"Hands-On Large Language Models\"",
   "language": "Jupyter Notebook",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "artificial-intelligence",
+    "book",
+    "large-language-models",
+    "llm",
+    "llms",
+    "oreilly",
+    "oreilly-books"
+  ],
   "stars": 30707,
   "forks": 6949,
   "open_issues": 31,
@@ -13,11 +21,11 @@
   "pushed_at": "2026-04-24T10:20:08Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/HandsOnLLM.png",
-  "radar_score": 66.61,
-  "impact": 95.18,
-  "velocity": 53.37,
+  "radar_score": 66.62,
+  "impact": 95.2,
+  "velocity": 53.38,
   "health": 39.43,
-  "global_percentile": 14.71,
+  "global_percentile": 12.71,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "Official code repo for the O'Reilly Book - \"Hands-On Large Language Models\"",
@@ -32,5 +40,5 @@
   "forks_30d": 0,
   "days_since_last_push": 240,
   "freshness_score": 0.09071795328941251,
-  "snapshot_count": 2
+  "snapshot_count": 3
 }
