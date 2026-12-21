@@ -4,8 +4,11 @@
   "description": "GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use.",
   "language": "C++",
   "license": "MIT",
-  "topics": [],
-  "stars": 77330,
+  "topics": [
+    "llm-inference",
+    "ai-chat"
+  ],
+  "stars": 77331,
   "forks": 8246,
   "open_issues": 730,
   "watchers": 688,
@@ -17,7 +20,7 @@
   "impact": 98.15,
   "velocity": 53.12,
   "health": 38.75,
-  "global_percentile": 18.0,
+  "global_percentile": 17.29,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use.",
@@ -25,12 +28,12 @@
   "stars_7d": -6,
   "stars_30d": -6,
   "stars_90d": -6,
-  "star_growth_rate_7d": 0.0,
-  "star_growth_rate_30d": 0.0,
+  "star_growth_rate_7d": -6.0,
+  "star_growth_rate_30d": -6.0,
   "star_growth_acceleration": 1.0,
   "forks_7d": -2,
   "forks_30d": -2,
   "days_since_last_push": 572,
   "freshness_score": 0.003279710902343573,
-  "snapshot_count": 3
+  "snapshot_count": 4
 }
