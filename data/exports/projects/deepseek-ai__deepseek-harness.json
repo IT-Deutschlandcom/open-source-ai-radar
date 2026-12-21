@@ -4,14 +4,9 @@
   "description": "DeepSeek Harness: Everything is a Plugin.",
   "language": "TypeScript",
   "license": "MIT",
-  "topics": [
-    "cordis",
-    "dsh",
-    "dsh-plugin",
-    "ai-agents"
-  ],
-  "stars": 298148,
-  "forks": 37572,
+  "topics": [],
+  "stars": 298217,
+  "forks": 37579,
   "open_issues": 0,
   "watchers": 1212,
   "created_at": "2026-08-13T11:56:32Z",

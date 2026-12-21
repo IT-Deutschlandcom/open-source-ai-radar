@@ -4,14 +4,9 @@
   "description": "Examples and guides for using the OpenAI API",
   "language": "Jupyter Notebook",
   "license": "MIT",
-  "topics": [
-    "openai",
-    "chatgpt",
-    "gpt-4",
-    "openai-api"
-  ],
-  "stars": 78605,
-  "forks": 13208,
+  "topics": [],
+  "stars": 78615,
+  "forks": 13213,
   "open_issues": 98,
   "watchers": 1021,
   "created_at": "2022-03-11T02:08:53Z",

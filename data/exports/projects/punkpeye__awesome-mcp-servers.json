@@ -4,12 +4,9 @@
   "description": "A collection of MCP servers.",
   "language": null,
   "license": "MIT",
-  "topics": [
-    "ai",
-    "mcp"
-  ],
-  "stars": 99429,
-  "forks": 23370,
+  "topics": [],
+  "stars": 99438,
+  "forks": 23397,
   "open_issues": 0,
   "watchers": 59,
   "created_at": "2024-11-30T04:49:10Z",
