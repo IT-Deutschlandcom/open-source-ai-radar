@@ -1,5 +1,5 @@
 {
-  "detected_at": "2026-12-22T10:24:37.474566+00:00",
+  "detected_at": "2026-12-22T14:18:48.707926+00:00",
   "total_anomalies": 1,
   "by_type": {
     "star_spikes": 0,
@@ -12,8 +12,8 @@
   "fork_spikes": [
     {
       "repo_full_name": "arjun988/blender-skills",
-      "stars": 9009,
-      "forks": 751,
+      "stars": 9033,
+      "forks": 755,
       "language": "TypeScript",
       "url": "https://github.com/arjun988/blender-skills",
       "radar_score": 65.93,

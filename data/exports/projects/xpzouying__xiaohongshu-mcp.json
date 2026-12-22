@@ -4,12 +4,8 @@
   "description": "MCP for xiaohongshu.com",
   "language": "Go",
   "license": "Apache-2.0",
-  "topics": [
-    "mcp",
-    "mcp-server",
-    "xiaohongshu-mcp"
-  ],
-  "stars": 17844,
+  "topics": [],
+  "stars": 17847,
   "forks": 2609,
   "open_issues": 50,
   "watchers": 39,
