@@ -4,8 +4,14 @@
   "description": "A powerful tool for creating datasets for LLM fine-tuning 、RAG and Eval",
   "language": "JavaScript",
   "license": "NOASSERTION",
-  "topics": [],
-  "stars": 15189,
+  "topics": [
+    "dataset",
+    "javascript",
+    "llm",
+    "fine-tuning",
+    "rag"
+  ],
+  "stars": 15188,
   "forks": 1561,
   "open_issues": 121,
   "watchers": 67,
@@ -14,10 +20,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/ConardLi.png",
   "radar_score": 61.87,
-  "impact": 87.51,
-  "velocity": 50.68,
-  "health": 36.5,
-  "global_percentile": 2.86,
+  "impact": 87.54,
+  "velocity": 50.67,
+  "health": 36.49,
+  "global_percentile": 3.43,
   "category": "LLM Frameworks",
   "sub_category": "fine-tuning",
   "summary": "A powerful tool for creating datasets for LLM fine-tuning 、RAG and Eval",
@@ -30,7 +36,7 @@
   "star_growth_acceleration": 1.0,
   "forks_7d": 0,
   "forks_30d": 0,
-  "days_since_last_push": 234,
-  "freshness_score": 0.09632763823049303,
-  "snapshot_count": 3
+  "days_since_last_push": 235,
+  "freshness_score": 0.09536916221554961,
+  "snapshot_count": 4
 }

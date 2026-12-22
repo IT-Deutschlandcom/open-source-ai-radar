@@ -4,8 +4,11 @@
   "description": "Get started with building Fullstack Agents using Gemini 2.5 and LangGraph",
   "language": "Jupyter Notebook",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 18436,
+  "topics": [
+    "gemini",
+    "gemini-api"
+  ],
+  "stars": 18435,
   "forks": 3057,
   "open_issues": 29,
   "watchers": 117,
@@ -14,10 +17,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/google-gemini.png",
   "radar_score": 64.47,
-  "impact": 91.0,
-  "velocity": 51.49,
+  "impact": 91.01,
+  "velocity": 51.5,
   "health": 40.17,
-  "global_percentile": 7.86,
+  "global_percentile": 8.43,
   "category": "LLM Frameworks",
   "sub_category": "serving",
   "summary": "Get started with building Fullstack Agents using Gemini 2.5 and LangGraph",
@@ -25,12 +28,12 @@
   "stars_7d": 2,
   "stars_30d": 2,
   "stars_90d": 2,
-  "star_growth_rate_7d": 2.0,
-  "star_growth_rate_30d": 2.0,
+  "star_growth_rate_7d": 1.0,
+  "star_growth_rate_30d": 1.0,
   "star_growth_acceleration": 1.0,
   "forks_7d": -2,
   "forks_30d": -2,
   "days_since_last_push": 191,
   "freshness_score": 0.14808038659546244,
-  "snapshot_count": 5
+  "snapshot_count": 6
 }
