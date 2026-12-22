@@ -20,11 +20,11 @@
   "pushed_at": "2026-09-17T08:10:06Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/NielsRogge.png",
-  "radar_score": 61.32,
-  "impact": 88.23,
-  "velocity": 42.41,
-  "health": 44.76,
-  "global_percentile": 2.29,
+  "radar_score": 61.3,
+  "impact": 88.22,
+  "velocity": 42.4,
+  "health": 44.67,
+  "global_percentile": 3.57,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "This repository contains demos I made with the Transformers library by HuggingFace.",
@@ -37,7 +37,7 @@
   "star_growth_acceleration": 1.0,
   "forks_7d": -1,
   "forks_30d": -1,
-  "days_since_last_push": 95,
-  "freshness_score": 0.3867410234545012,
-  "snapshot_count": 3
+  "days_since_last_push": 96,
+  "freshness_score": 0.38289288597511206,
+  "snapshot_count": 4
 }

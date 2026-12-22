@@ -34,11 +34,11 @@
   "pushed_at": "2026-12-15T15:04:06Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Kong.png",
-  "radar_score": 73.28,
+  "radar_score": 73.27,
   "impact": 96.93,
   "velocity": 54.59,
   "health": 61.6,
-  "global_percentile": 48.0,
+  "global_percentile": 49.43,
   "category": "MCP",
   "sub_category": "server",
   "summary": "🦍 The API and AI Gateway",
@@ -53,5 +53,5 @@
   "forks_30d": 1,
   "days_since_last_push": 6,
   "freshness_score": 0.9417645335842487,
-  "snapshot_count": 5
+  "snapshot_count": 6
 }

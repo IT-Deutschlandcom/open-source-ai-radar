@@ -20,11 +20,11 @@
   "pushed_at": "2026-12-21T02:02:04Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/MemPalace.png",
-  "radar_score": 79.49,
+  "radar_score": 79.48,
   "impact": 97.25,
   "velocity": 70.69,
   "health": 63.38,
-  "global_percentile": 95.86,
+  "global_percentile": 96.0,
   "category": "MCP",
   "sub_category": "",
   "summary": "The best-benchmarked open-source AI memory system. And it's free.",
@@ -39,6 +39,6 @@
   "forks_30d": 9,
   "days_since_last_push": 1,
   "freshness_score": 0.9900498337491681,
-  "snapshot_count": 7,
+  "snapshot_count": 8,
   "why_trending": "Steady growth with 27 new stars this week. Above-average growth velocity. Active in the MCP category."
 }

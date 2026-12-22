@@ -34,9 +34,9 @@
   "owner_avatar": "https://github.com/kyegomez.png",
   "radar_score": 65.77,
   "impact": 90.87,
-  "velocity": 55.65,
+  "velocity": 55.66,
   "health": 39.79,
-  "global_percentile": 10.29,
+  "global_percentile": 10.43,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "A theoretical reconstruction of the Claude Mythos architecture, built from first principles using the available research literature.",
@@ -51,5 +51,5 @@
   "forks_30d": -3,
   "days_since_last_push": 212,
   "freshness_score": 0.12003162851145673,
-  "snapshot_count": 4
+  "snapshot_count": 5
 }

@@ -27,9 +27,9 @@
   "owner_avatar": "https://github.com/ymcui.png",
   "radar_score": 57.75,
   "impact": 90.91,
-  "velocity": 36.84,
+  "velocity": 36.83,
   "health": 33.97,
-  "global_percentile": 0.71,
+  "global_percentile": 1.43,
   "category": "LLM Frameworks",
   "sub_category": "fine-tuning",
   "summary": "中文LLaMA&Alpaca大语言模型+本地CPU/GPU训练部署 (Chinese LLaMA & Alpaca LLMs)",
@@ -44,5 +44,5 @@
   "forks_30d": -1,
   "days_since_last_push": 247,
   "freshness_score": 0.08458485900156469,
-  "snapshot_count": 2
+  "snapshot_count": 3
 }
