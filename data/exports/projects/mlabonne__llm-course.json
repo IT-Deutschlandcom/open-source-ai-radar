@@ -4,8 +4,14 @@
   "description": "Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.",
   "language": null,
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 85905,
+  "topics": [
+    "course",
+    "llm",
+    "machine-learning",
+    "roadmap",
+    "large-language-models"
+  ],
+  "stars": 85906,
   "forks": 9991,
   "open_issues": 67,
   "watchers": 762,
@@ -13,11 +19,11 @@
   "pushed_at": "2026-02-05T13:09:26Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/mlabonne.png",
-  "radar_score": 65.75,
+  "radar_score": 65.76,
   "impact": 98.49,
   "velocity": 51.34,
   "health": 33.56,
-  "global_percentile": 11.0,
+  "global_percentile": 10.14,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.",
@@ -32,5 +38,5 @@
   "forks_30d": 5,
   "days_since_last_push": 319,
   "freshness_score": 0.04117187093906774,
-  "snapshot_count": 6
+  "snapshot_count": 7
 }

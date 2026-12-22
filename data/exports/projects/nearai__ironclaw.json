@@ -4,7 +4,13 @@
   "description": "IronClaw is an Agent OS focused on privacy, security and extensibility",
   "language": "Rust",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "codeact",
+    "openclaw",
+    "rlm",
+    "rust",
+    "wasm"
+  ],
   "stars": 12728,
   "forks": 1479,
   "open_issues": 1379,
@@ -13,11 +19,11 @@
   "pushed_at": "2026-11-09T17:36:48Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/nearai.png",
-  "radar_score": 67.76,
-  "impact": 86.8,
+  "radar_score": 67.78,
+  "impact": 86.85,
   "velocity": 59.78,
   "health": 48.46,
-  "global_percentile": 17.86,
+  "global_percentile": 16.71,
   "category": "AI Coding Tools",
   "sub_category": "code review",
   "summary": "IronClaw is an Agent OS focused on privacy, security and extensibility",
@@ -32,5 +38,5 @@
   "forks_30d": 0,
   "days_since_last_push": 42,
   "freshness_score": 0.6570468198150567,
-  "snapshot_count": 4
+  "snapshot_count": 5
 }

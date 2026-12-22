@@ -4,7 +4,11 @@
   "description": "Embeddable Postgres with real-time, reactive bindings.",
   "language": "TypeScript",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "database",
+    "postgres",
+    "wasm"
+  ],
   "stars": 16474,
   "forks": 505,
   "open_issues": 121,
@@ -13,11 +17,11 @@
   "pushed_at": "2026-12-22T01:05:21Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/electric-sql.png",
-  "radar_score": 69.44,
-  "impact": 84.63,
-  "velocity": 59.4,
+  "radar_score": 69.48,
+  "impact": 84.7,
+  "velocity": 59.42,
   "health": 59.2,
-  "global_percentile": 23.57,
+  "global_percentile": 22.14,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "Embeddable Postgres with real-time, reactive bindings.",
@@ -32,5 +36,5 @@
   "forks_30d": 2,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 4
+  "snapshot_count": 5
 }

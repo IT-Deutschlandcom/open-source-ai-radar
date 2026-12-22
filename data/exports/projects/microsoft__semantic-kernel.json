@@ -4,7 +4,13 @@
   "description": "Integrate cutting-edge LLM technology quickly and easily into your apps",
   "language": "C#",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "ai",
+    "artificial-intelligence",
+    "llm",
+    "openai",
+    "sdk"
+  ],
   "stars": 28902,
   "forks": 4933,
   "open_issues": 130,
@@ -13,11 +19,11 @@
   "pushed_at": "2026-12-21T22:24:29Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/microsoft.png",
-  "radar_score": 76.12,
-  "impact": 94.62,
-  "velocity": 64.34,
-  "health": 63.01,
-  "global_percentile": 72.0,
+  "radar_score": 76.84,
+  "impact": 94.64,
+  "velocity": 65.84,
+  "health": 63.75,
+  "global_percentile": 78.0,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "Integrate cutting-edge LLM technology quickly and easily into your apps",
@@ -30,7 +36,7 @@
   "star_growth_acceleration": 1.0,
   "forks_7d": 0,
   "forks_30d": 0,
-  "days_since_last_push": 2,
-  "freshness_score": 0.9801986733067553,
-  "snapshot_count": 4
+  "days_since_last_push": 0,
+  "freshness_score": 1.0,
+  "snapshot_count": 5
 }

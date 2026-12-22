@@ -13,11 +13,11 @@
   "pushed_at": "2026-09-23T19:56:36Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/virattt.png",
-  "radar_score": 65.74,
-  "impact": 93.14,
-  "velocity": 53.29,
+  "radar_score": 65.75,
+  "impact": 93.16,
+  "velocity": 53.3,
   "health": 39.33,
-  "global_percentile": 10.71,
+  "global_percentile": 9.86,
   "category": "AI Agents",
   "sub_category": "research agent",
   "summary": "An autonomous agent for deep financial research",
@@ -32,5 +32,5 @@
   "forks_30d": 2,
   "days_since_last_push": 89,
   "freshness_score": 0.4106557527523455,
-  "snapshot_count": 4
+  "snapshot_count": 5
 }

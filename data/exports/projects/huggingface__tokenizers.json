@@ -4,8 +4,16 @@
   "description": "💥 Fast State-of-the-Art Tokenizers optimized for Research and Production",
   "language": "Rust",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 11448,
+  "topics": [
+    "nlp",
+    "natural-language-processing",
+    "natural-language-understanding",
+    "language-model",
+    "transformers",
+    "bert",
+    "gpt"
+  ],
+  "stars": 11447,
   "forks": 1330,
   "open_issues": 88,
   "watchers": 121,
@@ -13,11 +21,11 @@
   "pushed_at": "2026-12-21T20:41:07Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/huggingface.png",
-  "radar_score": 69.11,
-  "impact": 87.15,
-  "velocity": 52.33,
+  "radar_score": 69.13,
+  "impact": 87.19,
+  "velocity": 52.34,
   "health": 63.75,
-  "global_percentile": 21.43,
+  "global_percentile": 20.57,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "💥 Fast State-of-the-Art Tokenizers optimized for Research and Production",
@@ -32,5 +40,5 @@
   "forks_30d": -1,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 3
+  "snapshot_count": 4
 }
