@@ -6,7 +6,7 @@
   "license": "Apache-2.0",
   "topics": [],
   "stars": 28204,
-  "forks": 3544,
+  "forks": 3545,
   "open_issues": 0,
   "watchers": 74,
   "created_at": "2026-10-16T07:47:23Z",
@@ -17,7 +17,7 @@
   "impact": 91.71,
   "velocity": 58.27,
   "health": 56.2,
-  "global_percentile": 31.86,
+  "global_percentile": 33.0,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
@@ -28,9 +28,9 @@
   "star_growth_rate_7d": 16.5,
   "star_growth_rate_30d": 16.5,
   "star_growth_acceleration": 1.0,
-  "forks_7d": 14,
-  "forks_30d": 14,
+  "forks_7d": 15,
+  "forks_30d": 15,
   "days_since_last_push": 6,
   "freshness_score": 0.9417645335842487,
-  "snapshot_count": 9
+  "snapshot_count": 10
 }

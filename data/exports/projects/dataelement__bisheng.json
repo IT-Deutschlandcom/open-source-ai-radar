@@ -34,10 +34,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/dataelement.png",
   "radar_score": 70.47,
-  "impact": 90.38,
+  "impact": 90.37,
   "velocity": 56.39,
   "health": 58.35,
-  "global_percentile": 28.0,
+  "global_percentile": 28.86,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents, workflows, RAG and knowledge management, desktop agent integration, and vibecoding app hosting with unified model management, evaluation, observability, access control, a",
@@ -52,5 +52,5 @@
   "forks_30d": 8,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 8
+  "snapshot_count": 9
 }

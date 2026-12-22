@@ -38,7 +38,7 @@
   "impact": 85.1,
   "velocity": 54.89,
   "health": 55.18,
-  "global_percentile": 15.86,
+  "global_percentile": 15.29,
   "category": "RAG",
   "sub_category": "vector database",
   "summary": "Code search MCP for Claude Code. Make entire codebase the context for any coding agent.",
@@ -53,5 +53,5 @@
   "forks_30d": -1,
   "days_since_last_push": 28,
   "freshness_score": 0.7557837414557255,
-  "snapshot_count": 5
+  "snapshot_count": 6
 }

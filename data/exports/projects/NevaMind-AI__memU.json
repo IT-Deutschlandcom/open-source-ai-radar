@@ -25,10 +25,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/NevaMind-AI.png",
   "radar_score": 72.34,
-  "impact": 86.4,
+  "impact": 86.39,
   "velocity": 64.56,
   "health": 60.75,
-  "global_percentile": 38.86,
+  "global_percentile": 40.86,
   "category": "MCP",
   "sub_category": "",
   "summary": "Personal memory across agents",
@@ -43,5 +43,5 @@
   "forks_30d": 0,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 9
+  "snapshot_count": 10
 }

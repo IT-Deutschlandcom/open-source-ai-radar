@@ -20,7 +20,7 @@
   "impact": 91.01,
   "velocity": 51.5,
   "health": 40.17,
-  "global_percentile": 8.43,
+  "global_percentile": 7.0,
   "category": "LLM Frameworks",
   "sub_category": "serving",
   "summary": "Get started with building Fullstack Agents using Gemini 2.5 and LangGraph",
@@ -35,5 +35,5 @@
   "forks_30d": -2,
   "days_since_last_push": 191,
   "freshness_score": 0.14808038659546244,
-  "snapshot_count": 6
+  "snapshot_count": 7
 }

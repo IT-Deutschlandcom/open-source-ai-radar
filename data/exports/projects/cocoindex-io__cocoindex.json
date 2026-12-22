@@ -38,7 +38,7 @@
   "impact": 84.25,
   "velocity": 61.4,
   "health": 63.75,
-  "global_percentile": 31.86,
+  "global_percentile": 33.0,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "Incremental engine for long horizon agents 🌟 Star if you like it!",
@@ -53,5 +53,5 @@
   "forks_30d": 4,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 7
+  "snapshot_count": 8
 }

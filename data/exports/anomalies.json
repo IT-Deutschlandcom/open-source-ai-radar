@@ -1,31 +1,15 @@
 {
-  "detected_at": "2026-12-22T16:15:13.279654+00:00",
-  "total_anomalies": 1,
+  "detected_at": "2026-12-22T22:17:05.684929+00:00",
+  "total_anomalies": 0,
   "by_type": {
     "star_spikes": 0,
-    "fork_spikes": 1,
+    "fork_spikes": 0,
     "score_jumps": 0,
     "velocity_anomalies": 0,
     "health_drops": 0
   },
   "star_spikes": [],
-  "fork_spikes": [
-    {
-      "repo_full_name": "omnigent-ai/omnigent",
-      "stars": 11897,
-      "forks": 2045,
-      "language": "Python",
-      "url": "https://github.com/omnigent-ai/omnigent",
-      "radar_score": 74.7,
-      "metric": "forks",
-      "current_rate": 1.4,
-      "normal_rate": 0.3,
-      "deviation": 4.3,
-      "forks_7d": 10,
-      "forks_30d": 10,
-      "anomaly_type": "fork_spikes"
-    }
-  ],
+  "fork_spikes": [],
   "score_jumps": [],
   "velocity_anomalies": [],
   "health_drops": []

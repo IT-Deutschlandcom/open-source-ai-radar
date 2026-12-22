@@ -27,10 +27,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/eosphoros-ai.png",
   "radar_score": 73.1,
-  "impact": 91.8,
-  "velocity": 59.95,
+  "impact": 91.79,
+  "velocity": 59.96,
   "health": 61.6,
-  "global_percentile": 46.71,
+  "global_percentile": 48.0,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "Open-Source Product for Controlled Data Agents",
@@ -45,5 +45,5 @@
   "forks_30d": 6,
   "days_since_last_push": 6,
   "freshness_score": 0.9417645335842487,
-  "snapshot_count": 7
+  "snapshot_count": 8
 }

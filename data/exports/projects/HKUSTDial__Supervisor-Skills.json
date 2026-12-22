@@ -26,7 +26,7 @@
   "impact": 84.71,
   "velocity": 50.67,
   "health": 53.2,
-  "global_percentile": 9.43,
+  "global_percentile": 7.86,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。",
@@ -41,5 +41,5 @@
   "forks_30d": 6,
   "days_since_last_push": 6,
   "freshness_score": 0.9417645335842487,
-  "snapshot_count": 9
+  "snapshot_count": 10
 }

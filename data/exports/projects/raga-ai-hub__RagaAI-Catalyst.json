@@ -30,7 +30,7 @@
   "impact": 88.02,
   "velocity": 49.46,
   "health": 38.98,
-  "global_percentile": 3.86,
+  "global_percentile": 4.0,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "Python SDK for Agent AI Observability, Monitoring and Evaluation Framework. Includes features like agent, llm and tools tracing, debugging multi-agentic system, self-hosted dashboard and advanced analytics with timeline and execution graph view ",
@@ -45,5 +45,5 @@
   "forks_30d": -3,
   "days_since_last_push": 314,
   "freshness_score": 0.043282797901965896,
-  "snapshot_count": 4
+  "snapshot_count": 5
 }

@@ -38,7 +38,7 @@
   "impact": 90.35,
   "velocity": 49.36,
   "health": 56.37,
-  "global_percentile": 17.57,
+  "global_percentile": 16.86,
   "category": "RAG",
   "sub_category": "vector database",
   "summary": "Open Source alternative to Algolia + Pinecone and an Easier-to-Use alternative to ElasticSearch ⚡ 🔍 ✨ Fast, typo tolerant, in-memory fuzzy Search Engine for building delightful search experiences",
@@ -53,5 +53,5 @@
   "forks_30d": 0,
   "days_since_last_push": 8,
   "freshness_score": 0.9231163463866358,
-  "snapshot_count": 5
+  "snapshot_count": 6
 }

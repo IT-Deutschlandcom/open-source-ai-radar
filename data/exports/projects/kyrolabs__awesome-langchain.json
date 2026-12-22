@@ -4,7 +4,13 @@
   "description": "😎 Awesome list of tools and projects with the awesome LangChain framework",
   "language": null,
   "license": "CC0-1.0",
-  "topics": [],
+  "topics": [
+    "ai",
+    "awesome",
+    "awesome-list",
+    "langchain",
+    "llm"
+  ],
   "stars": 9619,
   "forks": 1034,
   "open_issues": 0,
@@ -13,11 +19,11 @@
   "pushed_at": "2026-12-03T03:56:58Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/kyrolabs.png",
-  "radar_score": 59.14,
-  "impact": 85.67,
-  "velocity": 33.81,
+  "radar_score": 59.15,
+  "impact": 85.69,
+  "velocity": 33.8,
   "health": 52.15,
-  "global_percentile": 1.86,
+  "global_percentile": 1.71,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "😎 Awesome list of tools and projects with the awesome LangChain framework",
@@ -32,5 +38,5 @@
   "forks_30d": 1,
   "days_since_last_push": 19,
   "freshness_score": 0.8269591339433623,
-  "snapshot_count": 3
+  "snapshot_count": 4
 }

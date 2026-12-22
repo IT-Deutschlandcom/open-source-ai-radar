@@ -19,11 +19,11 @@
   "pushed_at": "2026-12-05T22:34:41Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/n8n-io.png",
-  "radar_score": 65.12,
+  "radar_score": 65.11,
   "impact": 91.34,
   "velocity": 43.79,
   "health": 53.02,
-  "global_percentile": 9.86,
+  "global_percentile": 8.29,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "The Self-hosted AI Starter Kit is an open-source template that quickly sets up a local AI environment. Curated by n8n, it provides essential tools for creating secure, self-hosted AI workflows.",
@@ -38,5 +38,5 @@
   "forks_30d": 1,
   "days_since_last_push": 16,
   "freshness_score": 0.8521437889662113,
-  "snapshot_count": 3
+  "snapshot_count": 4
 }
