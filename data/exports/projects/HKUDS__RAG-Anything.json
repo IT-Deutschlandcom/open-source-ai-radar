@@ -4,11 +4,8 @@
   "description": "\"RAG-Anything: All-in-One RAG Framework\"",
   "language": "Python",
   "license": "MIT",
-  "topics": [
-    "multi-modal-rag",
-    "retrieval-augmented-generation"
-  ],
-  "stars": 25765,
+  "topics": [],
+  "stars": 25767,
   "forks": 3018,
   "open_issues": 77,
   "watchers": 121,
