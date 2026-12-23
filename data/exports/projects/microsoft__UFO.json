@@ -4,7 +4,14 @@
   "description": "UFO³: Weaving the Digital Agent Galaxy",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "agent",
+    "automation",
+    "copilot",
+    "gui",
+    "llm",
+    "windows"
+  ],
   "stars": 10250,
   "forks": 1111,
   "open_issues": 51,
@@ -13,11 +20,11 @@
   "pushed_at": "2026-10-30T21:40:57Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/microsoft.png",
-  "radar_score": 63.5,
-  "impact": 87.79,
-  "velocity": 45.35,
-  "health": 50.04,
-  "global_percentile": 7.14,
+  "radar_score": 63.48,
+  "impact": 87.84,
+  "velocity": 45.37,
+  "health": 49.87,
+  "global_percentile": 5.43,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "UFO³: Weaving the Digital Agent Galaxy",
@@ -30,7 +37,7 @@
   "star_growth_acceleration": 1.0,
   "forks_7d": 3,
   "forks_30d": 3,
-  "days_since_last_push": 53,
-  "freshness_score": 0.5886049696783552,
-  "snapshot_count": 6
+  "days_since_last_push": 54,
+  "freshness_score": 0.5827482523739896,
+  "snapshot_count": 7
 }

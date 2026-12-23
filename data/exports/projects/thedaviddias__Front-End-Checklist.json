@@ -22,7 +22,7 @@
     "rules"
   ],
   "stars": 75072,
-  "forks": 6774,
+  "forks": 6773,
   "open_issues": 10,
   "watchers": 1415,
   "created_at": "2017-10-16T10:12:36Z",
@@ -33,7 +33,7 @@
   "impact": 98.08,
   "velocity": 51.52,
   "health": 52.72,
-  "global_percentile": 27.14,
+  "global_percentile": 28.29,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "🗂 The essential checklist for modern web development, for humans and AI agents",
@@ -44,9 +44,9 @@
   "star_growth_rate_7d": 3.3333333333333335,
   "star_growth_rate_30d": 3.3333333333333335,
   "star_growth_acceleration": 1.0,
-  "forks_7d": 1,
-  "forks_30d": 1,
+  "forks_7d": 0,
+  "forks_30d": 0,
   "days_since_last_push": 17,
   "freshness_score": 0.8436648165963837,
-  "snapshot_count": 9
+  "snapshot_count": 10
 }

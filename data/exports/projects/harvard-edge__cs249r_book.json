@@ -29,14 +29,14 @@
   "open_issues": 0,
   "watchers": 205,
   "created_at": "2023-09-06T19:31:06Z",
-  "pushed_at": "2026-12-23T12:27:42Z",
+  "pushed_at": "2026-12-23T18:23:59Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/harvard-edge.png",
   "radar_score": 69.89,
   "impact": 94.11,
-  "velocity": 52.6,
+  "velocity": 52.59,
   "health": 55.35,
-  "global_percentile": 23.86,
+  "global_percentile": 24.29,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai",
@@ -51,5 +51,5 @@
   "forks_30d": 0,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 12
+  "snapshot_count": 13
 }

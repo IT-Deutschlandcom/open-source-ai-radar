@@ -23,11 +23,11 @@
   "pushed_at": "2026-12-23T16:01:40Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/m1k1o.png",
-  "radar_score": 71.88,
+  "radar_score": 71.87,
   "impact": 90.32,
-  "velocity": 56.6,
+  "velocity": 56.59,
   "health": 63.75,
-  "global_percentile": 35.43,
+  "global_percentile": 37.14,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "A self hosted virtual browser that runs in docker and uses WebRTC.",
@@ -42,5 +42,5 @@
   "forks_30d": -4,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 11
+  "snapshot_count": 12
 }

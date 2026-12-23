@@ -29,10 +29,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/adongwanai.png",
   "radar_score": 67.25,
-  "impact": 84.69,
-  "velocity": 54.47,
+  "impact": 84.68,
+  "velocity": 54.46,
   "health": 57.25,
-  "global_percentile": 16.0,
+  "global_percentile": 15.71,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行大模型",
@@ -47,5 +47,5 @@
   "forks_30d": 10,
   "days_since_last_push": 3,
   "freshness_score": 0.9704455335485082,
-  "snapshot_count": 13
+  "snapshot_count": 14
 }

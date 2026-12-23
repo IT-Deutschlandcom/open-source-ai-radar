@@ -34,11 +34,11 @@
   "pushed_at": "2026-12-22T05:35:56Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/casdoor.png",
-  "radar_score": 70.64,
+  "radar_score": 70.65,
   "impact": 88.5,
   "velocity": 55.43,
   "health": 63.38,
-  "global_percentile": 28.57,
+  "global_percentile": 30.14,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth server with web UI supporting OpenClaw, MCP, OAuth, OIDC, SAML, CAS, LDAP, SCIM, WebAuthn, TOTP, MFA, Face ID, Google Workspace, Azure AD",
@@ -53,5 +53,5 @@
   "forks_30d": 10,
   "days_since_last_push": 1,
   "freshness_score": 0.9900498337491681,
-  "snapshot_count": 11
+  "snapshot_count": 12
 }

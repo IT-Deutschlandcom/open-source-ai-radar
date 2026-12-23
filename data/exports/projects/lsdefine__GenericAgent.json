@@ -33,7 +33,7 @@
   "impact": 86.38,
   "velocity": 68.26,
   "health": 63.01,
-  "global_percentile": 54.57,
+  "global_percentile": 55.29,
   "category": "AI Agents",
   "sub_category": "task agent",
   "summary": "Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption",
@@ -48,5 +48,5 @@
   "forks_30d": 1,
   "days_since_last_push": 2,
   "freshness_score": 0.9801986733067553,
-  "snapshot_count": 13
+  "snapshot_count": 14
 }

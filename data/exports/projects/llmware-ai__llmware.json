@@ -16,7 +16,7 @@
     "openvino"
   ],
   "stars": 14824,
-  "forks": 2912,
+  "forks": 2911,
   "open_issues": 73,
   "watchers": 58,
   "created_at": "2023-09-29T15:19:06Z",
@@ -27,7 +27,7 @@
   "impact": 88.44,
   "velocity": 50.69,
   "health": 45.95,
-  "global_percentile": 8.57,
+  "global_percentile": 7.43,
   "category": "RAG",
   "sub_category": "rag framework",
   "summary": "Unified framework for building enterprise RAG pipelines with small, specialized models",
@@ -38,9 +38,9 @@
   "star_growth_rate_7d": 0.6666666666666666,
   "star_growth_rate_30d": 0.6666666666666666,
   "star_growth_acceleration": 1.0,
-  "forks_7d": -1,
-  "forks_30d": -1,
+  "forks_7d": -2,
+  "forks_30d": -2,
   "days_since_last_push": 83,
   "freshness_score": 0.43604928632153556,
-  "snapshot_count": 7
+  "snapshot_count": 8
 }

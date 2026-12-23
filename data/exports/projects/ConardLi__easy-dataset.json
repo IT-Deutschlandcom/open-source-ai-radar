@@ -23,7 +23,7 @@
   "impact": 87.62,
   "velocity": 50.66,
   "health": 36.48,
-  "global_percentile": 3.14,
+  "global_percentile": 3.43,
   "category": "LLM Frameworks",
   "sub_category": "fine-tuning",
   "summary": "A powerful tool for creating datasets for LLM fine-tuning 、RAG and Eval",
@@ -38,5 +38,5 @@
   "forks_30d": 0,
   "days_since_last_push": 236,
   "freshness_score": 0.09442022319630235,
-  "snapshot_count": 8
+  "snapshot_count": 9
 }

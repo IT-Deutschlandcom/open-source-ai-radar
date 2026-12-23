@@ -18,7 +18,7 @@
     "rag"
   ],
   "stars": 80989,
-  "forks": 8843,
+  "forks": 8841,
   "open_issues": 193,
   "watchers": 758,
   "created_at": "2022-12-16T16:04:50Z",
@@ -29,7 +29,7 @@
   "impact": 98.3,
   "velocity": 52.34,
   "health": 39.09,
-  "global_percentile": 16.86,
+  "global_percentile": 16.43,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
@@ -40,9 +40,9 @@
   "star_growth_rate_7d": 17.333333333333332,
   "star_growth_rate_30d": 17.333333333333332,
   "star_growth_acceleration": 1.0,
-  "forks_7d": 2,
-  "forks_30d": 2,
-  "days_since_last_push": 286,
-  "freshness_score": 0.05726876026546736,
-  "snapshot_count": 12
+  "forks_7d": 0,
+  "forks_30d": 0,
+  "days_since_last_push": 287,
+  "freshness_score": 0.0566989265798469,
+  "snapshot_count": 13
 }

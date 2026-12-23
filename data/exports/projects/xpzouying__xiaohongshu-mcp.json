@@ -21,7 +21,7 @@
   "impact": 88.04,
   "velocity": 64.23,
   "health": 63.01,
-  "global_percentile": 48.57,
+  "global_percentile": 50.0,
   "category": "MCP",
   "sub_category": "server",
   "summary": "MCP for xiaohongshu.com",
@@ -36,5 +36,5 @@
   "forks_30d": 5,
   "days_since_last_push": 2,
   "freshness_score": 0.9801986733067553,
-  "snapshot_count": 12
+  "snapshot_count": 13
 }
