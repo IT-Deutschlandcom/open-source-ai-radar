@@ -255,6 +255,21 @@
       "top_project": "ultralytics/yolov5",
       "trend": "declining",
       "momentum_score": 0.0
+    },
+    {
+      "id": 216,
+      "category": "Multimodal AI",
+      "timestamp": "2026-12-23T14:18:12.798699+00:00",
+      "total_tracked": 48,
+      "new_this_period": 0,
+      "avg_stars": 7741.0,
+      "avg_growth_rate": 0.0,
+      "avg_velocity": 52.8,
+      "avg_health": 52.0,
+      "total_stars": 371566,
+      "top_project": "ultralytics/yolov5",
+      "trend": "declining",
+      "momentum_score": 0.0
     }
   ]
 }

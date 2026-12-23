@@ -4,12 +4,8 @@
   "description": "Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.",
   "language": "TypeScript",
   "license": "MIT",
-  "topics": [
-    "agent",
-    "dsh-plugin",
-    "browser-use"
-  ],
-  "stars": 11200,
+  "topics": [],
+  "stars": 11204,
   "forks": 842,
   "open_issues": 56,
   "watchers": 30,

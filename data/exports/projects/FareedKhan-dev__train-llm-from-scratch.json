@@ -4,15 +4,8 @@
   "description": "A straightforward method for training your LLM, from downloading data to generating text.",
   "language": "Python",
   "license": "MIT",
-  "topics": [
-    "gemini",
-    "large-language-models",
-    "llm",
-    "openai",
-    "training",
-    "transformers"
-  ],
-  "stars": 13657,
+  "topics": [],
+  "stars": 13658,
   "forks": 1891,
   "open_issues": 1,
   "watchers": 91,

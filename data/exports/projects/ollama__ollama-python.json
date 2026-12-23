@@ -4,11 +4,8 @@
   "description": "Ollama Python library",
   "language": "Python",
   "license": "MIT",
-  "topics": [
-    "ollama",
-    "python"
-  ],
-  "stars": 10838,
+  "topics": [],
+  "stars": 10839,
   "forks": 1283,
   "open_issues": 117,
   "watchers": 80,
