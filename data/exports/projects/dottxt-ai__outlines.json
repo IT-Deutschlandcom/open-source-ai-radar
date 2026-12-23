@@ -4,7 +4,16 @@
   "description": "Structured Outputs",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "generative-ai",
+    "llms",
+    "prompt-engineering",
+    "symbolic-ai",
+    "cfg",
+    "json",
+    "regex",
+    "structured-generation"
+  ],
   "stars": 16066,
   "forks": 937,
   "open_issues": 106,
@@ -13,11 +22,11 @@
   "pushed_at": "2026-12-01T20:01:07Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/dottxt-ai.png",
-  "radar_score": 65.95,
-  "impact": 85.99,
+  "radar_score": 65.96,
+  "impact": 86.03,
   "velocity": 49.43,
   "health": 56.99,
-  "global_percentile": 10.86,
+  "global_percentile": 11.57,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "Structured Outputs",
@@ -32,5 +41,5 @@
   "forks_30d": 2,
   "days_since_last_push": 21,
   "freshness_score": 0.8105842459701871,
-  "snapshot_count": 6
+  "snapshot_count": 7
 }

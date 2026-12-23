@@ -4,7 +4,18 @@
   "description": "🚀 Fast and lightweight sandboxes for your apps and AI agents",
   "language": "Rust",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "webassembly",
+    "wasm",
+    "wasi",
+    "emscripten",
+    "rust",
+    "windows",
+    "macos",
+    "linux",
+    "wasmer",
+    "wasix"
+  ],
   "stars": 21328,
   "forks": 1052,
   "open_issues": 143,
@@ -13,11 +24,11 @@
   "pushed_at": "2026-12-04T10:19:18Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/wasmerio.png",
-  "radar_score": 65.39,
-  "impact": 90.06,
-  "velocity": 45.84,
+  "radar_score": 65.4,
+  "impact": 90.07,
+  "velocity": 45.85,
   "health": 53.28,
-  "global_percentile": 8.57,
+  "global_percentile": 9.43,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "🚀 Fast and lightweight sandboxes for your apps and AI agents",
@@ -32,5 +43,5 @@
   "forks_30d": 0,
   "days_since_last_push": 18,
   "freshness_score": 0.835270211411272,
-  "snapshot_count": 8
+  "snapshot_count": 9
 }

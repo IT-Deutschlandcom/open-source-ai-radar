@@ -4,8 +4,14 @@
   "description": "NVIDIA® TensorRT™ is an SDK for high-performance deep learning inference on NVIDIA GPUs. This repository contains the open source components of TensorRT.",
   "language": "C++",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 13541,
+  "topics": [
+    "tensorrt",
+    "nvidia",
+    "deep-learning",
+    "inference",
+    "gpu-acceleration"
+  ],
+  "stars": 13542,
   "forks": 2442,
   "open_issues": 663,
   "watchers": 153,
@@ -13,11 +19,11 @@
   "pushed_at": "2026-12-22T20:42:24Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/NVIDIA.png",
-  "radar_score": 71.58,
-  "impact": 89.62,
+  "radar_score": 71.59,
+  "impact": 89.64,
   "velocity": 56.56,
   "health": 63.75,
-  "global_percentile": 35.43,
+  "global_percentile": 33.29,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "NVIDIA® TensorRT™ is an SDK for high-performance deep learning inference on NVIDIA GPUs. This repository contains the open source components of TensorRT.",
@@ -32,5 +38,5 @@
   "forks_30d": 0,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 6
+  "snapshot_count": 7
 }

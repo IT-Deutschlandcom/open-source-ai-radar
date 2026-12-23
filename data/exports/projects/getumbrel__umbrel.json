@@ -4,7 +4,20 @@
   "description": "An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with over 300 apps in the Umbrel App Store.",
   "language": "TypeScript",
   "license": "NOASSERTION",
-  "topics": [],
+  "topics": [
+    "bitcoin",
+    "lightning",
+    "docker",
+    "raspberry-pi",
+    "raspberrypi",
+    "selfhosted",
+    "self-hosting",
+    "self-hosted",
+    "home-server",
+    "homeserver",
+    "personal-server",
+    "openclaw"
+  ],
   "stars": 12762,
   "forks": 837,
   "open_issues": 458,
@@ -13,8 +26,8 @@
   "pushed_at": "2026-12-18T12:00:30Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/getumbrel.png",
-  "radar_score": 66.75,
-  "impact": 86.15,
+  "radar_score": 66.76,
+  "impact": 86.18,
   "velocity": 49.91,
   "health": 59.29,
   "global_percentile": 14.71,
@@ -32,5 +45,5 @@
   "forks_30d": -1,
   "days_since_last_push": 4,
   "freshness_score": 0.9607894391523232,
-  "snapshot_count": 8
+  "snapshot_count": 9
 }

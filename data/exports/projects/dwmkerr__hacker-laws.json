@@ -4,7 +4,12 @@
   "description": "🧠 Laws, Theories, Principles and Patterns for developers and technologists.",
   "language": "HTML",
   "license": "CC-BY-SA-4.0",
-  "topics": [],
+  "topics": [
+    "principles",
+    "laws",
+    "coding",
+    "computerscience"
+  ],
   "stars": 27986,
   "forks": 1599,
   "open_issues": 146,
@@ -15,9 +20,9 @@
   "owner_avatar": "https://github.com/dwmkerr.png",
   "radar_score": 68.88,
   "impact": 92.72,
-  "velocity": 49.7,
+  "velocity": 49.71,
   "health": 57.59,
-  "global_percentile": 20.86,
+  "global_percentile": 20.29,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "🧠 Laws, Theories, Principles and Patterns for developers and technologists.",
@@ -32,5 +37,5 @@
   "forks_30d": 2,
   "days_since_last_push": 9,
   "freshness_score": 0.9139311852712282,
-  "snapshot_count": 6
+  "snapshot_count": 7
 }
