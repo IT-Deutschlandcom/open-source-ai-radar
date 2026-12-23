@@ -30,9 +30,9 @@
   "owner_avatar": "https://github.com/GokuMohandas.png",
   "radar_score": 63.81,
   "impact": 97.6,
-  "velocity": 46.72,
+  "velocity": 46.71,
   "health": 33.66,
-  "global_percentile": 6.0,
+  "global_percentile": 7.71,
   "category": "AI Infrastructure",
   "sub_category": "model serving",
   "summary": "Learn how to develop, deploy and iterate on production-grade ML applications.",
@@ -47,5 +47,5 @@
   "forks_30d": 4,
   "days_since_last_push": 293,
   "freshness_score": 0.053397038145197084,
-  "snapshot_count": 9
+  "snapshot_count": 10
 }

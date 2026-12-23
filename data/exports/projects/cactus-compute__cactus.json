@@ -26,7 +26,7 @@
   "impact": 87.73,
   "velocity": 62.26,
   "health": 57.25,
-  "global_percentile": 31.86,
+  "global_percentile": 33.71,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "Sub-50mb agentic, voice and vision intelligence for consumer devices.",
@@ -41,5 +41,5 @@
   "forks_30d": 4,
   "days_since_last_push": 3,
   "freshness_score": 0.9704455335485082,
-  "snapshot_count": 11
+  "snapshot_count": 12
 }

@@ -31,9 +31,9 @@
   "owner_avatar": "https://github.com/jo-inc.png",
   "radar_score": 68.88,
   "impact": 83.93,
-  "velocity": 59.98,
+  "velocity": 59.97,
   "health": 57.27,
-  "global_percentile": 20.29,
+  "global_percentile": 21.43,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "Stealth headless browser for AI agents — bypass Cloudflare, bot detection, and anti-scraping. Drop-in Puppeteer/Playwright replacement.",
@@ -48,5 +48,5 @@
   "forks_30d": 4,
   "days_since_last_push": 20,
   "freshness_score": 0.8187307530779818,
-  "snapshot_count": 11
+  "snapshot_count": 12
 }

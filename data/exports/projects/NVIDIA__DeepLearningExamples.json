@@ -33,7 +33,7 @@
   "impact": 91.55,
   "velocity": 43.3,
   "health": 32.75,
-  "global_percentile": 1.0,
+  "global_percentile": 2.43,
   "category": "Multimodal AI",
   "sub_category": "vision-language",
   "summary": "State-of-the-Art Deep Learning scripts organized by models - easy to train and deploy with reproducible accuracy and performance on enterprise-grade infrastructure.",
@@ -48,5 +48,5 @@
   "forks_30d": -2,
   "days_since_last_push": 862,
   "freshness_score": 0.0001804602547010481,
-  "snapshot_count": 4
+  "snapshot_count": 5
 }

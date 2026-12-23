@@ -25,14 +25,14 @@
   "open_issues": 1,
   "watchers": 167,
   "created_at": "2016-09-22T22:58:21Z",
-  "pushed_at": "2026-12-23T02:41:39Z",
+  "pushed_at": "2026-12-23T08:59:09Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/nukeop.png",
   "radar_score": 65.7,
   "impact": 90.22,
   "velocity": 42.93,
   "health": 58.35,
-  "global_percentile": 10.29,
+  "global_percentile": 11.0,
   "category": "MCP",
   "sub_category": "server",
   "summary": "Streaming music player that finds free music for you",
@@ -47,5 +47,5 @@
   "forks_30d": 0,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 10
+  "snapshot_count": 11
 }

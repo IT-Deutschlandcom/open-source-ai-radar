@@ -35,7 +35,7 @@
   "impact": 95.25,
   "velocity": 50.73,
   "health": 39.29,
-  "global_percentile": 10.14,
+  "global_percentile": 10.86,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "A generative speech model for daily dialogue.",
@@ -50,5 +50,5 @@
   "forks_30d": 5,
   "days_since_last_push": 256,
   "freshness_score": 0.07730474044329974,
-  "snapshot_count": 7
+  "snapshot_count": 8
 }

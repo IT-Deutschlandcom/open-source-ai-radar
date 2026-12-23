@@ -20,11 +20,11 @@
   "pushed_at": "2026-10-27T09:50:16Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/FlagOpen.png",
-  "radar_score": 62.13,
-  "impact": 85.11,
+  "radar_score": 62.09,
+  "impact": 85.1,
   "velocity": 47.44,
-  "health": 45.94,
-  "global_percentile": 3.0,
+  "health": 45.78,
+  "global_percentile": 4.86,
   "category": "RAG",
   "sub_category": "vector database",
   "summary": "Retrieval and Retrieval-augmented LLMs",
@@ -37,7 +37,7 @@
   "star_growth_acceleration": 1.0,
   "forks_7d": 3,
   "forks_30d": 3,
-  "days_since_last_push": 56,
-  "freshness_score": 0.5712090638488149,
-  "snapshot_count": 7
+  "days_since_last_push": 57,
+  "freshness_score": 0.5655254386995371,
+  "snapshot_count": 8
 }

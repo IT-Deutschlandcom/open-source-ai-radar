@@ -38,7 +38,7 @@
   "impact": 90.26,
   "velocity": 51.42,
   "health": 60.01,
-  "global_percentile": 21.14,
+  "global_percentile": 22.14,
   "category": "MCP",
   "sub_category": "server",
   "summary": "Android in docker solution with noVNC supported, video recording, mcp server and AI-agent",
@@ -53,5 +53,5 @@
   "forks_30d": 0,
   "days_since_last_push": 2,
   "freshness_score": 0.9801986733067553,
-  "snapshot_count": 7
+  "snapshot_count": 8
 }

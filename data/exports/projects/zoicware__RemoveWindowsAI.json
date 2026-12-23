@@ -29,11 +29,11 @@
   "pushed_at": "2026-12-22T16:34:36Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/zoicware.png",
-  "radar_score": 66.32,
-  "impact": 85.39,
-  "velocity": 53.47,
+  "radar_score": 66.31,
+  "impact": 85.38,
+  "velocity": 53.45,
   "health": 53.8,
-  "global_percentile": 13.0,
+  "global_percentile": 14.14,
   "category": "AI Coding Tools",
   "sub_category": "code completion",
   "summary": "Force Remove Copilot, Recall and More in Windows 11",
@@ -48,5 +48,5 @@
   "forks_30d": 0,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 9
+  "snapshot_count": 10
 }
