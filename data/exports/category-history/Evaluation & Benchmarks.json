@@ -210,6 +210,21 @@
       "top_project": "promptfoo/promptfoo",
       "trend": "declining",
       "momentum_score": 0.0
+    },
+    {
+      "id": 178,
+      "category": "Evaluation & Benchmarks",
+      "timestamp": "2026-12-23T02:21:31.720091+00:00",
+      "total_tracked": 35,
+      "new_this_period": 0,
+      "avg_stars": 2638.0,
+      "avg_growth_rate": 0.0,
+      "avg_velocity": 59.4,
+      "avg_health": 60.0,
+      "total_stars": 92335,
+      "top_project": "promptfoo/promptfoo",
+      "trend": "declining",
+      "momentum_score": 0.0
     }
   ]
 }

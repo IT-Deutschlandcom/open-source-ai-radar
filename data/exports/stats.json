@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-22T22:16:53.768961+00:00",
-  "total_repos": 5537,
-  "total_stars": 40571349,
+  "generated_at": "2026-12-23T02:21:17.170779+00:00",
+  "total_repos": 5556,
+  "total_stars": 40618764,
   "top_languages": {
-    "Python": 1987,
-    "TypeScript": 944,
-    "JavaScript": 389,
-    "Rust": 376,
-    "Unknown": 351,
-    "Go": 235,
+    "Python": 1993,
+    "TypeScript": 945,
+    "JavaScript": 392,
+    "Rust": 377,
+    "Unknown": 353,
+    "Go": 238,
     "Jupyter Notebook": 208,
-    "C++": 164,
+    "C++": 166,
     "HTML": 159,
     "Swift": 136
   }

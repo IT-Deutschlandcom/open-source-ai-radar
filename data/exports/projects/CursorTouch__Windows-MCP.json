@@ -4,15 +4,8 @@
   "description": "MCP Server for Computer Use in Windows",
   "language": "Python",
   "license": "MIT",
-  "topics": [
-    "desktop",
-    "mcp",
-    "tools",
-    "windows",
-    "ai",
-    "windows-automation"
-  ],
-  "stars": 13152,
+  "topics": [],
+  "stars": 13154,
   "forks": 1410,
   "open_issues": 22,
   "watchers": 55,

@@ -4,11 +4,8 @@
   "description": "Integrate the DeepSeek API into popular software",
   "language": null,
   "license": "CC0-1.0",
-  "topics": [
-    "awesome",
-    "deepseek"
-  ],
-  "stars": 40240,
+  "topics": [],
+  "stars": 40242,
   "forks": 4412,
   "open_issues": 46,
   "watchers": 387,
