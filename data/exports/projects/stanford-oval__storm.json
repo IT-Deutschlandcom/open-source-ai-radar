@@ -27,7 +27,7 @@
   "impact": 93.95,
   "velocity": 50.87,
   "health": 38.78,
-  "global_percentile": 9.29,
+  "global_percentile": 8.86,
   "category": "RAG",
   "sub_category": "rag framework",
   "summary": "An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations.",
@@ -42,5 +42,5 @@
   "forks_30d": -1,
   "days_since_last_push": 449,
   "freshness_score": 0.011220643809589084,
-  "snapshot_count": 8
+  "snapshot_count": 9
 }

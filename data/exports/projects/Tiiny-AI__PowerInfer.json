@@ -4,7 +4,13 @@
   "description": "High-speed Large Language Model Serving for Local Deployment",
   "language": "C++",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "large-language-models",
+    "llama",
+    "llm",
+    "llm-inference",
+    "local-inference"
+  ],
   "stars": 9927,
   "forks": 622,
   "open_issues": 127,
@@ -13,10 +19,10 @@
   "pushed_at": "2026-05-11T06:48:06Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Tiiny-AI.png",
-  "radar_score": 58.22,
-  "impact": 83.97,
+  "radar_score": 58.31,
+  "impact": 84.19,
   "velocity": 42.1,
-  "health": 39.59,
+  "health": 39.58,
   "global_percentile": 1.43,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
@@ -30,7 +36,7 @@
   "star_growth_acceleration": 1.0,
   "forks_7d": 1,
   "forks_30d": 1,
-  "days_since_last_push": 226,
-  "freshness_score": 0.104350484754765,
-  "snapshot_count": 4
+  "days_since_last_push": 227,
+  "freshness_score": 0.1033121800831002,
+  "snapshot_count": 5
 }

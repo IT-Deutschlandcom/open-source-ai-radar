@@ -28,10 +28,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/cft0808.png",
   "radar_score": 64.5,
-  "impact": 88.98,
+  "impact": 88.97,
   "velocity": 53.95,
   "health": 40.13,
-  "global_percentile": 7.71,
+  "global_percentile": 7.86,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "🏛️ 三省六部制 · OpenClaw Multi-Agent Orchestration System — 9 specialized AI agents with real-time dashboard, model config, and full audit trails",
@@ -46,5 +46,5 @@
   "forks_30d": 1,
   "days_since_last_push": 87,
   "freshness_score": 0.418951549247639,
-  "snapshot_count": 8
+  "snapshot_count": 9
 }

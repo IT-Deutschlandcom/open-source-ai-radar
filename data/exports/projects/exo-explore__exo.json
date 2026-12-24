@@ -6,7 +6,7 @@
   "license": "Apache-2.0",
   "topics": [],
   "stars": 48944,
-  "forks": 3672,
+  "forks": 3674,
   "open_issues": 220,
   "watchers": 340,
   "created_at": "2024-06-24T18:36:22Z",
@@ -17,7 +17,7 @@
   "impact": 96.29,
   "velocity": 54.16,
   "health": 51.1,
-  "global_percentile": 26.29,
+  "global_percentile": 27.0,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "Run frontier AI locally.",
@@ -28,9 +28,9 @@
   "star_growth_rate_7d": 19.333333333333332,
   "star_growth_rate_30d": 19.333333333333332,
   "star_growth_acceleration": 1.0,
-  "forks_7d": 12,
-  "forks_30d": 12,
+  "forks_7d": 14,
+  "forks_30d": 14,
   "days_since_last_push": 47,
   "freshness_score": 0.6250022682827008,
-  "snapshot_count": 14
+  "snapshot_count": 15
 }

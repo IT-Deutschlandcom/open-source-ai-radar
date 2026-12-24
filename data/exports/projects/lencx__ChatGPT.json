@@ -22,7 +22,7 @@
     "gpt"
   ],
   "stars": 54815,
-  "forks": 6158,
+  "forks": 6157,
   "open_issues": 932,
   "watchers": 456,
   "created_at": "2022-12-07T09:43:02Z",
@@ -33,7 +33,7 @@
   "impact": 97.29,
   "velocity": 53.37,
   "health": 32.75,
-  "global_percentile": 10.71,
+  "global_percentile": 10.43,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "❄️ ChatGPT Desktop Application (Mac, Windows and Linux)",
@@ -44,9 +44,9 @@
   "star_growth_rate_7d": 6.333333333333333,
   "star_growth_rate_30d": 6.333333333333333,
   "star_growth_acceleration": 1.0,
-  "forks_7d": 1,
-  "forks_30d": 1,
+  "forks_7d": 0,
+  "forks_30d": 0,
   "days_since_last_push": 846,
   "freshness_score": 0.00021177207067363092,
-  "snapshot_count": 13
+  "snapshot_count": 14
 }

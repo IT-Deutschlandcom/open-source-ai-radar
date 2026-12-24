@@ -70,6 +70,48 @@
       "forks": 8574,
       "open_issues": 655,
       "contributors": 199
+    },
+    {
+      "timestamp": "2026-12-23T04:07:29.760954+00:00",
+      "stars": 34960,
+      "forks": 8575,
+      "open_issues": 655,
+      "contributors": 199
+    },
+    {
+      "timestamp": "2026-12-23T10:14:55.018899+00:00",
+      "stars": 34972,
+      "forks": 8581,
+      "open_issues": 655,
+      "contributors": 199
+    },
+    {
+      "timestamp": "2026-12-23T16:07:32.960881+00:00",
+      "stars": 34977,
+      "forks": 8585,
+      "open_issues": 655,
+      "contributors": 199
+    },
+    {
+      "timestamp": "2026-12-23T22:08:44.216714+00:00",
+      "stars": 34983,
+      "forks": 8589,
+      "open_issues": 655,
+      "contributors": 199
+    },
+    {
+      "timestamp": "2026-12-24T04:07:50.286097+00:00",
+      "stars": 34992,
+      "forks": 8589,
+      "open_issues": 655,
+      "contributors": 199
+    },
+    {
+      "timestamp": "2026-12-24T10:15:16.398087+00:00",
+      "stars": 35009,
+      "forks": 8598,
+      "open_issues": 653,
+      "contributors": 202
     }
   ],
   "scores": [
@@ -142,6 +184,48 @@
       "impact": 95.82,
       "velocity": 71.18,
       "health": 63.38
+    },
+    {
+      "timestamp": "2026-12-23T04:14:33.690394+00:00",
+      "radar_score": 78.47,
+      "impact": 95.83,
+      "velocity": 69.68,
+      "health": 63.01
+    },
+    {
+      "timestamp": "2026-12-23T10:22:19.558278+00:00",
+      "radar_score": 78.47,
+      "impact": 95.83,
+      "velocity": 69.68,
+      "health": 63.01
+    },
+    {
+      "timestamp": "2026-12-23T16:14:58.361135+00:00",
+      "radar_score": 78.48,
+      "impact": 95.85,
+      "velocity": 69.69,
+      "health": 63.01
+    },
+    {
+      "timestamp": "2026-12-23T22:15:59.956396+00:00",
+      "radar_score": 78.48,
+      "impact": 95.85,
+      "velocity": 69.69,
+      "health": 63.01
+    },
+    {
+      "timestamp": "2026-12-24T04:15:02.314073+00:00",
+      "radar_score": 78.42,
+      "impact": 95.92,
+      "velocity": 69.69,
+      "health": 62.65
+    },
+    {
+      "timestamp": "2026-12-24T10:22:55.003052+00:00",
+      "radar_score": 79.23,
+      "impact": 95.93,
+      "velocity": 71.19,
+      "health": 63.75
     }
   ],
   "growth": [
@@ -234,6 +318,60 @@
       "star_growth_rate_7d": 47.0,
       "star_growth_rate_30d": 47.0,
       "freshness_score": 0.9900498337491681
+    },
+    {
+      "timestamp": "2026-12-23T04:07:29.760954+00:00",
+      "stars_7d": 107,
+      "stars_30d": 107,
+      "stars_90d": 107,
+      "star_growth_rate_7d": 53.5,
+      "star_growth_rate_30d": 53.5,
+      "freshness_score": 0.9801986733067553
+    },
+    {
+      "timestamp": "2026-12-23T10:14:55.018899+00:00",
+      "stars_7d": 119,
+      "stars_30d": 119,
+      "stars_90d": 119,
+      "star_growth_rate_7d": 59.5,
+      "star_growth_rate_30d": 59.5,
+      "freshness_score": 0.9801986733067553
+    },
+    {
+      "timestamp": "2026-12-23T16:07:32.960881+00:00",
+      "stars_7d": 124,
+      "stars_30d": 124,
+      "stars_90d": 124,
+      "star_growth_rate_7d": 41.333333333333336,
+      "star_growth_rate_30d": 41.333333333333336,
+      "freshness_score": 0.9801986733067553
+    },
+    {
+      "timestamp": "2026-12-23T22:08:44.216714+00:00",
+      "stars_7d": 130,
+      "stars_30d": 130,
+      "stars_90d": 130,
+      "star_growth_rate_7d": 43.333333333333336,
+      "star_growth_rate_30d": 43.333333333333336,
+      "freshness_score": 0.9801986733067553
+    },
+    {
+      "timestamp": "2026-12-24T04:07:50.286097+00:00",
+      "stars_7d": 139,
+      "stars_30d": 139,
+      "stars_90d": 139,
+      "star_growth_rate_7d": 46.333333333333336,
+      "star_growth_rate_30d": 46.333333333333336,
+      "freshness_score": 0.9704455335485082
+    },
+    {
+      "timestamp": "2026-12-24T10:15:16.398087+00:00",
+      "stars_7d": 156,
+      "stars_30d": 156,
+      "stars_90d": 156,
+      "star_growth_rate_7d": 52.0,
+      "star_growth_rate_30d": 52.0,
+      "freshness_score": 1.0
     }
   ]
 }

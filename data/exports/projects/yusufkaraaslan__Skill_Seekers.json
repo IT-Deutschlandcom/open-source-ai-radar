@@ -25,7 +25,7 @@
     "multi-source"
   ],
   "stars": 15546,
-  "forks": 1613,
+  "forks": 1614,
   "open_issues": 49,
   "watchers": 69,
   "created_at": "2025-10-17T14:43:48Z",
@@ -33,10 +33,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/yusufkaraaslan.png",
   "radar_score": 71.82,
-  "impact": 88.12,
+  "impact": 88.13,
   "velocity": 60.72,
   "health": 61.26,
-  "global_percentile": 34.86,
+  "global_percentile": 36.43,
   "category": "MCP",
   "sub_category": "server",
   "summary": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection",
@@ -47,9 +47,9 @@
   "star_growth_rate_7d": 4.333333333333333,
   "star_growth_rate_30d": 4.333333333333333,
   "star_growth_acceleration": 1.0,
-  "forks_7d": 2,
-  "forks_30d": 2,
+  "forks_7d": 3,
+  "forks_30d": 3,
   "days_since_last_push": 7,
   "freshness_score": 0.9323938199059483,
-  "snapshot_count": 11
+  "snapshot_count": 12
 }
