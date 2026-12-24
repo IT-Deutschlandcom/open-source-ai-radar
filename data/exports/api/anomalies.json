@@ -1,5 +1,5 @@
 {
-  "detected_at": "2026-12-24T10:23:03.002972+00:00",
+  "detected_at": "2026-12-24T14:18:22.833811+00:00",
   "total_anomalies": 1,
   "by_type": {
     "star_spikes": 0,
@@ -13,7 +13,7 @@
   "score_jumps": [
     {
       "repo_full_name": "HandsOnLLM/Hands-On-Large-Language-Models",
-      "stars": 30748,
+      "stars": 30750,
       "language": "Jupyter Notebook",
       "url": "https://github.com/HandsOnLLM/Hands-On-Large-Language-Models",
       "metric": "radar_score",

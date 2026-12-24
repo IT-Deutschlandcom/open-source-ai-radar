@@ -5,7 +5,7 @@
     <link>https://erbharatmalhotra.github.io/open-source-ai-radar/</link>
     <description>Trending open-source AI projects ranked by velocity</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 10:23:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:18:22 +0000</lastBuildDate>
     <atom:link href="https://erbharatmalhotra.github.io/open-source-ai-radar/api/feed.xml"
                rel="self" type="application/rss+xml"/>
     <item>
@@ -21,7 +21,7 @@
       <link>https://github.com/walidboulanouar/freefall</link>
       <description>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-23T22:29:55Z</pubDate>
+      <pubDate>2026-12-24T13:39:44Z</pubDate>
       <guid>https://github.com/walidboulanouar/freefall</guid>
     </item>
     <item>
@@ -37,7 +37,7 @@
       <link>https://github.com/BaaRai/ARTEX</link>
       <description>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
       <category>MCP</category>
-      <pubDate>2026-12-24T05:59:20Z</pubDate>
+      <pubDate>2026-12-24T14:05:33Z</pubDate>
       <guid>https://github.com/BaaRai/ARTEX</guid>
     </item>
     <item>
@@ -45,7 +45,7 @@
       <link>https://github.com/rocketride-org/rocketride-server</link>
       <description>RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.</description>
       <category>MCP</category>
-      <pubDate>2026-12-24T04:59:00Z</pubDate>
+      <pubDate>2026-12-24T14:01:39Z</pubDate>
       <guid>https://github.com/rocketride-org/rocketride-server</guid>
     </item>
     <item>
@@ -61,7 +61,7 @@
       <link>https://github.com/kingcharleslzy-ai/dsh-purge</link>
       <description>dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。</description>
       <category>AI Safety & Alignment</category>
-      <pubDate>2026-12-24T02:30:26Z</pubDate>
+      <pubDate>2026-12-24T13:13:59Z</pubDate>
       <guid>https://github.com/kingcharleslzy-ai/dsh-purge</guid>
     </item>
     <item>
@@ -69,7 +69,7 @@
       <link>https://github.com/nanocoai/nanoclaw</link>
       <description>Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to </description>
       <category>AI Coding Tools</category>
-      <pubDate>2026-12-24T10:02:41Z</pubDate>
+      <pubDate>2026-12-24T13:44:12Z</pubDate>
       <guid>https://github.com/nanocoai/nanoclaw</guid>
     </item>
     <item>
@@ -93,7 +93,7 @@
       <link>https://github.com/jesdga95/basalt</link>
       <description>Local inference engine optimized for NVIDIA Blackwell</description>
       <category>Local AI</category>
-      <pubDate>2026-12-24T10:16:16Z</pubDate>
+      <pubDate>2026-12-24T14:00:55Z</pubDate>
       <guid>https://github.com/jesdga95/basalt</guid>
     </item>
     <item>
@@ -101,7 +101,7 @@
       <link>https://github.com/tangency-labs/solidcraft</link>
       <description>SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.</description>
       <category>MCP</category>
-      <pubDate>2026-12-24T10:17:07Z</pubDate>
+      <pubDate>2026-12-24T14:11:21Z</pubDate>
       <guid>https://github.com/tangency-labs/solidcraft</guid>
     </item>
     <item>
@@ -149,7 +149,7 @@
       <link>https://github.com/Fei-Craft/DS-Bot</link>
       <description>A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-24T10:20:33Z</pubDate>
+      <pubDate>2026-12-24T14:03:52Z</pubDate>
       <guid>https://github.com/Fei-Craft/DS-Bot</guid>
     </item>
     <item>
@@ -157,7 +157,7 @@
       <link>https://github.com/gary23w/f-ck_data_brokers</link>
       <description>f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-23T14:06:25Z</pubDate>
+      <pubDate>2026-12-24T11:09:10Z</pubDate>
       <guid>https://github.com/gary23w/f-ck_data_brokers</guid>
     </item>
     <item>

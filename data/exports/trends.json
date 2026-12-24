@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:22:55.820763+00:00",
+  "generated_at": "2026-12-24T14:18:12.766180+00:00",
   "rising_stars_count": 25,
   "hidden_gems_count": 0,
   "losing_momentum_count": 0,
@@ -16,8 +16,8 @@
       "radar_score": 82.58,
       "global_percentile": 99.57,
       "category_percentile": 0.0,
-      "stars": 78679,
-      "forks": 60382,
+      "stars": 78692,
+      "forks": 60383,
       "language": "Python",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "category": "MCP",
@@ -34,8 +34,8 @@
       "radar_score": 83.53,
       "global_percentile": 99.86,
       "category_percentile": 0.0,
-      "stars": 42158,
-      "forks": 7040,
+      "stars": 42353,
+      "forks": 7067,
       "language": "Python",
       "url": "https://github.com/walidboulanouar/freefall",
       "category": "LLM Frameworks",
@@ -70,8 +70,8 @@
       "radar_score": 83.17,
       "global_percentile": 99.71,
       "category_percentile": 0.0,
-      "stars": 51183,
-      "forks": 18451,
+      "stars": 51340,
+      "forks": 18515,
       "language": "Go",
       "url": "https://github.com/BaaRai/ARTEX",
       "category": "MCP",
@@ -89,7 +89,7 @@
       "global_percentile": 85.71,
       "category_percentile": 0.0,
       "stars": 19805,
-      "forks": 8515,
+      "forks": 8516,
       "language": "Python",
       "url": "https://github.com/rocketride-org/rocketride-server",
       "category": "MCP",
@@ -101,35 +101,35 @@
   "categories": [
     {
       "category": "Uncategorized",
-      "count": 1338
+      "count": 1352
     },
     {
       "category": "AI Coding Tools",
-      "count": 967
+      "count": 971
     },
     {
       "category": "LLM Frameworks",
-      "count": 840
+      "count": 847
+    },
+    {
+      "category": "AI Agents",
+      "count": 658
     },
     {
       "category": "MCP",
       "count": 658
     },
     {
-      "category": "AI Agents",
-      "count": 657
-    },
-    {
       "category": "Local AI",
-      "count": 530
+      "count": 533
     },
     {
       "category": "RAG",
-      "count": 447
+      "count": 449
     },
     {
       "category": "AI Infrastructure",
-      "count": 69
+      "count": 70
     },
     {
       "category": "Generative AI",
