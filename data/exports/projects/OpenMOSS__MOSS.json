@@ -22,9 +22,9 @@
   "owner_avatar": "https://github.com/OpenMOSS.png",
   "radar_score": 61.54,
   "impact": 87.52,
-  "velocity": 44.64,
+  "velocity": 44.63,
   "health": 43.62,
-  "global_percentile": 3.14,
+  "global_percentile": 4.0,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "An open-source, tool-augmented conversational language model from Fudan University",
@@ -39,5 +39,5 @@
   "forks_30d": 0,
   "days_since_last_push": 109,
   "freshness_score": 0.33621649370673334,
-  "snapshot_count": 8
+  "snapshot_count": 9
 }

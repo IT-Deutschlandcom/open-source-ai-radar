@@ -11,7 +11,7 @@
     "ai-playground"
   ],
   "stars": 16630,
-  "forks": 14843,
+  "forks": 14846,
   "open_issues": 0,
   "watchers": 168,
   "created_at": "2024-09-24T16:07:49Z",
@@ -22,7 +22,7 @@
   "impact": 92.97,
   "velocity": 53.12,
   "health": 30.75,
-  "global_percentile": 6.43,
+  "global_percentile": 6.71,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "Prompt, run, edit, and deploy full-stack web applications. -- bolt.new -- Help Center: https://support.bolt.new/ -- Community Support: https://discord.com/invite/stackblitz",
@@ -33,9 +33,9 @@
   "star_growth_rate_7d": -0.25,
   "star_growth_rate_30d": -0.25,
   "star_growth_acceleration": 1.0,
-  "forks_7d": -9,
-  "forks_30d": -9,
+  "forks_7d": -6,
+  "forks_30d": -6,
   "days_since_last_push": 737,
   "freshness_score": 0.000629868179097574,
-  "snapshot_count": 15
+  "snapshot_count": 16
 }

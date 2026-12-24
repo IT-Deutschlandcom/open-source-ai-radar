@@ -38,7 +38,7 @@
   "impact": 94.51,
   "velocity": 59.46,
   "health": 60.38,
-  "global_percentile": 50.14,
+  "global_percentile": 52.29,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "ncnn is a high-performance neural network inference framework optimized for the mobile platform",
@@ -53,5 +53,5 @@
   "forks_30d": 10,
   "days_since_last_push": 1,
   "freshness_score": 0.9900498337491681,
-  "snapshot_count": 12
+  "snapshot_count": 13
 }

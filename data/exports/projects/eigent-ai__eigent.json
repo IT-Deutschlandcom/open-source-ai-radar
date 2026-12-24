@@ -20,14 +20,14 @@
   "open_issues": 180,
   "watchers": 84,
   "created_at": "2025-07-29T15:56:02Z",
-  "pushed_at": "2026-12-24T16:02:10Z",
+  "pushed_at": "2026-12-24T17:49:47Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/eigent-ai.png",
   "radar_score": 74.85,
   "impact": 89.1,
   "velocity": 66.49,
   "health": 63.75,
-  "global_percentile": 60.71,
+  "global_percentile": 62.71,
   "category": "AI Agents",
   "sub_category": "task agent",
   "summary": "Eigent: The Open Source and Free Alternative to Claude Cowork",
@@ -42,5 +42,5 @@
   "forks_30d": -1,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 15
+  "snapshot_count": 16
 }

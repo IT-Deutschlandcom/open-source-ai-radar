@@ -4,7 +4,16 @@
   "description": "An Easy-to-use, Scalable and High-performance Agentic RL Framework based on Ray (PPO & DAPO & REINFORCE++ &  VLM & TIS & vLLM & Ray & Async  RL)",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "transformers",
+    "vllm",
+    "large-language-models",
+    "raylib",
+    "reinforcement-learning-from-human-feedback",
+    "reinforcement-learning",
+    "proximal-policy-optimization",
+    "visual-language-models"
+  ],
   "stars": 10239,
   "forks": 1096,
   "open_issues": 332,
@@ -13,11 +22,11 @@
   "pushed_at": "2026-12-17T05:22:03Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/OpenRLHF.png",
-  "radar_score": 67.95,
-  "impact": 84.45,
+  "radar_score": 67.98,
+  "impact": 84.52,
   "velocity": 53.87,
   "health": 61.26,
-  "global_percentile": 17.86,
+  "global_percentile": 20.0,
   "category": "Multimodal AI",
   "sub_category": "vision-language",
   "summary": "An Easy-to-use, Scalable and High-performance Agentic RL Framework based on Ray (PPO & DAPO & REINFORCE++ &  VLM & TIS & vLLM & Ray & Async  RL)",
@@ -32,5 +41,5 @@
   "forks_30d": 4,
   "days_since_last_push": 7,
   "freshness_score": 0.9323938199059483,
-  "snapshot_count": 8
+  "snapshot_count": 9
 }

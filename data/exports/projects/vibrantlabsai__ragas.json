@@ -17,9 +17,9 @@
   "pushed_at": "2026-11-14T03:06:20Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/vibrantlabsai.png",
-  "radar_score": 66.04,
-  "impact": 88.66,
-  "velocity": 49.88,
+  "radar_score": 66.03,
+  "impact": 88.65,
+  "velocity": 49.87,
   "health": 52.47,
   "global_percentile": 13.14,
   "category": "Evaluation & Benchmarks",
@@ -36,5 +36,5 @@
   "forks_30d": 28,
   "days_since_last_push": 40,
   "freshness_score": 0.6703200460356393,
-  "snapshot_count": 17
+  "snapshot_count": 18
 }

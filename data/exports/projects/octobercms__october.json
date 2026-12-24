@@ -4,7 +4,17 @@
   "description": "Self-hosted CMS platform based on the Laravel PHP Framework.",
   "language": "PHP",
   "license": "NOASSERTION",
-  "topics": [],
+  "topics": [
+    "cms",
+    "framework",
+    "cmf",
+    "laravel",
+    "php",
+    "platform",
+    "octobercms",
+    "backend",
+    "cms-platform"
+  ],
   "stars": 11149,
   "forks": 2193,
   "open_issues": 10,
@@ -13,11 +23,11 @@
   "pushed_at": "2026-12-18T22:24:10Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/octobercms.png",
-  "radar_score": 64.61,
-  "impact": 89.76,
-  "velocity": 43.76,
+  "radar_score": 64.63,
+  "impact": 89.81,
+  "velocity": 43.77,
   "health": 53.54,
-  "global_percentile": 8.14,
+  "global_percentile": 9.57,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "Self-hosted CMS platform based on the Laravel PHP Framework.",
@@ -32,5 +42,5 @@
   "forks_30d": -4,
   "days_since_last_push": 5,
   "freshness_score": 0.951229424500714,
-  "snapshot_count": 3
+  "snapshot_count": 4
 }

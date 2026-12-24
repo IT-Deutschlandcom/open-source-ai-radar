@@ -31,7 +31,7 @@
   "impact": 94.76,
   "velocity": 65.12,
   "health": 63.75,
-  "global_percentile": 76.29,
+  "global_percentile": 77.0,
   "category": "AI Coding Tools",
   "sub_category": "",
   "summary": "🔥 1Panel is a modern, open-source Linux server management panel and a lightweight AI management platform. 1Panel 是专门为 AI 服务器打造的管理面板。",
@@ -46,5 +46,5 @@
   "forks_30d": -3,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 16
+  "snapshot_count": 17
 }

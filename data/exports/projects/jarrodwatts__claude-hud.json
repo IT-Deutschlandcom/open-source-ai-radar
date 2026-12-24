@@ -25,7 +25,7 @@
   "impact": 88.46,
   "velocity": 59.74,
   "health": 51.31,
-  "global_percentile": 21.86,
+  "global_percentile": 23.57,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
@@ -40,5 +40,5 @@
   "forks_30d": -2,
   "days_since_last_push": 7,
   "freshness_score": 0.9323938199059483,
-  "snapshot_count": 14
+  "snapshot_count": 15
 }

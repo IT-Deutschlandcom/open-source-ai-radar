@@ -28,7 +28,7 @@
   "impact": 86.77,
   "velocity": 63.1,
   "health": 60.01,
-  "global_percentile": 34.43,
+  "global_percentile": 38.14,
   "category": "MCP",
   "sub_category": "",
   "summary": "Personal memory across agents",
@@ -43,5 +43,5 @@
   "forks_30d": 0,
   "days_since_last_push": 2,
   "freshness_score": 0.9801986733067553,
-  "snapshot_count": 13
+  "snapshot_count": 14
 }

@@ -1,5 +1,5 @@
 {
-  "detected_at": "2026-12-24T16:14:02.538928+00:00",
+  "detected_at": "2026-12-24T22:16:48.345418+00:00",
   "total_anomalies": 1,
   "by_type": {
     "star_spikes": 0,
@@ -11,18 +11,18 @@
   "star_spikes": [],
   "fork_spikes": [
     {
-      "repo_full_name": "cocoindex-io/cocoindex",
-      "stars": 12075,
-      "forks": 954,
+      "repo_full_name": "alphaXiv/OpenResearch",
+      "stars": 9023,
+      "forks": 660,
       "language": "Rust",
-      "url": "https://github.com/cocoindex-io/cocoindex",
-      "radar_score": 71.24,
+      "url": "https://github.com/alphaXiv/OpenResearch",
+      "radar_score": 71.53,
       "metric": "forks",
-      "current_rate": 0.9,
-      "normal_rate": 0.2,
+      "current_rate": 2.1,
+      "normal_rate": 0.5,
       "deviation": 4.3,
-      "forks_7d": 6,
-      "forks_30d": 6,
+      "forks_7d": 15,
+      "forks_30d": 15,
       "anomaly_type": "fork_spikes"
     }
   ],

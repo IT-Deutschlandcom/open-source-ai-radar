@@ -17,7 +17,7 @@
   "impact": 90.78,
   "velocity": 58.66,
   "health": 45.32,
-  "global_percentile": 19.14,
+  "global_percentile": 20.86,
   "category": "RAG",
   "sub_category": "rag framework",
   "summary": "LLM Wiki is a cross-platform desktop application that turns your documents into an organized, interlinked knowledge base — automatically. Instead of traditional RAG (retrieve-and-answer from scratch every time), the LLM incrementally builds and maintains a persistent wiki from your sources。",
@@ -32,5 +32,5 @@
   "forks_30d": 8,
   "days_since_last_push": 64,
   "freshness_score": 0.5272924240430485,
-  "snapshot_count": 17
+  "snapshot_count": 18
 }

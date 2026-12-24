@@ -17,7 +17,7 @@
   "impact": 89.92,
   "velocity": 71.06,
   "health": 30.61,
-  "global_percentile": 20.57,
+  "global_percentile": 22.43,
   "category": "AI Coding Tools",
   "sub_category": "",
   "summary": "Research on Coding Agents",
@@ -32,6 +32,6 @@
   "forks_30d": -24,
   "days_since_last_push": 267,
   "freshness_score": 0.069252225309346,
-  "snapshot_count": 9,
+  "snapshot_count": 10,
   "why_trending": "Above-average growth velocity. Active in the AI Coding Tools category."
 }
