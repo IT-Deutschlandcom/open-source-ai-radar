@@ -1,9 +1,9 @@
 # Open Source AI Radar
 
-> Intelligence platform tracking 5,588 open-source AI repositories
-> (40,698,582 combined stars) with a three-axis score: Impact (40%),
+> Intelligence platform tracking 5,680 open-source AI repositories
+> (40,742,434 combined stars) with a three-axis score: Impact (40%),
 > Velocity (35%), Health (25%). Data refreshes daily via automated
-> GitHub Actions; last export 2026-12-23.
+> GitHub Actions; last export 2026-12-24.
 
 Unlike plain leaderboards, every project carries an explanation of WHY it
 trends: velocity vs its own baseline, breakout detection, anomaly checks,
@@ -11,7 +11,7 @@ and category momentum.
 
 ## Datasets (static JSON, no auth, CC-BY-4.0)
 
-- [All repos](https://erbharatmalhotra.github.io/open-source-ai-radar/api/repos.json): 5,588 records — name, description, language, license, stars, forks, timestamps
+- [All repos](https://erbharatmalhotra.github.io/open-source-ai-radar/api/repos.json): 5,680 records — name, description, language, license, stars, forks, timestamps
 - [Top ranked](https://erbharatmalhotra.github.io/open-source-ai-radar/api/top.json): highest radar scores with axis breakdowns
 - [Trending](https://erbharatmalhotra.github.io/open-source-ai-radar/api/trending.json): sorted by velocity (stars/day momentum)
 - [Hidden gems](https://erbharatmalhotra.github.io/open-source-ai-radar/api/gems.json): low-star, high-velocity emerging projects
@@ -22,37 +22,37 @@ and category momentum.
 - [Stats](https://erbharatmalhotra.github.io/open-source-ai-radar/api/stats.json): summary counts
 - [RSS feed](https://erbharatmalhotra.github.io/open-source-ai-radar/api/feed.xml): top 20 trending projects
 
-## Categories (2026-12-23)
+## Categories (2026-12-24)
 
-- [AI Coding Tools](https://erbharatmalhotra.github.io/open-source-ai-radar/api/categories.json): 956 projects, trend declining
-- [MCP](https://erbharatmalhotra.github.io/open-source-ai-radar/api/categories.json): 651 projects, trend declining
-- [AI Agents](https://erbharatmalhotra.github.io/open-source-ai-radar/api/categories.json): 649 projects, trend declining
-- [Local AI](https://erbharatmalhotra.github.io/open-source-ai-radar/api/categories.json): 526 projects, trend declining
+- [AI Coding Tools](https://erbharatmalhotra.github.io/open-source-ai-radar/api/categories.json): 967 projects, trend declining
+- [MCP](https://erbharatmalhotra.github.io/open-source-ai-radar/api/categories.json): 658 projects, trend declining
+- [AI Agents](https://erbharatmalhotra.github.io/open-source-ai-radar/api/categories.json): 657 projects, trend declining
+- [Local AI](https://erbharatmalhotra.github.io/open-source-ai-radar/api/categories.json): 530 projects, trend declining
 - [Generative AI](https://erbharatmalhotra.github.io/open-source-ai-radar/api/categories.json): 58 projects, trend declining
-- [AI Infrastructure](https://erbharatmalhotra.github.io/open-source-ai-radar/api/categories.json): 64 projects, trend declining
-- [LLM Frameworks](https://erbharatmalhotra.github.io/open-source-ai-radar/api/categories.json): 826 projects, trend declining
-- [RAG](https://erbharatmalhotra.github.io/open-source-ai-radar/api/categories.json): 438 projects, trend declining
+- [AI Infrastructure](https://erbharatmalhotra.github.io/open-source-ai-radar/api/categories.json): 69 projects, trend declining
+- [LLM Frameworks](https://erbharatmalhotra.github.io/open-source-ai-radar/api/categories.json): 840 projects, trend declining
+- [RAG](https://erbharatmalhotra.github.io/open-source-ai-radar/api/categories.json): 447 projects, trend declining
 - [AI Safety & Alignment](https://erbharatmalhotra.github.io/open-source-ai-radar/api/categories.json): 28 projects, trend declining
-- [Evaluation & Benchmarks](https://erbharatmalhotra.github.io/open-source-ai-radar/api/categories.json): 35 projects, trend declining
-- [Multimodal AI](https://erbharatmalhotra.github.io/open-source-ai-radar/api/categories.json): 48 projects, trend declining
+- [Evaluation & Benchmarks](https://erbharatmalhotra.github.io/open-source-ai-radar/api/categories.json): 39 projects, trend declining
+- [Multimodal AI](https://erbharatmalhotra.github.io/open-source-ai-radar/api/categories.json): 49 projects, trend declining
 
 ## Top projects right now
 
-- [walidboulanouar/freefall](https://erbharatmalhotra.github.io/open-source-ai-radar/project/walidboulanouar/freefall): 41,528 stars, radar 83.5/100 — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th
-- [BaaRai/ARTEX](https://erbharatmalhotra.github.io/open-source-ai-radar/project/BaaRai/ARTEX): 50,718 stars, radar 83.1/100 — ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findin
-- [ZhuLinsen/daily_stock_analysis](https://erbharatmalhotra.github.io/open-source-ai-radar/project/ZhuLinsen/daily_stock_analysis): 78,638 stars, radar 82.5/100 — LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system wi
-- [morluto/rea](https://erbharatmalhotra.github.io/open-source-ai-radar/project/morluto/rea): 508,878 stars, radar 82.0/100 — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binari
-- [paperclipai/paperclip](https://erbharatmalhotra.github.io/open-source-ai-radar/project/paperclipai/paperclip): 123,944 stars, radar 81.0/100 — The open-source app everyone uses to manage agents at work
-- [nanocoai/nanoclaw](https://erbharatmalhotra.github.io/open-source-ai-radar/project/nanocoai/nanoclaw): 31,348 stars, radar 80.7/100 — Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own c
-- [career-ops-hq/career-ops](https://erbharatmalhotra.github.io/open-source-ai-radar/project/career-ops-hq/career-ops): 90,282 stars, radar 80.6/100 — Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job po
-- [openclaw/openclaw](https://erbharatmalhotra.github.io/open-source-ai-radar/project/openclaw/openclaw): 396,678 stars, radar 80.6/100 — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
-- [koala73/worldmonitor](https://erbharatmalhotra.github.io/open-source-ai-radar/project/koala73/worldmonitor): 96,088 stars, radar 80.5/100 — Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, co
-- [pingdotgg/t3code](https://erbharatmalhotra.github.io/open-source-ai-radar/project/pingdotgg/t3code): 109,799 stars, radar 80.4/100 — The best way to control Claude Code, Codex and more from any computer or phone
-- [cheaper-inference/OmniRoute](https://erbharatmalhotra.github.io/open-source-ai-radar/project/cheaper-inference/OmniRoute): 95,913 stars, radar 80.4/100 — ~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatib
-- [huggingface/transformers](https://erbharatmalhotra.github.io/open-source-ai-radar/project/huggingface/transformers): 170,214 stars, radar 80.2/100 — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text,
-- [vllm-project/vllm](https://erbharatmalhotra.github.io/open-source-ai-radar/project/vllm-project/vllm): 99,406 stars, radar 80.2/100 — A high-throughput and memory-efficient inference and serving engine for LLMs
-- [ggml-org/llama.cpp](https://erbharatmalhotra.github.io/open-source-ai-radar/project/ggml-org/llama.cpp): 140,408 stars, radar 80.2/100 — LLM inference in C/C++
-- [nexu-io/open-design](https://erbharatmalhotra.github.io/open-source-ai-radar/project/nexu-io/open-design): 113,255 stars, radar 80.0/100 — The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototy
+- [walidboulanouar/freefall](https://erbharatmalhotra.github.io/open-source-ai-radar/project/walidboulanouar/freefall): 41,710 stars, radar 83.5/100 — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th
+- [BaaRai/ARTEX](https://erbharatmalhotra.github.io/open-source-ai-radar/project/BaaRai/ARTEX): 50,871 stars, radar 83.1/100 — ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findin
+- [ZhuLinsen/daily_stock_analysis](https://erbharatmalhotra.github.io/open-source-ai-radar/project/ZhuLinsen/daily_stock_analysis): 78,646 stars, radar 82.5/100 — LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system wi
+- [morluto/rea](https://erbharatmalhotra.github.io/open-source-ai-radar/project/morluto/rea): 508,995 stars, radar 82.0/100 — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binari
+- [paperclipai/paperclip](https://erbharatmalhotra.github.io/open-source-ai-radar/project/paperclipai/paperclip): 123,973 stars, radar 81.0/100 — The open-source app everyone uses to manage agents at work
+- [nanocoai/nanoclaw](https://erbharatmalhotra.github.io/open-source-ai-radar/project/nanocoai/nanoclaw): 31,349 stars, radar 80.7/100 — Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own c
+- [career-ops-hq/career-ops](https://erbharatmalhotra.github.io/open-source-ai-radar/project/career-ops-hq/career-ops): 90,305 stars, radar 80.6/100 — Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job po
+- [openclaw/openclaw](https://erbharatmalhotra.github.io/open-source-ai-radar/project/openclaw/openclaw): 396,688 stars, radar 80.6/100 — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
+- [koala73/worldmonitor](https://erbharatmalhotra.github.io/open-source-ai-radar/project/koala73/worldmonitor): 96,106 stars, radar 80.5/100 — Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, co
+- [pingdotgg/t3code](https://erbharatmalhotra.github.io/open-source-ai-radar/project/pingdotgg/t3code): 109,935 stars, radar 80.4/100 — The best way to control Claude Code, Codex and more from any computer or phone
+- [cheaper-inference/OmniRoute](https://erbharatmalhotra.github.io/open-source-ai-radar/project/cheaper-inference/OmniRoute): 95,945 stars, radar 80.4/100 — ~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatib
+- [huggingface/transformers](https://erbharatmalhotra.github.io/open-source-ai-radar/project/huggingface/transformers): 170,184 stars, radar 80.2/100 — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text,
+- [vllm-project/vllm](https://erbharatmalhotra.github.io/open-source-ai-radar/project/vllm-project/vllm): 99,434 stars, radar 80.2/100 — A high-throughput and memory-efficient inference and serving engine for LLMs
+- [ggml-org/llama.cpp](https://erbharatmalhotra.github.io/open-source-ai-radar/project/ggml-org/llama.cpp): 140,432 stars, radar 80.2/100 — LLM inference in C/C++
+- [nexu-io/open-design](https://erbharatmalhotra.github.io/open-source-ai-radar/project/nexu-io/open-design): 113,290 stars, radar 80.0/100 — The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototy
 
 ## Scoring model
 

@@ -4,12 +4,8 @@
   "description": "Supercharge Your LLM Application Evaluations 🚀",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [
-    "llm",
-    "llmops",
-    "evaluation"
-  ],
-  "stars": 16675,
+  "topics": [],
+  "stars": 16676,
   "forks": 1968,
   "open_issues": 320,
   "watchers": 62,
