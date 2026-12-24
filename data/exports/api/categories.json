@@ -1,37 +1,48 @@
 {
   "api_version": "1.0",
-  "generated_at": "2026-12-24T02:21:34.810366+00:00",
+  "generated_at": "2026-12-24T04:15:10.229331+00:00",
   "total": 11,
   "categories": [
     {
-      "category": "AI Coding Tools",
-      "tracked": 967,
+      "category": "AI Safety & Alignment",
+      "tracked": 28,
       "new": 0,
-      "avg_stars": 8902.0,
-      "velocity": 63.9,
-      "health": 57.6,
+      "avg_stars": 6041.0,
+      "velocity": 66.3,
+      "health": 62.9,
       "momentum": 0.0,
       "trend": "declining",
-      "top_project": "openclaw/openclaw"
+      "top_project": "usestrix/strix"
     },
     {
       "category": "MCP",
       "tracked": 658,
       "new": 0,
-      "avg_stars": 7370.0,
-      "velocity": 63.2,
-      "health": 59.4,
+      "avg_stars": 7371.0,
+      "velocity": 63.3,
+      "health": 59.2,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "morluto/rea"
     },
     {
+      "category": "AI Coding Tools",
+      "tracked": 967,
+      "new": 0,
+      "avg_stars": 8904.0,
+      "velocity": 63.2,
+      "health": 57.0,
+      "momentum": 0.0,
+      "trend": "declining",
+      "top_project": "openclaw/openclaw"
+    },
+    {
       "category": "AI Agents",
       "tracked": 657,
       "new": 0,
-      "avg_stars": 12733.0,
-      "velocity": 62.5,
-      "health": 58.7,
+      "avg_stars": 12734.0,
+      "velocity": 62.0,
+      "health": 58.3,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "obra/superpowers"
@@ -41,7 +52,7 @@
       "tracked": 530,
       "new": 0,
       "avg_stars": 3861.0,
-      "velocity": 62.1,
+      "velocity": 62.0,
       "health": 60.0,
       "momentum": 0.0,
       "trend": "declining",
@@ -51,40 +62,18 @@
       "category": "Generative AI",
       "tracked": 58,
       "new": 0,
-      "avg_stars": 17211.0,
-      "velocity": 61.9,
-      "health": 60.2,
+      "avg_stars": 17213.0,
+      "velocity": 60.8,
+      "health": 58.1,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "Comfy-Org/ComfyUI"
     },
     {
-      "category": "AI Infrastructure",
-      "tracked": 69,
-      "new": 0,
-      "avg_stars": 2602.0,
-      "velocity": 60.8,
-      "health": 53.6,
-      "momentum": 0.0,
-      "trend": "declining",
-      "top_project": "GokuMohandas/Made-With-ML"
-    },
-    {
-      "category": "LLM Frameworks",
-      "tracked": 840,
-      "new": 0,
-      "avg_stars": 11159.0,
-      "velocity": 59.8,
-      "health": 55.3,
-      "momentum": 0.0,
-      "trend": "declining",
-      "top_project": "affaan-m/ECC"
-    },
-    {
       "category": "RAG",
       "tracked": 447,
       "new": 0,
-      "avg_stars": 5430.0,
+      "avg_stars": 5431.0,
       "velocity": 59.7,
       "health": 56.5,
       "momentum": 0.0,
@@ -92,15 +81,15 @@
       "top_project": "Shubhamsaboo/awesome-llm-apps"
     },
     {
-      "category": "AI Safety & Alignment",
-      "tracked": 28,
+      "category": "LLM Frameworks",
+      "tracked": 840,
       "new": 0,
-      "avg_stars": 6039.0,
-      "velocity": 59.2,
-      "health": 58.7,
+      "avg_stars": 11161.0,
+      "velocity": 59.1,
+      "health": 54.4,
       "momentum": 0.0,
       "trend": "declining",
-      "top_project": "usestrix/strix"
+      "top_project": "affaan-m/ECC"
     },
     {
       "category": "Evaluation & Benchmarks",
@@ -108,7 +97,7 @@
       "new": 0,
       "avg_stars": 2391.0,
       "velocity": 58.9,
-      "health": 59.8,
+      "health": 59.7,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "promptfoo/promptfoo"
@@ -118,11 +107,22 @@
       "tracked": 49,
       "new": 0,
       "avg_stars": 7587.0,
-      "velocity": 54.9,
-      "health": 55.8,
+      "velocity": 56.7,
+      "health": 53.8,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "ultralytics/yolov5"
+    },
+    {
+      "category": "AI Infrastructure",
+      "tracked": 69,
+      "new": 0,
+      "avg_stars": 2602.0,
+      "velocity": 52.4,
+      "health": 45.7,
+      "momentum": 0.0,
+      "trend": "declining",
+      "top_project": "GokuMohandas/Made-With-ML"
     }
   ]
 }

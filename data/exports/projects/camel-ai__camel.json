@@ -4,7 +4,17 @@
   "description": "🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://www.camel-ai.org",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "ai-societies",
+    "artificial-intelligence",
+    "deep-learning",
+    "large-language-models",
+    "multi-agent-systems",
+    "natural-language-processing",
+    "communicative-ai",
+    "cooperative-ai",
+    "agent"
+  ],
   "stars": 18160,
   "forks": 2187,
   "open_issues": 359,
@@ -13,11 +23,11 @@
   "pushed_at": "2026-12-21T12:47:53Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/camel-ai.png",
-  "radar_score": 72.99,
-  "impact": 90.49,
-  "velocity": 60.13,
+  "radar_score": 73.05,
+  "impact": 90.63,
+  "velocity": 60.14,
   "health": 63.01,
-  "global_percentile": 46.57,
+  "global_percentile": 45.57,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://www.camel-ai.org",
@@ -32,5 +42,5 @@
   "forks_30d": 0,
   "days_since_last_push": 2,
   "freshness_score": 0.9801986733067553,
-  "snapshot_count": 11
+  "snapshot_count": 12
 }

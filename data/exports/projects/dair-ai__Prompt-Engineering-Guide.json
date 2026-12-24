@@ -4,7 +4,19 @@
   "description": "🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
   "language": "MDX",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "deep-learning",
+    "prompt-engineering",
+    "openai",
+    "chatgpt",
+    "language-model",
+    "generative-ai",
+    "agents",
+    "ai-agents",
+    "llms",
+    "agent",
+    "rag"
+  ],
   "stars": 80989,
   "forks": 8841,
   "open_issues": 193,
@@ -13,11 +25,11 @@
   "pushed_at": "2026-03-11T20:09:13Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/dair-ai.png",
-  "radar_score": 67.41,
-  "impact": 98.3,
-  "velocity": 52.34,
+  "radar_score": 67.42,
+  "impact": 98.32,
+  "velocity": 52.35,
   "health": 39.09,
-  "global_percentile": 16.43,
+  "global_percentile": 16.86,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
@@ -32,5 +44,5 @@
   "forks_30d": 0,
   "days_since_last_push": 287,
   "freshness_score": 0.0566989265798469,
-  "snapshot_count": 13
+  "snapshot_count": 14
 }
