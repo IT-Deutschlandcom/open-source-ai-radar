@@ -4,15 +4,13 @@
   "description": "MLX: An array framework for Apple silicon",
   "language": "C++",
   "license": "MIT",
-  "topics": [
-    "mlx"
-  ],
-  "stars": 29619,
+  "topics": [],
+  "stars": 29620,
   "forks": 2580,
   "open_issues": 72,
   "watchers": 213,
   "created_at": "2023-11-28T23:33:45Z",
-  "pushed_at": "2026-12-24T10:59:49Z",
+  "pushed_at": "2026-12-25T02:19:04Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/ml-explore.png",
   "radar_score": 75.91,

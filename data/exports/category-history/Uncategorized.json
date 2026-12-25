@@ -390,6 +390,21 @@
       "top_project": "microsoft/vscode",
       "trend": "declining",
       "momentum_score": 0.0
+    },
+    {
+      "id": 321,
+      "category": "Uncategorized",
+      "timestamp": "2026-12-25T02:21:28.369191+00:00",
+      "total_tracked": 1362,
+      "new_this_period": 0,
+      "avg_stars": 2418.0,
+      "avg_growth_rate": 0.0,
+      "avg_velocity": 55.7,
+      "avg_health": 56.4,
+      "total_stars": 3293195,
+      "top_project": "microsoft/vscode",
+      "trend": "declining",
+      "momentum_score": 0.0
     }
   ]
 }
