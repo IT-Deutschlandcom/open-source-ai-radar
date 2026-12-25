@@ -4,7 +4,19 @@
   "description": "What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers?",
   "language": "TypeScript",
   "license": "NOASSERTION",
-  "topics": [],
+  "topics": [
+    "agents",
+    "ai",
+    "context-window",
+    "framework",
+    "llms",
+    "memory",
+    "orchestration",
+    "prompt-engineering",
+    "rag",
+    "12-factor",
+    "12-factor-agents"
+  ],
   "stars": 27798,
   "forks": 2091,
   "open_issues": 17,
@@ -13,11 +25,11 @@
   "pushed_at": "2025-09-21T14:37:40Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/humanlayer.png",
-  "radar_score": 61.45,
-  "impact": 92.84,
-  "velocity": 47.77,
+  "radar_score": 61.46,
+  "impact": 92.87,
+  "velocity": 47.78,
   "health": 30.38,
-  "global_percentile": 3.86,
+  "global_percentile": 2.29,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers?",
@@ -32,5 +44,5 @@
   "forks_30d": 1,
   "days_since_last_push": 459,
   "freshness_score": 0.010152858373369763,
-  "snapshot_count": 16
+  "snapshot_count": 17
 }

@@ -4,20 +4,26 @@
   "description": "open-source coding agent",
   "language": "TypeScript",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "open-source",
+    "developer-tools",
+    "ai",
+    "agent",
+    "cli"
+  ],
   "stars": 36729,
-  "forks": 5654,
+  "forks": 5652,
   "open_issues": 246,
   "watchers": 168,
   "created_at": "2023-05-24T03:39:39Z",
   "pushed_at": "2026-12-24T07:39:23Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/continuedev.png",
-  "radar_score": 77.75,
-  "impact": 95.14,
+  "radar_score": 77.76,
+  "impact": 95.16,
   "velocity": 67.88,
   "health": 63.75,
-  "global_percentile": 84.86,
+  "global_percentile": 85.0,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "open-source coding agent",
@@ -32,5 +38,5 @@
   "forks_30d": 3,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 15
+  "snapshot_count": 16
 }

@@ -4,7 +4,10 @@
   "description": "The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more.",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "ai-agents",
+    "genai"
+  ],
   "stars": 41467,
   "forks": 7419,
   "open_issues": 8,
@@ -13,11 +16,11 @@
   "pushed_at": "2026-12-24T11:30:12Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/ashishpatel26.png",
-  "radar_score": 75.45,
-  "impact": 96.81,
+  "radar_score": 75.46,
+  "impact": 96.82,
   "velocity": 63.27,
   "health": 58.35,
-  "global_percentile": 67.57,
+  "global_percentile": 66.14,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, a",
@@ -32,5 +35,5 @@
   "forks_30d": 13,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 16
+  "snapshot_count": 17
 }

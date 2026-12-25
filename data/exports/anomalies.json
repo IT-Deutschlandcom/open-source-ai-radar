@@ -1,5 +1,5 @@
 {
-  "detected_at": "2026-12-25T02:21:28.367175+00:00",
+  "detected_at": "2026-12-25T04:14:40.825352+00:00",
   "total_anomalies": 1,
   "by_type": {
     "star_spikes": 0,
@@ -11,18 +11,18 @@
   "star_spikes": [],
   "fork_spikes": [
     {
-      "repo_full_name": "alphaXiv/OpenResearch",
-      "stars": 9026,
-      "forks": 661,
-      "language": "Rust",
-      "url": "https://github.com/alphaXiv/OpenResearch",
-      "radar_score": 71.53,
+      "repo_full_name": "alchaincyf/zhangxuefeng-skill",
+      "stars": 10942,
+      "forks": 2697,
+      "language": null,
+      "url": "https://github.com/alchaincyf/zhangxuefeng-skill",
+      "radar_score": 69.43,
       "metric": "forks",
-      "current_rate": 2.1,
-      "normal_rate": 0.5,
+      "current_rate": 0.4,
+      "normal_rate": 0.1,
       "deviation": 4.3,
-      "forks_7d": 15,
-      "forks_30d": 15,
+      "forks_7d": 3,
+      "forks_30d": 3,
       "anomaly_type": "fork_spikes"
     }
   ],

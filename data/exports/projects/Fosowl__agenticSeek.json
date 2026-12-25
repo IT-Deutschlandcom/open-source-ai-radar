@@ -4,7 +4,16 @@
   "description": "Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity.",
   "language": "Python",
   "license": "GPL-3.0",
-  "topics": [],
+  "topics": [
+    "agentic-ai",
+    "agents",
+    "ai",
+    "deepseek-r1",
+    "llm",
+    "llm-agents",
+    "voice-assistant",
+    "autonomous-agents"
+  ],
   "stars": 27766,
   "forks": 3134,
   "open_issues": 22,
@@ -13,11 +22,11 @@
   "pushed_at": "2026-12-24T13:58:39Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Fosowl.png",
-  "radar_score": 74.03,
-  "impact": 93.19,
+  "radar_score": 74.04,
+  "impact": 93.22,
   "velocity": 63.33,
   "health": 58.35,
-  "global_percentile": 55.0,
+  "global_percentile": 52.29,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity.",
@@ -32,5 +41,5 @@
   "forks_30d": 4,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 11
+  "snapshot_count": 12
 }
