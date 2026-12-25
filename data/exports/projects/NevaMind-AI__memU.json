@@ -21,14 +21,14 @@
   "open_issues": 99,
   "watchers": 62,
   "created_at": "2025-07-29T01:54:40Z",
-  "pushed_at": "2026-12-25T13:47:27Z",
+  "pushed_at": "2026-12-25T17:53:26Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/NevaMind-AI.png",
   "radar_score": 72.55,
-  "impact": 86.85,
+  "impact": 86.84,
   "velocity": 64.63,
   "health": 60.75,
-  "global_percentile": 40.14,
+  "global_percentile": 42.71,
   "category": "MCP",
   "sub_category": "",
   "summary": "Personal memory across agents",
@@ -43,5 +43,5 @@
   "forks_30d": 1,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 15
+  "snapshot_count": 16
 }

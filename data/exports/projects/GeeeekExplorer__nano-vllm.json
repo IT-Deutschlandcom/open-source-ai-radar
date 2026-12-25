@@ -24,7 +24,7 @@
   "impact": 90.32,
   "velocity": 52.05,
   "health": 39.4,
-  "global_percentile": 6.71,
+  "global_percentile": 6.57,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "Nano vLLM",
@@ -39,5 +39,5 @@
   "forks_30d": 9,
   "days_since_last_push": 243,
   "freshness_score": 0.08803683258237255,
-  "snapshot_count": 19
+  "snapshot_count": 20
 }

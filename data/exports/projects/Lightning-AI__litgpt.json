@@ -21,11 +21,11 @@
   "pushed_at": "2026-12-09T20:13:39Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Lightning-AI.png",
-  "radar_score": 68.08,
+  "radar_score": 68.0,
   "impact": 88.72,
-  "velocity": 51.18,
-  "health": 58.71,
-  "global_percentile": 17.86,
+  "velocity": 51.17,
+  "health": 58.42,
+  "global_percentile": 16.86,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale.",
@@ -38,7 +38,7 @@
   "star_growth_acceleration": 1.0,
   "forks_7d": 2,
   "forks_30d": 2,
-  "days_since_last_push": 15,
-  "freshness_score": 0.8607079764250578,
-  "snapshot_count": 10
+  "days_since_last_push": 16,
+  "freshness_score": 0.8521437889662113,
+  "snapshot_count": 11
 }

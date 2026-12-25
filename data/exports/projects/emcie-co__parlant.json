@@ -23,9 +23,9 @@
   "owner_avatar": "https://github.com/emcie-co.png",
   "radar_score": 64.63,
   "impact": 89.6,
-  "velocity": 47.22,
+  "velocity": 47.21,
   "health": 49.05,
-  "global_percentile": 7.86,
+  "global_percentile": 7.57,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "Parlant lets you build and operate reliable CX and support agents from your own AI coding agents.",
@@ -40,5 +40,5 @@
   "forks_30d": -3,
   "days_since_last_push": 31,
   "freshness_score": 0.7334469562242892,
-  "snapshot_count": 13
+  "snapshot_count": 14
 }

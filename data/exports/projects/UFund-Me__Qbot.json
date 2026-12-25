@@ -35,7 +35,7 @@
   "impact": 91.69,
   "velocity": 46.28,
   "health": 39.08,
-  "global_percentile": 4.14,
+  "global_percentile": 3.86,
   "category": "LLM Frameworks",
   "sub_category": "quantization",
   "summary": "[🔥updating ...] AI 自动量化交易机器人(完全本地部署) AI-powered Quantitative Investment Research Platform. 📃 online docs: https://ufund-me.github.io/Qbot   ✨ :news: qbot-mini: https://github.com/Charmve/iQuant",
@@ -50,5 +50,5 @@
   "forks_30d": 3,
   "days_since_last_push": 289,
   "freshness_score": 0.05557621261148306,
-  "snapshot_count": 13
+  "snapshot_count": 14
 }

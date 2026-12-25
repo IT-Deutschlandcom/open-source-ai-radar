@@ -32,10 +32,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/opendataloader-project.png",
   "radar_score": 72.78,
-  "impact": 92.73,
-  "velocity": 60.83,
+  "impact": 92.72,
+  "velocity": 60.82,
   "health": 57.61,
-  "global_percentile": 42.86,
+  "global_percentile": 44.86,
   "category": "RAG",
   "sub_category": "rag framework",
   "summary": "PDF Parser for AI-ready data. Open-source.",
@@ -50,5 +50,5 @@
   "forks_30d": 16,
   "days_since_last_push": 2,
   "freshness_score": 0.9801986733067553,
-  "snapshot_count": 18
+  "snapshot_count": 19
 }

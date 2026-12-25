@@ -34,7 +34,7 @@
   "impact": 90.59,
   "velocity": 54.87,
   "health": 55.6,
-  "global_percentile": 21.86,
+  "global_percentile": 22.29,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "✅（已完结）超级全面的 深度学习 笔记【土堆 Pytorch】【李沐 动手学深度学习】【吴恩达 深度学习】【大飞 大模型Agent】",
@@ -49,5 +49,5 @@
   "forks_30d": 0,
   "days_since_last_push": 6,
   "freshness_score": 0.9417645335842487,
-  "snapshot_count": 12
+  "snapshot_count": 13
 }

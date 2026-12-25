@@ -25,9 +25,9 @@
   "owner_avatar": "https://github.com/aiming-lab.png",
   "radar_score": 62.59,
   "impact": 87.79,
-  "velocity": 52.05,
+  "velocity": 52.06,
   "health": 37.02,
-  "global_percentile": 4.0,
+  "global_percentile": 3.71,
   "category": "AI Coding Tools",
   "sub_category": "ide extension",
   "summary": "Fully autonomous & self-evolving research from idea to paper. Chat an Idea. Get a Paper. 🦞",
@@ -42,5 +42,5 @@
   "forks_30d": -1,
   "days_since_last_push": 128,
   "freshness_score": 0.27803730045319414,
-  "snapshot_count": 6
+  "snapshot_count": 7
 }

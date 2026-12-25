@@ -30,7 +30,7 @@
   "impact": 86.33,
   "velocity": 65.06,
   "health": 58.35,
-  "global_percentile": 35.0,
+  "global_percentile": 36.86,
   "category": "MCP",
   "sub_category": "",
   "summary": "一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。",
@@ -45,5 +45,5 @@
   "forks_30d": 33,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 21
+  "snapshot_count": 22
 }

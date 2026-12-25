@@ -22,7 +22,7 @@
   "impact": 92.63,
   "velocity": 57.09,
   "health": 59.32,
-  "global_percentile": 34.86,
+  "global_percentile": 36.57,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "Universal LLM Deployment Engine with ML Compilation",
@@ -37,5 +37,5 @@
   "forks_30d": 20,
   "days_since_last_push": 13,
   "freshness_score": 0.8780954309205613,
-  "snapshot_count": 17
+  "snapshot_count": 18
 }

@@ -37,7 +37,7 @@
   "impact": 89.33,
   "velocity": 44.29,
   "health": 39.73,
-  "global_percentile": 2.0,
+  "global_percentile": 2.29,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "Easy-to-use and powerful LLM and SLM library with awesome model zoo.",
@@ -52,5 +52,5 @@
   "forks_30d": 0,
   "days_since_last_push": 216,
   "freshness_score": 0.11532512103806251,
-  "snapshot_count": 6
+  "snapshot_count": 7
 }

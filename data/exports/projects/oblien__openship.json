@@ -19,10 +19,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/oblien.png",
   "radar_score": 74.65,
-  "impact": 86.51,
+  "impact": 86.5,
   "velocity": 68.89,
   "health": 63.75,
-  "global_percentile": 58.43,
+  "global_percentile": 60.0,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "Self-hosted deployment platform",
@@ -37,5 +37,5 @@
   "forks_30d": 3,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 19
+  "snapshot_count": 20
 }

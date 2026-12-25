@@ -25,14 +25,14 @@
   "open_issues": 429,
   "watchers": 51,
   "created_at": "2022-01-19T10:40:31Z",
-  "pushed_at": "2026-12-25T15:58:21Z",
+  "pushed_at": "2026-12-25T22:10:20Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/keploy.png",
   "radar_score": 72.94,
-  "impact": 89.42,
+  "impact": 89.41,
   "velocity": 60.68,
   "health": 63.75,
-  "global_percentile": 43.86,
+  "global_percentile": 45.86,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "Open-source platform for creating safe, isolated production sandboxes for API, integration, and E2E testing.",
@@ -47,5 +47,5 @@
   "forks_30d": 3,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 21
+  "snapshot_count": 22
 }

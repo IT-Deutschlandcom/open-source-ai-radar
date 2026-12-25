@@ -16,7 +16,7 @@
     "vector-search"
   ],
   "stars": 31685,
-  "forks": 3130,
+  "forks": 3131,
   "open_issues": 185,
   "watchers": 93,
   "created_at": "2026-04-07T06:34:26Z",
@@ -27,7 +27,7 @@
   "impact": 92.76,
   "velocity": 69.46,
   "health": 60.75,
-  "global_percentile": 75.43,
+  "global_percentile": 75.86,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
@@ -38,9 +38,9 @@
   "star_growth_rate_7d": 24.8,
   "star_growth_rate_30d": 24.8,
   "star_growth_acceleration": 1.0,
-  "forks_7d": 19,
-  "forks_30d": 19,
+  "forks_7d": 20,
+  "forks_30d": 20,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 19
+  "snapshot_count": 20
 }

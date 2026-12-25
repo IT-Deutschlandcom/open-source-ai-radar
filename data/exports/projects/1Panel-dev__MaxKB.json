@@ -18,7 +18,7 @@
     "agentic-ai"
   ],
   "stars": 23754,
-  "forks": 3323,
+  "forks": 3322,
   "open_issues": 18,
   "watchers": 119,
   "created_at": "2023-09-14T02:05:12Z",
@@ -29,7 +29,7 @@
   "impact": 92.31,
   "velocity": 61.54,
   "health": 58.35,
-  "global_percentile": 45.71,
+  "global_percentile": 47.71,
   "category": "AI Agents",
   "sub_category": "conversational agent",
   "summary": "🔥 MaxKB is an open-source platform for building enterprise-grade agents.  强大易用的开源企业级智能体平台。",
@@ -40,9 +40,9 @@
   "star_growth_rate_7d": 24.6,
   "star_growth_rate_30d": 24.6,
   "star_growth_acceleration": 1.0,
-  "forks_7d": 25,
-  "forks_30d": 25,
+  "forks_7d": 24,
+  "forks_30d": 24,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 20
+  "snapshot_count": 21
 }

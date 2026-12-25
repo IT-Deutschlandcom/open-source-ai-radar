@@ -25,7 +25,7 @@
   "impact": 91.46,
   "velocity": 61.44,
   "health": 63.01,
-  "global_percentile": 52.43,
+  "global_percentile": 54.29,
   "category": "LLM Frameworks",
   "sub_category": "serving",
   "summary": "基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用    -    Browser extension and cross-platform desktop application for translation based on ChatGPT API.",
@@ -40,5 +40,5 @@
   "forks_30d": -1,
   "days_since_last_push": 2,
   "freshness_score": 0.9801986733067553,
-  "snapshot_count": 10
+  "snapshot_count": 11
 }

@@ -24,10 +24,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/eigent-ai.png",
   "radar_score": 74.88,
-  "impact": 89.17,
+  "impact": 89.16,
   "velocity": 66.5,
   "health": 63.75,
-  "global_percentile": 60.86,
+  "global_percentile": 62.14,
   "category": "AI Agents",
   "sub_category": "task agent",
   "summary": "Eigent: The Open Source and Free Alternative to Claude Cowork",
@@ -42,5 +42,5 @@
   "forks_30d": -1,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 18
+  "snapshot_count": 19
 }

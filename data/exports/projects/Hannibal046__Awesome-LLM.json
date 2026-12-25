@@ -7,17 +7,17 @@
   "topics": [],
   "stars": 27575,
   "forks": 2834,
-  "open_issues": 42,
+  "open_issues": 43,
   "watchers": 407,
   "created_at": "2023-02-17T14:12:21Z",
   "pushed_at": "2025-07-31T02:38:24Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Hannibal046.png",
-  "radar_score": 64.05,
+  "radar_score": 64.07,
   "impact": 93.97,
-  "velocity": 47.93,
+  "velocity": 47.97,
   "health": 38.76,
-  "global_percentile": 6.14,
+  "global_percentile": 6.29,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "Awesome-LLM: a curated list of Large Language Model",
@@ -32,5 +32,5 @@
   "forks_30d": 7,
   "days_since_last_push": 512,
   "freshness_score": 0.005976022895005943,
-  "snapshot_count": 15
+  "snapshot_count": 16
 }

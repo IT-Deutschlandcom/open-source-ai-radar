@@ -38,7 +38,7 @@
   "impact": 87.6,
   "velocity": 49.32,
   "health": 62.29,
-  "global_percentile": 16.86,
+  "global_percentile": 16.43,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "Semantic segmentation models with 500+ pretrained convolutional and transformer-based backbones.",
@@ -53,5 +53,5 @@
   "forks_30d": -1,
   "days_since_last_push": 4,
   "freshness_score": 0.9607894391523232,
-  "snapshot_count": 7
+  "snapshot_count": 8
 }

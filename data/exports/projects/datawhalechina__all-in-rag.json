@@ -30,7 +30,7 @@
   "impact": 87.85,
   "velocity": 63.53,
   "health": 44.08,
-  "global_percentile": 19.0,
+  "global_percentile": 18.71,
   "category": "RAG",
   "sub_category": "vector database",
   "summary": "🔍大模型应用开发实战一：RAG 技术全栈指南，在线阅读地址：https://datawhalechina.github.io/all-in-rag/",
@@ -45,5 +45,5 @@
   "forks_30d": 51,
   "days_since_last_push": 39,
   "freshness_score": 0.6770568744981647,
-  "snapshot_count": 20
+  "snapshot_count": 21
 }
