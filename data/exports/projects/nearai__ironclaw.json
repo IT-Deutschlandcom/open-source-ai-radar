@@ -23,7 +23,7 @@
   "impact": 87.25,
   "velocity": 59.78,
   "health": 47.88,
-  "global_percentile": 16.57,
+  "global_percentile": 18.29,
   "category": "AI Coding Tools",
   "sub_category": "code review",
   "summary": "IronClaw is an Agent OS focused on privacy, security and extensibility",
@@ -38,5 +38,5 @@
   "forks_30d": -2,
   "days_since_last_push": 45,
   "freshness_score": 0.6376281516217733,
-  "snapshot_count": 9
+  "snapshot_count": 10
 }

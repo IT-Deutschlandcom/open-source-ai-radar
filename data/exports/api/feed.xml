@@ -5,7 +5,7 @@
     <link>https://erbharatmalhotra.github.io/open-source-ai-radar/</link>
     <description>Trending open-source AI projects ranked by velocity</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 04:14:41 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:22:40 +0000</lastBuildDate>
     <atom:link href="https://erbharatmalhotra.github.io/open-source-ai-radar/api/feed.xml"
                rel="self" type="application/rss+xml"/>
     <item>
@@ -21,7 +21,7 @@
       <link>https://github.com/walidboulanouar/freefall</link>
       <description>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-25T03:03:14Z</pubDate>
+      <pubDate>2026-12-25T09:41:38Z</pubDate>
       <guid>https://github.com/walidboulanouar/freefall</guid>
     </item>
     <item>
@@ -37,7 +37,7 @@
       <link>https://github.com/BaaRai/ARTEX</link>
       <description>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
       <category>MCP</category>
-      <pubDate>2026-12-25T00:11:59Z</pubDate>
+      <pubDate>2026-12-25T09:30:21Z</pubDate>
       <guid>https://github.com/BaaRai/ARTEX</guid>
     </item>
     <item>
@@ -45,7 +45,7 @@
       <link>https://github.com/rocketride-org/rocketride-server</link>
       <description>RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.</description>
       <category>MCP</category>
-      <pubDate>2026-12-25T03:57:09Z</pubDate>
+      <pubDate>2026-12-25T09:29:23Z</pubDate>
       <guid>https://github.com/rocketride-org/rocketride-server</guid>
     </item>
     <item>
@@ -53,7 +53,7 @@
       <link>https://github.com/kingcharleslzy-ai/dsh-purge</link>
       <description>dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。</description>
       <category>AI Safety & Alignment</category>
-      <pubDate>2026-12-24T13:13:59Z</pubDate>
+      <pubDate>2026-12-25T10:05:43Z</pubDate>
       <guid>https://github.com/kingcharleslzy-ai/dsh-purge</guid>
     </item>
     <item>
@@ -77,16 +77,24 @@
       <link>https://github.com/wrong-nebula/sculta</link>
       <description>A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server</description>
       <category>MCP</category>
-      <pubDate>2026-12-24T04:58:10Z</pubDate>
+      <pubDate>2026-12-25T08:10:52Z</pubDate>
       <guid>https://github.com/wrong-nebula/sculta</guid>
     </item>
     <item>
-      <title>tangency-labs/solidcraft</title>
-      <link>https://github.com/tangency-labs/solidcraft</link>
-      <description>SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.</description>
-      <category>MCP</category>
-      <pubDate>2026-12-25T04:04:06Z</pubDate>
-      <guid>https://github.com/tangency-labs/solidcraft</guid>
+      <title>Kuberwastaken/claurst</title>
+      <link>https://github.com/Kuberwastaken/claurst</link>
+      <description>Agentic Coding for Builders who Ship</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-12-14T12:59:51Z</pubDate>
+      <guid>https://github.com/Kuberwastaken/claurst</guid>
+    </item>
+    <item>
+      <title>jesdga95/basalt</title>
+      <link>https://github.com/jesdga95/basalt</link>
+      <description>Local inference engine optimized for NVIDIA Blackwell</description>
+      <category>Local AI</category>
+      <pubDate>2026-12-25T08:38:23Z</pubDate>
+      <guid>https://github.com/jesdga95/basalt</guid>
     </item>
     <item>
       <title>awesome-dsh-plugin/awesome-dsh-plugin</title>
@@ -97,12 +105,12 @@
       <guid>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</guid>
     </item>
     <item>
-      <title>aden-hive/hive</title>
-      <link>https://github.com/aden-hive/hive</link>
-      <description>Multi-Agent Harness for Production AI</description>
-      <category>Uncategorized</category>
-      <pubDate>2026-12-11T20:06:10Z</pubDate>
-      <guid>https://github.com/aden-hive/hive</guid>
+      <title>tangency-labs/solidcraft</title>
+      <link>https://github.com/tangency-labs/solidcraft</link>
+      <description>SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.</description>
+      <category>MCP</category>
+      <pubDate>2026-12-25T10:14:33Z</pubDate>
+      <guid>https://github.com/tangency-labs/solidcraft</guid>
     </item>
     <item>
       <title>anhao/ai-pose-gallery-zh</title>
@@ -125,8 +133,16 @@
       <link>https://github.com/Fei-Craft/DS-Bot</link>
       <description>A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-25T04:08:19Z</pubDate>
+      <pubDate>2026-12-25T10:18:16Z</pubDate>
       <guid>https://github.com/Fei-Craft/DS-Bot</guid>
+    </item>
+    <item>
+      <title>Gathin23/cleanyourtv</title>
+      <link>https://github.com/Gathin23/cleanyourtv</link>
+      <description>Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-12-25T08:20:00Z</pubDate>
+      <guid>https://github.com/Gathin23/cleanyourtv</guid>
     </item>
     <item>
       <title>microsoft/FreeHand</title>
@@ -149,24 +165,8 @@
       <link>https://github.com/morluto/rea</link>
       <description>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools</description>
       <category>MCP</category>
-      <pubDate>2026-12-25T04:01:48Z</pubDate>
+      <pubDate>2026-12-25T10:10:33Z</pubDate>
       <guid>https://github.com/morluto/rea</guid>
-    </item>
-    <item>
-      <title>ccch1mneyyy/dsh-Go</title>
-      <link>https://github.com/ccch1mneyyy/dsh-Go</link>
-      <description>dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。</description>
-      <category>LLM Frameworks</category>
-      <pubDate>2026-12-24T19:10:15Z</pubDate>
-      <guid>https://github.com/ccch1mneyyy/dsh-Go</guid>
-    </item>
-    <item>
-      <title>Gathin23/cleanyourtv</title>
-      <link>https://github.com/Gathin23/cleanyourtv</link>
-      <description>Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.</description>
-      <category>AI Coding Tools</category>
-      <pubDate>2026-12-21T14:39:33Z</pubDate>
-      <guid>https://github.com/Gathin23/cleanyourtv</guid>
     </item>
   </channel>
 </rss>

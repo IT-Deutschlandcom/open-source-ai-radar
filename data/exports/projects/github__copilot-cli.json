@@ -15,9 +15,9 @@
   "owner_avatar": "https://github.com/github.png",
   "radar_score": 70.2,
   "impact": 89.59,
-  "velocity": 59.95,
+  "velocity": 59.94,
   "health": 53.55,
-  "global_percentile": 24.86,
+  "global_percentile": 27.0,
   "category": "AI Coding Tools",
   "sub_category": "cli tool",
   "summary": "GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal. ",
@@ -32,5 +32,5 @@
   "forks_30d": 0,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 12
+  "snapshot_count": 13
 }

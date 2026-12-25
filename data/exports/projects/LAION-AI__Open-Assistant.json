@@ -27,7 +27,7 @@
   "impact": 95.41,
   "velocity": 51.63,
   "health": 38.75,
-  "global_percentile": 11.14,
+  "global_percentile": 12.71,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "OpenAssistant is a chat-based assistant that understands tasks, can interact with third-party systems, and retrieve information dynamically to do so.",
@@ -42,5 +42,5 @@
   "forks_30d": -1,
   "days_since_last_push": 860,
   "freshness_score": 0.0001841057936675792,
-  "snapshot_count": 9
+  "snapshot_count": 10
 }

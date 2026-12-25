@@ -31,7 +31,7 @@
   "impact": 92.49,
   "velocity": 50.6,
   "health": 38.75,
-  "global_percentile": 7.29,
+  "global_percentile": 9.14,
   "category": "Multimodal AI",
   "sub_category": "vision-language",
   "summary": "[NeurIPS'23 Oral] Visual Instruction Tuning (LLaVA) built towards GPT-4V level capabilities and beyond.",
@@ -44,7 +44,7 @@
   "star_growth_acceleration": 1.0,
   "forks_7d": 0,
   "forks_30d": 0,
-  "days_since_last_push": 864,
-  "freshness_score": 0.0001768869022425666,
-  "snapshot_count": 11
+  "days_since_last_push": 865,
+  "freshness_score": 0.00017512684815765842,
+  "snapshot_count": 12
 }

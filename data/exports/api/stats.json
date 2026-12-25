@@ -1,9 +1,9 @@
 {
   "repos": 5734,
-  "snapshots": 13299,
-  "scores": 13300,
+  "snapshots": 13999,
+  "scores": 14000,
   "analyzed": 5734,
-  "total_stars": 40869776,
+  "total_stars": 40884910,
   "snapshot_dates": [
     "2026-12-25",
     "2026-12-24",
@@ -24,9 +24,9 @@
     "Java": 99
   },
   "total_repos": 5734,
-  "processed": 905,
-  "unprocessed": 4829,
-  "last_run": "2026-12-25T04:14:27.983032+00:00",
+  "processed": 910,
+  "unprocessed": 4824,
+  "last_run": "2026-12-25T10:22:24.650951+00:00",
   "api_version": "1.0",
-  "generated_at": "2026-12-25T04:14:41.170228+00:00"
+  "generated_at": "2026-12-25T10:22:40.444022+00:00"
 }

@@ -36,7 +36,7 @@
   "impact": 88.26,
   "velocity": 58.48,
   "health": 60.92,
-  "global_percentile": 29.0,
+  "global_percentile": 31.29,
   "category": "MCP",
   "sub_category": "server",
   "summary": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection",
@@ -51,5 +51,5 @@
   "forks_30d": 4,
   "days_since_last_push": 8,
   "freshness_score": 0.9231163463866358,
-  "snapshot_count": 14
+  "snapshot_count": 15
 }

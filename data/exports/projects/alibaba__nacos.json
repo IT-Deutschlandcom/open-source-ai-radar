@@ -34,7 +34,7 @@
   "impact": 96.74,
   "velocity": 67.79,
   "health": 61.15,
-  "global_percentile": 84.71,
+  "global_percentile": 84.57,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications.",
@@ -49,5 +49,5 @@
   "forks_30d": -2,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 16
+  "snapshot_count": 17
 }

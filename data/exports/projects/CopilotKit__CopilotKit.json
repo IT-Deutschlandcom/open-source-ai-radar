@@ -27,7 +27,7 @@
     "js"
   ],
   "stars": 39403,
-  "forks": 4928,
+  "forks": 4929,
   "open_issues": 138,
   "watchers": 184,
   "created_at": "2023-06-19T04:08:31Z",
@@ -38,7 +38,7 @@
   "impact": 95.4,
   "velocity": 66.46,
   "health": 63.38,
-  "global_percentile": 81.29,
+  "global_percentile": 81.14,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol",
@@ -49,9 +49,9 @@
   "star_growth_rate_7d": 14.75,
   "star_growth_rate_30d": 14.75,
   "star_growth_acceleration": 1.0,
-  "forks_7d": 12,
-  "forks_30d": 12,
+  "forks_7d": 13,
+  "forks_30d": 13,
   "days_since_last_push": 1,
   "freshness_score": 0.9900498337491681,
-  "snapshot_count": 19
+  "snapshot_count": 20
 }
