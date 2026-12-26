@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:15:16.606787+00:00",
+  "generated_at": "2026-12-26T02:20:03.739180+00:00",
   "rising_stars_count": 25,
   "hidden_gems_count": 0,
   "losing_momentum_count": 0,
@@ -16,8 +16,8 @@
       "radar_score": 83.6,
       "global_percentile": 99.86,
       "category_percentile": 0.0,
-      "stars": 43605,
-      "forks": 7253,
+      "stars": 43689,
+      "forks": 7264,
       "language": "Python",
       "url": "https://github.com/walidboulanouar/freefall",
       "category": "LLM Frameworks",
@@ -35,7 +35,7 @@
       "global_percentile": 99.57,
       "category_percentile": 0.0,
       "stars": 78750,
-      "forks": 60404,
+      "forks": 60405,
       "language": "Python",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "category": "MCP",
@@ -52,8 +52,8 @@
       "radar_score": 83.2,
       "global_percentile": 99.71,
       "category_percentile": 0.0,
-      "stars": 52738,
-      "forks": 18986,
+      "stars": 52877,
+      "forks": 19032,
       "language": "Go",
       "url": "https://github.com/BaaRai/ARTEX",
       "category": "MCP",
@@ -89,7 +89,7 @@
       "global_percentile": 86.14,
       "category_percentile": 0.0,
       "stars": 19801,
-      "forks": 8506,
+      "forks": 8507,
       "language": "Python",
       "url": "https://github.com/rocketride-org/rocketride-server",
       "category": "MCP",
@@ -101,27 +101,27 @@
   "categories": [
     {
       "category": "Uncategorized",
-      "count": 1367
+      "count": 1370
     },
     {
       "category": "AI Coding Tools",
-      "count": 973
+      "count": 977
     },
     {
       "category": "LLM Frameworks",
-      "count": 851
+      "count": 854
     },
     {
       "category": "MCP",
-      "count": 664
+      "count": 669
     },
     {
       "category": "AI Agents",
-      "count": 660
+      "count": 661
     },
     {
       "category": "Local AI",
-      "count": 533
+      "count": 534
     },
     {
       "category": "RAG",

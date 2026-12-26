@@ -4,15 +4,8 @@
   "description": "UFO³: Weaving the Digital Agent Galaxy",
   "language": "Python",
   "license": "MIT",
-  "topics": [
-    "agent",
-    "automation",
-    "copilot",
-    "gui",
-    "llm",
-    "windows"
-  ],
-  "stars": 10259,
+  "topics": [],
+  "stars": 10260,
   "forks": 1110,
   "open_issues": 51,
   "watchers": 500,
