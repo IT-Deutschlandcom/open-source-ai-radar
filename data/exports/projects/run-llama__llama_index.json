@@ -4,9 +4,20 @@
   "description": "LlamaIndex is the document processing platform for AI",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "agents",
+    "application",
+    "data",
+    "fine-tuning",
+    "framework",
+    "llamaindex",
+    "llm",
+    "rag",
+    "vector-database",
+    "multi-agents"
+  ],
   "stars": 53386,
-  "forks": 8928,
+  "forks": 8927,
   "open_issues": 551,
   "watchers": 335,
   "created_at": "2022-11-02T04:24:54Z",
@@ -14,10 +25,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/run-llama.png",
   "radar_score": 78.15,
-  "impact": 97.36,
+  "impact": 97.37,
   "velocity": 67.27,
   "health": 62.65,
-  "global_percentile": 88.29,
+  "global_percentile": 87.86,
   "category": "RAG",
   "sub_category": "vector database",
   "summary": "LlamaIndex is the document processing platform for AI",
@@ -32,5 +43,5 @@
   "forks_30d": 66,
   "days_since_last_push": 3,
   "freshness_score": 0.9704455335485082,
-  "snapshot_count": 22
+  "snapshot_count": 23
 }

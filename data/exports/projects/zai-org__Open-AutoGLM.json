@@ -4,8 +4,11 @@
   "description": "An Open Phone Agent Model & Framework. Unlocking the AI Phone for Everyone",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 26842,
+  "topics": [
+    "agent",
+    "phone-use-agent"
+  ],
+  "stars": 26843,
   "forks": 4079,
   "open_issues": 199,
   "watchers": 111,
@@ -13,11 +16,11 @@
   "pushed_at": "2026-03-06T08:38:39Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/zai-org.png",
-  "radar_score": 65.67,
-  "impact": 92.79,
-  "velocity": 53.68,
+  "radar_score": 65.68,
+  "impact": 92.8,
+  "velocity": 53.69,
   "health": 39.05,
-  "global_percentile": 9.71,
+  "global_percentile": 9.14,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "An Open Phone Agent Model & Framework. Unlocking the AI Phone for Everyone",
@@ -32,5 +35,5 @@
   "forks_30d": -2,
   "days_since_last_push": 294,
   "freshness_score": 0.05286572873835037,
-  "snapshot_count": 19
+  "snapshot_count": 20
 }

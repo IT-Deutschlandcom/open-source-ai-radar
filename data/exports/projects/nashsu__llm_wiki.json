@@ -13,11 +13,11 @@
   "pushed_at": "2026-10-21T11:17:29Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/nashsu.png",
-  "radar_score": 68.17,
-  "impact": 90.83,
-  "velocity": 58.68,
+  "radar_score": 68.18,
+  "impact": 90.86,
+  "velocity": 58.7,
   "health": 45.18,
-  "global_percentile": 17.57,
+  "global_percentile": 16.86,
   "category": "RAG",
   "sub_category": "rag framework",
   "summary": "LLM Wiki is a cross-platform desktop application that turns your documents into an organized, interlinked knowledge base — automatically. Instead of traditional RAG (retrieve-and-answer from scratch every time), the LLM incrementally builds and maintains a persistent wiki from your sources。",
@@ -28,9 +28,9 @@
   "star_growth_rate_7d": 20.0,
   "star_growth_rate_30d": 20.0,
   "star_growth_acceleration": 1.0,
-  "forks_7d": 13,
-  "forks_30d": 13,
+  "forks_7d": 14,
+  "forks_30d": 14,
   "days_since_last_push": 65,
   "freshness_score": 0.522045776761016,
-  "snapshot_count": 22
+  "snapshot_count": 23
 }

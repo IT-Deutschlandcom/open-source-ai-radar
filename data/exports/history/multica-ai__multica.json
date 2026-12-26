@@ -105,6 +105,62 @@
       "forks": 8080,
       "open_issues": 1253,
       "contributors": 525
+    },
+    {
+      "timestamp": "2026-12-24T10:13:13.959124+00:00",
+      "stars": 61610,
+      "forks": 8095,
+      "open_issues": 1245,
+      "contributors": 528
+    },
+    {
+      "timestamp": "2026-12-24T16:04:35.716639+00:00",
+      "stars": 61648,
+      "forks": 8101,
+      "open_issues": 1244,
+      "contributors": 528
+    },
+    {
+      "timestamp": "2026-12-24T22:06:49.074015+00:00",
+      "stars": 61657,
+      "forks": 8103,
+      "open_issues": 1248,
+      "contributors": 528
+    },
+    {
+      "timestamp": "2026-12-25T04:05:18.809090+00:00",
+      "stars": 61699,
+      "forks": 8110,
+      "open_issues": 1250,
+      "contributors": 528
+    },
+    {
+      "timestamp": "2026-12-25T10:12:57.936277+00:00",
+      "stars": 61757,
+      "forks": 8120,
+      "open_issues": 1249,
+      "contributors": 528
+    },
+    {
+      "timestamp": "2026-12-25T16:04:31.464893+00:00",
+      "stars": 61780,
+      "forks": 8124,
+      "open_issues": 1249,
+      "contributors": 530
+    },
+    {
+      "timestamp": "2026-12-25T22:06:11.310911+00:00",
+      "stars": 61801,
+      "forks": 8124,
+      "open_issues": 1252,
+      "contributors": 530
+    },
+    {
+      "timestamp": "2026-12-26T04:04:56.307077+00:00",
+      "stars": 61818,
+      "forks": 8126,
+      "open_issues": 1253,
+      "contributors": 529
     }
   ],
   "scores": [
@@ -211,6 +267,62 @@
       "radar_score": 78.92,
       "impact": 96.8,
       "velocity": 71.46,
+      "health": 60.75
+    },
+    {
+      "timestamp": "2026-12-24T10:22:55.003052+00:00",
+      "radar_score": 78.92,
+      "impact": 96.81,
+      "velocity": 71.46,
+      "health": 60.75
+    },
+    {
+      "timestamp": "2026-12-24T16:13:49.636723+00:00",
+      "radar_score": 78.93,
+      "impact": 96.83,
+      "velocity": 71.47,
+      "health": 60.75
+    },
+    {
+      "timestamp": "2026-12-24T22:16:34.731181+00:00",
+      "radar_score": 78.93,
+      "impact": 96.82,
+      "velocity": 71.47,
+      "health": 60.75
+    },
+    {
+      "timestamp": "2026-12-25T04:14:27.672040+00:00",
+      "radar_score": 78.94,
+      "impact": 96.84,
+      "velocity": 71.47,
+      "health": 60.75
+    },
+    {
+      "timestamp": "2026-12-25T10:22:24.295034+00:00",
+      "radar_score": 78.94,
+      "impact": 96.83,
+      "velocity": 71.47,
+      "health": 60.75
+    },
+    {
+      "timestamp": "2026-12-25T16:13:39.038420+00:00",
+      "radar_score": 78.94,
+      "impact": 96.84,
+      "velocity": 71.47,
+      "health": 60.75
+    },
+    {
+      "timestamp": "2026-12-25T22:15:15.475446+00:00",
+      "radar_score": 78.94,
+      "impact": 96.84,
+      "velocity": 71.47,
+      "health": 60.75
+    },
+    {
+      "timestamp": "2026-12-26T04:13:48.964565+00:00",
+      "radar_score": 78.94,
+      "impact": 96.85,
+      "velocity": 71.47,
       "health": 60.75
     }
   ],
@@ -348,6 +460,78 @@
       "stars_90d": 513,
       "star_growth_rate_7d": 171.0,
       "star_growth_rate_30d": 171.0,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-24T10:13:13.959124+00:00",
+      "stars_7d": 569,
+      "stars_30d": 569,
+      "stars_90d": 569,
+      "star_growth_rate_7d": 189.66666666666666,
+      "star_growth_rate_30d": 189.66666666666666,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-24T16:04:35.716639+00:00",
+      "stars_7d": 607,
+      "stars_30d": 607,
+      "stars_90d": 607,
+      "star_growth_rate_7d": 151.75,
+      "star_growth_rate_30d": 151.75,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-24T22:06:49.074015+00:00",
+      "stars_7d": 616,
+      "stars_30d": 616,
+      "stars_90d": 616,
+      "star_growth_rate_7d": 154.0,
+      "star_growth_rate_30d": 154.0,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-25T04:05:18.809090+00:00",
+      "stars_7d": 658,
+      "stars_30d": 658,
+      "stars_90d": 658,
+      "star_growth_rate_7d": 164.5,
+      "star_growth_rate_30d": 164.5,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-25T10:12:57.936277+00:00",
+      "stars_7d": 716,
+      "stars_30d": 716,
+      "stars_90d": 716,
+      "star_growth_rate_7d": 179.0,
+      "star_growth_rate_30d": 179.0,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-25T16:04:31.464893+00:00",
+      "stars_7d": 739,
+      "stars_30d": 739,
+      "stars_90d": 739,
+      "star_growth_rate_7d": 147.8,
+      "star_growth_rate_30d": 147.8,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-25T22:06:11.310911+00:00",
+      "stars_7d": 760,
+      "stars_30d": 760,
+      "stars_90d": 760,
+      "star_growth_rate_7d": 152.0,
+      "star_growth_rate_30d": 152.0,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-26T04:04:56.307077+00:00",
+      "stars_7d": 777,
+      "stars_30d": 777,
+      "stars_90d": 777,
+      "star_growth_rate_7d": 155.4,
+      "star_growth_rate_30d": 155.4,
       "freshness_score": 1.0
     }
   ]

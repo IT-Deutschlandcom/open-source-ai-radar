@@ -4,7 +4,10 @@
   "description": "Skills for Design Engineers",
   "language": "TypeScript",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "skills",
+    "ui-skills"
+  ],
   "stars": 12700,
   "forks": 605,
   "open_issues": 7,
@@ -13,11 +16,11 @@
   "pushed_at": "2026-12-22T20:59:52Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/ibelick.png",
-  "radar_score": 67.64,
-  "impact": 82.8,
-  "velocity": 61.0,
+  "radar_score": 67.66,
+  "impact": 82.82,
+  "velocity": 61.02,
   "health": 52.7,
-  "global_percentile": 15.71,
+  "global_percentile": 15.14,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "Skills for Design Engineers",
@@ -32,5 +35,5 @@
   "forks_30d": 5,
   "days_since_last_push": 3,
   "freshness_score": 0.9704455335485082,
-  "snapshot_count": 22
+  "snapshot_count": 23
 }

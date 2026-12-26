@@ -4,7 +4,18 @@
   "description": "Codex-native Academic Research Skills suite for human-in-the-loop academic research workflows",
   "language": "Python",
   "license": "NOASSERTION",
-  "topics": [],
+  "topics": [
+    "academic-pipeline",
+    "academic-research",
+    "academic-writing",
+    "ai-research",
+    "codex",
+    "literature-review",
+    "openai-codex",
+    "peer-review",
+    "prompt-engineering",
+    "research-assistant"
+  ],
   "stars": 16124,
   "forks": 703,
   "open_issues": 5,
@@ -13,11 +24,11 @@
   "pushed_at": "2026-12-26T00:47:36Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Imbad0202.png",
-  "radar_score": 67.13,
-  "impact": 82.69,
-  "velocity": 61.02,
+  "radar_score": 67.35,
+  "impact": 82.73,
+  "velocity": 61.59,
   "health": 50.8,
-  "global_percentile": 14.0,
+  "global_percentile": 14.29,
   "category": "AI Coding Tools",
   "sub_category": "code review",
   "summary": "Codex-native Academic Research Skills suite for human-in-the-loop academic research workflows",
@@ -32,5 +43,5 @@
   "forks_30d": 8,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 21
+  "snapshot_count": 22
 }

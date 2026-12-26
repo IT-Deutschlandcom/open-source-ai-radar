@@ -4,7 +4,14 @@
   "description": "In-depth tutorials on LLMs, RAGs and real-world AI agent applications.",
   "language": "Jupyter Notebook",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "agents",
+    "ai",
+    "llms",
+    "machine-learning",
+    "mcp",
+    "rag"
+  ],
   "stars": 42528,
   "forks": 6777,
   "open_issues": 31,
@@ -13,11 +20,11 @@
   "pushed_at": "2026-11-01T04:39:16Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/patchy631.png",
-  "radar_score": 68.84,
-  "impact": 96.89,
-  "velocity": 54.2,
+  "radar_score": 68.85,
+  "impact": 96.9,
+  "velocity": 54.21,
   "health": 44.47,
-  "global_percentile": 20.57,
+  "global_percentile": 19.57,
   "category": "MCP",
   "sub_category": "",
   "summary": "In-depth tutorials on LLMs, RAGs and real-world AI agent applications.",
@@ -32,5 +39,5 @@
   "forks_30d": -5,
   "days_since_last_push": 54,
   "freshness_score": 0.5827482523739896,
-  "snapshot_count": 17
+  "snapshot_count": 18
 }

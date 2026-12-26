@@ -4,7 +4,15 @@
   "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
   "language": "JavaScript",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "anthropic",
+    "claude",
+    "claude-code",
+    "cli",
+    "plugin",
+    "statusline",
+    "typescript"
+  ],
   "stars": 29446,
   "forks": 1361,
   "open_issues": 11,
@@ -13,11 +21,11 @@
   "pushed_at": "2026-12-17T14:23:40Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/jarrodwatts.png",
-  "radar_score": 68.28,
-  "impact": 88.51,
-  "velocity": 57.51,
+  "radar_score": 68.29,
+  "impact": 88.54,
+  "velocity": 57.52,
   "health": 50.97,
-  "global_percentile": 18.0,
+  "global_percentile": 17.14,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
@@ -32,5 +40,5 @@
   "forks_30d": 0,
   "days_since_last_push": 8,
   "freshness_score": 0.9231163463866358,
-  "snapshot_count": 18
+  "snapshot_count": 19
 }
