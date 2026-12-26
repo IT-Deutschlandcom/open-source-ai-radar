@@ -36,9 +36,9 @@
   "owner_avatar": "https://github.com/feder-cr.png",
   "radar_score": 71.91,
   "impact": 94.83,
-  "velocity": 56.17,
+  "velocity": 56.18,
   "health": 57.25,
-  "global_percentile": 34.86,
+  "global_percentile": 40.86,
   "category": "AI Agents",
   "sub_category": "task agent",
   "summary": "AIHawk: AI job application bot, automated job search, job hunting, auto-apply to resume-matching jobs while you sleep.",
@@ -53,5 +53,5 @@
   "forks_30d": 5,
   "days_since_last_push": 3,
   "freshness_score": 0.9704455335485082,
-  "snapshot_count": 20
+  "snapshot_count": 21
 }

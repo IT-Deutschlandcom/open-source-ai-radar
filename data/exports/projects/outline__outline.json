@@ -21,11 +21,11 @@
   "pushed_at": "2026-12-25T18:48:01Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/outline.png",
-  "radar_score": 71.78,
+  "radar_score": 71.79,
   "impact": 95.61,
   "velocity": 56.3,
   "health": 55.35,
-  "global_percentile": 33.29,
+  "global_percentile": 39.57,
   "category": "RAG",
   "sub_category": "rag framework",
   "summary": "The fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible.",
@@ -40,5 +40,5 @@
   "forks_30d": 15,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 23
+  "snapshot_count": 24
 }

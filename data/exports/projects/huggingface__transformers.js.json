@@ -22,7 +22,7 @@
   "impact": 88.67,
   "velocity": 57.59,
   "health": 63.01,
-  "global_percentile": 30.71,
+  "global_percentile": 36.29,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "State-of-the-art Machine Learning for the web. Run 🤗 Transformers directly in your browser, with no need for a server!",
@@ -37,5 +37,5 @@
   "forks_30d": 3,
   "days_since_last_push": 2,
   "freshness_score": 0.9801986733067553,
-  "snapshot_count": 16
+  "snapshot_count": 17
 }

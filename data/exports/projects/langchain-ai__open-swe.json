@@ -19,14 +19,14 @@
   "open_issues": 0,
   "watchers": 43,
   "created_at": "2025-05-21T21:44:24Z",
-  "pushed_at": "2026-12-26T04:11:21Z",
+  "pushed_at": "2026-12-26T10:16:37Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/langchain-ai.png",
   "radar_score": 66.25,
-  "impact": 85.18,
+  "impact": 85.17,
   "velocity": 50.26,
   "health": 58.35,
-  "global_percentile": 11.14,
+  "global_percentile": 14.86,
   "category": "AI Coding Tools",
   "sub_category": "",
   "summary": "An Open-Source Asynchronous Coding Agent",
@@ -41,5 +41,5 @@
   "forks_30d": -1,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 15
+  "snapshot_count": 16
 }

@@ -34,11 +34,11 @@
   "pushed_at": "2026-12-23T15:54:22Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/meilisearch.png",
-  "radar_score": 73.49,
-  "impact": 95.99,
-  "velocity": 60.65,
+  "radar_score": 73.48,
+  "impact": 95.98,
+  "velocity": 60.64,
   "health": 55.46,
-  "global_percentile": 48.86,
+  "global_percentile": 52.86,
   "category": "RAG",
   "sub_category": "vector database",
   "summary": "A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.",
@@ -53,5 +53,5 @@
   "forks_30d": -1,
   "days_since_last_push": 2,
   "freshness_score": 0.9801986733067553,
-  "snapshot_count": 23
+  "snapshot_count": 24
 }

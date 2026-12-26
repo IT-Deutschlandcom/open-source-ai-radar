@@ -510,6 +510,21 @@
       "top_project": "obra/superpowers",
       "trend": "declining",
       "momentum_score": 0.0
+    },
+    {
+      "id": 411,
+      "category": "AI Agents",
+      "timestamp": "2026-12-26T10:20:57.217693+00:00",
+      "total_tracked": 661,
+      "new_this_period": 0,
+      "avg_stars": 12708.0,
+      "avg_growth_rate": 0.0,
+      "avg_velocity": 62.5,
+      "avg_health": 58.8,
+      "total_stars": 8400150,
+      "top_project": "obra/superpowers",
+      "trend": "declining",
+      "momentum_score": 0.0
     }
   ]
 }

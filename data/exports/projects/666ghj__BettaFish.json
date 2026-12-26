@@ -24,11 +24,11 @@
   "pushed_at": "2026-12-05T08:59:01Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/666ghj.png",
-  "radar_score": 66.2,
+  "radar_score": 66.14,
   "impact": 96.38,
   "velocity": 46.25,
-  "health": 45.87,
-  "global_percentile": 10.86,
+  "health": 45.59,
+  "global_percentile": 14.57,
   "category": "AI Agents",
   "sub_category": "research agent",
   "summary": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
@@ -41,7 +41,7 @@
   "star_growth_acceleration": 1.0,
   "forks_7d": -4,
   "forks_30d": -4,
-  "days_since_last_push": 20,
-  "freshness_score": 0.8187307530779818,
-  "snapshot_count": 18
+  "days_since_last_push": 21,
+  "freshness_score": 0.8105842459701871,
+  "snapshot_count": 19
 }
