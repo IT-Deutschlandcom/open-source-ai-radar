@@ -4,12 +4,8 @@
   "description": "Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.",
   "language": "Go",
   "license": "NOASSERTION",
-  "topics": [
-    "agents",
-    "container",
-    "sandbox"
-  ],
-  "stars": 13736,
+  "topics": [],
+  "stars": 13735,
   "forks": 1282,
   "open_issues": 106,
   "watchers": 49,

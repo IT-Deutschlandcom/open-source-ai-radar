@@ -5,7 +5,7 @@
     <link>https://erbharatmalhotra.github.io/open-source-ai-radar/</link>
     <description>Trending open-source AI projects ranked by velocity</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 10:20:57 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:17:07 +0000</lastBuildDate>
     <atom:link href="https://erbharatmalhotra.github.io/open-source-ai-radar/api/feed.xml"
                rel="self" type="application/rss+xml"/>
     <item>
@@ -13,7 +13,7 @@
       <link>https://github.com/walidboulanouar/freefall</link>
       <description>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-26T08:27:46Z</pubDate>
+      <pubDate>2026-12-26T12:15:09Z</pubDate>
       <guid>https://github.com/walidboulanouar/freefall</guid>
     </item>
     <item>
@@ -21,7 +21,7 @@
       <link>https://github.com/ZhuLinsen/daily_stock_analysis</link>
       <description>LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-f</description>
       <category>MCP</category>
-      <pubDate>2026-12-26T09:03:25Z</pubDate>
+      <pubDate>2026-12-26T13:59:16Z</pubDate>
       <guid>https://github.com/ZhuLinsen/daily_stock_analysis</guid>
     </item>
     <item>
@@ -29,7 +29,7 @@
       <link>https://github.com/BaaRai/ARTEX</link>
       <description>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
       <category>MCP</category>
-      <pubDate>2026-12-26T04:34:30Z</pubDate>
+      <pubDate>2026-12-26T13:33:08Z</pubDate>
       <guid>https://github.com/BaaRai/ARTEX</guid>
     </item>
     <item>
@@ -45,7 +45,7 @@
       <link>https://github.com/saadkamal/opensky</link>
       <description>The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.</description>
       <category>Local AI</category>
-      <pubDate>2026-12-26T10:16:48Z</pubDate>
+      <pubDate>2026-12-26T14:01:47Z</pubDate>
       <guid>https://github.com/saadkamal/opensky</guid>
     </item>
     <item>
@@ -69,7 +69,7 @@
       <link>https://github.com/nanocoai/nanoclaw</link>
       <description>Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to </description>
       <category>AI Coding Tools</category>
-      <pubDate>2026-12-26T00:50:05Z</pubDate>
+      <pubDate>2026-12-26T12:24:13Z</pubDate>
       <guid>https://github.com/nanocoai/nanoclaw</guid>
     </item>
     <item>
@@ -101,7 +101,7 @@
       <link>https://github.com/jesdga95/basalt</link>
       <description>Local inference engine optimized for NVIDIA Blackwell</description>
       <category>Local AI</category>
-      <pubDate>2026-12-26T10:16:35Z</pubDate>
+      <pubDate>2026-12-26T14:02:48Z</pubDate>
       <guid>https://github.com/jesdga95/basalt</guid>
     </item>
     <item>
@@ -109,7 +109,7 @@
       <link>https://github.com/tangency-labs/solidcraft</link>
       <description>SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.</description>
       <category>MCP</category>
-      <pubDate>2026-12-26T10:06:46Z</pubDate>
+      <pubDate>2026-12-26T14:13:34Z</pubDate>
       <guid>https://github.com/tangency-labs/solidcraft</guid>
     </item>
     <item>
@@ -117,7 +117,7 @@
       <link>https://github.com/ACE-Music/ACE-Music-V1-Flash</link>
       <description>ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-26T05:09:02Z</pubDate>
+      <pubDate>2026-12-26T12:27:12Z</pubDate>
       <guid>https://github.com/ACE-Music/ACE-Music-V1-Flash</guid>
     </item>
     <item>
@@ -149,7 +149,7 @@
       <link>https://github.com/Fei-Craft/DS-Bot</link>
       <description>A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-26T10:14:42Z</pubDate>
+      <pubDate>2026-12-26T14:01:17Z</pubDate>
       <guid>https://github.com/Fei-Craft/DS-Bot</guid>
     </item>
     <item>
