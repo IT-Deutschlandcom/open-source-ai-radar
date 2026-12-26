@@ -18,9 +18,9 @@
   "owner_avatar": "https://github.com/datawhalechina.png",
   "radar_score": 65.83,
   "impact": 92.96,
-  "velocity": 48.88,
+  "velocity": 48.87,
   "health": 46.15,
-  "global_percentile": 11.29,
+  "global_percentile": 12.0,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "面向开发者的 LLM 入门教程，吴恩达大模型系列课程中文版",
@@ -35,5 +35,5 @@
   "forks_30d": 2,
   "days_since_last_push": 19,
   "freshness_score": 0.8269591339433623,
-  "snapshot_count": 21
+  "snapshot_count": 22
 }

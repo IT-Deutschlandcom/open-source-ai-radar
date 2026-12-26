@@ -10,7 +10,7 @@
     "rag"
   ],
   "stars": 35483,
-  "forks": 3384,
+  "forks": 3383,
   "open_issues": 2,
   "watchers": 95,
   "created_at": "2024-05-28T03:22:50Z",
@@ -21,7 +21,7 @@
   "impact": 93.38,
   "velocity": 57.72,
   "health": 55.35,
-  "global_percentile": 33.14,
+  "global_percentile": 34.86,
   "category": "RAG",
   "sub_category": "rag framework",
   "summary": "📚 从零开始构建大模型",
@@ -32,9 +32,9 @@
   "star_growth_rate_7d": 17.333333333333332,
   "star_growth_rate_30d": 17.333333333333332,
   "star_growth_acceleration": 1.0,
-  "forks_7d": 9,
-  "forks_30d": 9,
+  "forks_7d": 8,
+  "forks_30d": 8,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 22
+  "snapshot_count": 23
 }

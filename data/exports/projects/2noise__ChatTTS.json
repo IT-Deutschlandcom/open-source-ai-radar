@@ -31,11 +31,11 @@
   "pushed_at": "2026-04-10T16:33:48Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/2noise.png",
-  "radar_score": 65.78,
-  "impact": 95.45,
+  "radar_score": 65.77,
+  "impact": 95.43,
   "velocity": 50.81,
   "health": 39.26,
-  "global_percentile": 10.71,
+  "global_percentile": 11.29,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "A generative speech model for daily dialogue.",
@@ -48,7 +48,7 @@
   "star_growth_acceleration": 1.0,
   "forks_7d": 16,
   "forks_30d": 16,
-  "days_since_last_push": 259,
-  "freshness_score": 0.07502004008532698,
-  "snapshot_count": 19
+  "days_since_last_push": 260,
+  "freshness_score": 0.07427357821433388,
+  "snapshot_count": 20
 }

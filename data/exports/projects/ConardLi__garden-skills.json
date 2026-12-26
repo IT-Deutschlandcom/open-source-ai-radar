@@ -20,11 +20,11 @@
   "pushed_at": "2026-12-13T17:20:38Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/ConardLi.png",
-  "radar_score": 69.78,
+  "radar_score": 69.7,
   "impact": 88.93,
   "velocity": 59.0,
-  "health": 54.23,
-  "global_percentile": 23.43,
+  "health": 53.92,
+  "global_percentile": 24.86,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more.",
@@ -37,7 +37,7 @@
   "star_growth_acceleration": 1.0,
   "forks_7d": 14,
   "forks_30d": 14,
-  "days_since_last_push": 12,
-  "freshness_score": 0.8869204367171575,
-  "snapshot_count": 24
+  "days_since_last_push": 13,
+  "freshness_score": 0.8780954309205613,
+  "snapshot_count": 25
 }

@@ -38,7 +38,7 @@
   "impact": 89.92,
   "velocity": 62.85,
   "health": 60.15,
-  "global_percentile": 46.29,
+  "global_percentile": 48.29,
   "category": "RAG",
   "sub_category": "vector database",
   "summary": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Jav",
@@ -53,5 +53,5 @@
   "forks_30d": 14,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 23
+  "snapshot_count": 24
 }

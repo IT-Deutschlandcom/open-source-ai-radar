@@ -22,7 +22,7 @@
   "impact": 93.65,
   "velocity": 66.48,
   "health": 62.65,
-  "global_percentile": 73.86,
+  "global_percentile": 75.0,
   "category": "MCP",
   "sub_category": "server",
   "summary": "The official Python SDK for Model Context Protocol servers and clients",
@@ -37,5 +37,5 @@
   "forks_30d": 42,
   "days_since_last_push": 3,
   "freshness_score": 0.9704455335485082,
-  "snapshot_count": 21
+  "snapshot_count": 22
 }

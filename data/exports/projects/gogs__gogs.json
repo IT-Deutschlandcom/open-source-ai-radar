@@ -28,11 +28,11 @@
   "pushed_at": "2026-12-17T04:55:09Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/gogs.png",
-  "radar_score": 72.75,
+  "radar_score": 72.74,
   "impact": 97.15,
   "velocity": 53.54,
   "health": 60.59,
-  "global_percentile": 44.0,
+  "global_percentile": 45.86,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "The painless way to host your own Git service",
@@ -47,5 +47,5 @@
   "forks_30d": 5,
   "days_since_last_push": 9,
   "freshness_score": 0.9139311852712282,
-  "snapshot_count": 23
+  "snapshot_count": 24
 }

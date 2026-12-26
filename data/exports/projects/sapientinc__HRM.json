@@ -11,7 +11,7 @@
     "reasoning"
   ],
   "stars": 12677,
-  "forks": 1800,
+  "forks": 1799,
   "open_issues": 61,
   "watchers": 267,
   "created_at": "2025-07-09T02:09:32Z",
@@ -19,8 +19,8 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/sapientinc.png",
   "radar_score": 63.67,
-  "impact": 89.84,
-  "velocity": 51.25,
+  "impact": 89.83,
+  "velocity": 51.24,
   "health": 39.19,
   "global_percentile": 6.57,
   "category": "LLM Frameworks",
@@ -33,9 +33,9 @@
   "star_growth_rate_7d": 0.6666666666666666,
   "star_growth_rate_30d": 0.6666666666666666,
   "star_growth_acceleration": 1.0,
-  "forks_7d": -5,
-  "forks_30d": -5,
+  "forks_7d": -6,
+  "forks_30d": -6,
   "days_since_last_push": 269,
   "freshness_score": 0.06788093937176144,
-  "snapshot_count": 10
+  "snapshot_count": 11
 }

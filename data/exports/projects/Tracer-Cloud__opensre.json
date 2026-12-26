@@ -22,7 +22,7 @@
     "ollama"
   ],
   "stars": 18458,
-  "forks": 2217,
+  "forks": 2216,
   "open_issues": 18,
   "watchers": 71,
   "created_at": "2026-01-13T00:04:47Z",
@@ -30,10 +30,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/Tracer-Cloud.png",
   "radar_score": 73.84,
-  "impact": 89.75,
+  "impact": 89.74,
   "velocity": 66.73,
   "health": 58.35,
-  "global_percentile": 53.29,
+  "global_percentile": 55.14,
   "category": "Local AI",
   "sub_category": "",
   "summary": "The open-source agent for CI/CD reliability.",
@@ -44,9 +44,9 @@
   "star_growth_rate_7d": 2.3333333333333335,
   "star_growth_rate_30d": 2.3333333333333335,
   "star_growth_acceleration": 1.0,
-  "forks_7d": -109,
-  "forks_30d": -109,
+  "forks_7d": -110,
+  "forks_30d": -110,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 21
+  "snapshot_count": 22
 }

@@ -24,7 +24,7 @@
   "impact": 88.3,
   "velocity": 64.19,
   "health": 59.63,
-  "global_percentile": 43.0,
+  "global_percentile": 45.29,
   "category": "AI Agents",
   "sub_category": "conversational agent",
   "summary": "Desktop Companion for Hermes Agent",
@@ -39,5 +39,5 @@
   "forks_30d": 9,
   "days_since_last_push": 12,
   "freshness_score": 0.8869204367171575,
-  "snapshot_count": 20
+  "snapshot_count": 21
 }

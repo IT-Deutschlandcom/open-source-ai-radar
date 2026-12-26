@@ -29,11 +29,11 @@
   "pushed_at": "2024-08-12T14:01:29Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/NVIDIA.png",
-  "radar_score": 60.09,
-  "impact": 91.86,
+  "radar_score": 60.08,
+  "impact": 91.85,
   "velocity": 43.31,
   "health": 32.75,
-  "global_percentile": 2.14,
+  "global_percentile": 2.43,
   "category": "Multimodal AI",
   "sub_category": "vision-language",
   "summary": "State-of-the-Art Deep Learning scripts organized by models - easy to train and deploy with reproducible accuracy and performance on enterprise-grade infrastructure.",
@@ -48,5 +48,5 @@
   "forks_30d": -5,
   "days_since_last_push": 866,
   "freshness_score": 0.00017338430690350557,
-  "snapshot_count": 12
+  "snapshot_count": 13
 }

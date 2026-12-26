@@ -36,9 +36,9 @@
   "owner_avatar": "https://github.com/yamadashy.png",
   "radar_score": 74.85,
   "impact": 90.96,
-  "velocity": 64.36,
+  "velocity": 64.37,
   "health": 63.75,
-  "global_percentile": 61.43,
+  "global_percentile": 63.43,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more.",
@@ -53,5 +53,5 @@
   "forks_30d": 12,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 24
+  "snapshot_count": 25
 }
