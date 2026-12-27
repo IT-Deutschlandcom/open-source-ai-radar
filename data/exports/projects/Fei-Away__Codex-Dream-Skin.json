@@ -13,11 +13,11 @@
   "pushed_at": "2026-12-22T04:57:33Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Fei-Away.png",
-  "radar_score": 71.52,
-  "impact": 84.24,
+  "radar_score": 71.5,
+  "impact": 84.18,
   "velocity": 63.58,
   "health": 62.29,
-  "global_percentile": 35.29,
+  "global_percentile": 33.0,
   "category": "AI Coding Tools",
   "sub_category": "",
   "summary": "Codex Dream Skin",
@@ -32,5 +32,5 @@
   "forks_30d": 3,
   "days_since_last_push": 4,
   "freshness_score": 0.9607894391523232,
-  "snapshot_count": 21
+  "snapshot_count": 22
 }

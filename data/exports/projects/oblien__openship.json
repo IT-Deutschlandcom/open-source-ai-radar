@@ -4,8 +4,13 @@
   "description": "Self-hosted deployment platform",
   "language": "TypeScript",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 15661,
+  "topics": [
+    "agents",
+    "ai",
+    "deployments",
+    "self-hosted"
+  ],
+  "stars": 15660,
   "forks": 1439,
   "open_issues": 130,
   "watchers": 38,
@@ -13,9 +18,9 @@
   "pushed_at": "2026-12-26T20:09:43Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/oblien.png",
-  "radar_score": 74.69,
-  "impact": 86.58,
-  "velocity": 68.9,
+  "radar_score": 74.7,
+  "impact": 86.62,
+  "velocity": 68.91,
   "health": 63.75,
   "global_percentile": 59.14,
   "category": "AI Agents",
@@ -32,5 +37,5 @@
   "forks_30d": 3,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 23
+  "snapshot_count": 24
 }

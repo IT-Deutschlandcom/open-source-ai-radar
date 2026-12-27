@@ -4,7 +4,21 @@
   "description": "Coding articles to level up your development skills",
   "language": "JavaScript",
   "license": "CC-BY-4.0",
-  "topics": [],
+  "topics": [
+    "awesome-list",
+    "javascript",
+    "snippets",
+    "learning-resources",
+    "learn-to-code",
+    "programming",
+    "education",
+    "es6-javascript",
+    "nodejs",
+    "css",
+    "git",
+    "html",
+    "astro"
+  ],
   "stars": 129877,
   "forks": 12506,
   "open_issues": 0,
@@ -17,7 +31,7 @@
   "impact": 99.23,
   "velocity": 50.54,
   "health": 57.25,
-  "global_percentile": 36.14,
+  "global_percentile": 33.86,
   "category": "AI Coding Tools",
   "sub_category": "code review",
   "summary": "Coding articles to level up your development skills",
@@ -32,5 +46,5 @@
   "forks_30d": 9,
   "days_since_last_push": 3,
   "freshness_score": 0.9704455335485082,
-  "snapshot_count": 25
+  "snapshot_count": 26
 }

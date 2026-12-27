@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-27T02:21:20.900445+00:00",
+  "generated_at": "2026-12-27T04:14:08.997453+00:00",
   "rising_stars_count": 25,
   "hidden_gems_count": 0,
-  "losing_momentum_count": 1,
+  "losing_momentum_count": 0,
   "new_promising_count": 15,
   "anomalies_count": 0,
   "top_rising": [
     {
-      "id": 17693,
+      "id": 18397,
       "repo_full_name": "walidboulanouar/freefall",
-      "timestamp": "2026-12-26T22:15:12.370710+00:00",
-      "impact": 95.98,
-      "velocity": 83.87,
+      "timestamp": "2026-12-27T04:14:07.997689+00:00",
+      "impact": 96.09,
+      "velocity": 83.88,
       "health": 63.75,
-      "radar_score": 83.68,
+      "radar_score": 83.73,
       "global_percentile": 99.86,
       "category_percentile": 0.0,
-      "stars": 44610,
-      "forks": 7382,
+      "stars": 44672,
+      "forks": 7386,
       "language": "Python",
       "url": "https://github.com/walidboulanouar/freefall",
       "category": "LLM Frameworks",
@@ -25,17 +25,17 @@
       "trend_type": "rising_stars"
     },
     {
-      "id": 17602,
+      "id": 18303,
       "repo_full_name": "ZhuLinsen/daily_stock_analysis",
-      "timestamp": "2026-12-26T22:15:12.370710+00:00",
-      "impact": 98.3,
+      "timestamp": "2026-12-27T04:14:07.997689+00:00",
+      "impact": 98.31,
       "velocity": 83.42,
       "health": 55.75,
-      "radar_score": 82.45,
+      "radar_score": 82.46,
       "global_percentile": 99.57,
       "category_percentile": 0.0,
-      "stars": 78816,
-      "forks": 60429,
+      "stars": 78820,
+      "forks": 60431,
       "language": "Python",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "category": "MCP",
@@ -43,17 +43,17 @@
       "trend_type": "rising_stars"
     },
     {
-      "id": 17658,
+      "id": 18362,
       "repo_full_name": "BaaRai/ARTEX",
-      "timestamp": "2026-12-26T22:15:12.370710+00:00",
+      "timestamp": "2026-12-27T04:14:07.997689+00:00",
       "impact": 97.69,
-      "velocity": 82.39,
+      "velocity": 82.33,
       "health": 61.15,
-      "radar_score": 83.2,
+      "radar_score": 83.18,
       "global_percentile": 99.71,
       "category_percentile": 0.0,
-      "stars": 53939,
-      "forks": 19355,
+      "stars": 54026,
+      "forks": 19382,
       "language": "Go",
       "url": "https://github.com/BaaRai/ARTEX",
       "category": "MCP",
@@ -61,17 +61,17 @@
       "trend_type": "rising_stars"
     },
     {
-      "id": 17985,
+      "id": 18756,
       "repo_full_name": "NanmiCoder/cc-haha",
-      "timestamp": "2026-12-26T22:15:12.370710+00:00",
-      "impact": 90.12,
+      "timestamp": "2026-12-27T04:14:07.997689+00:00",
+      "impact": 90.15,
       "velocity": 81.08,
       "health": 57.05,
-      "radar_score": 78.69,
-      "global_percentile": 92.14,
+      "radar_score": 78.7,
+      "global_percentile": 92.0,
       "category_percentile": 0.0,
       "stars": 15927,
-      "forks": 8595,
+      "forks": 8596,
       "language": "TypeScript",
       "url": "https://github.com/NanmiCoder/cc-haha",
       "category": "LLM Frameworks",
@@ -79,14 +79,14 @@
       "trend_type": "rising_stars"
     },
     {
-      "id": 17920,
+      "id": 18669,
       "repo_full_name": "rocketride-org/rocketride-server",
-      "timestamp": "2026-12-26T22:15:12.370710+00:00",
-      "impact": 86.41,
+      "timestamp": "2026-12-27T04:14:07.997689+00:00",
+      "impact": 86.43,
       "velocity": 80.1,
       "health": 61.15,
-      "radar_score": 77.89,
-      "global_percentile": 87.29,
+      "radar_score": 77.9,
+      "global_percentile": 87.14,
       "category_percentile": 0.0,
       "stars": 19791,
       "forks": 8495,
@@ -101,11 +101,11 @@
   "categories": [
     {
       "category": "Uncategorized",
-      "count": 1379
+      "count": 1388
     },
     {
       "category": "AI Coding Tools",
-      "count": 981
+      "count": 985
     },
     {
       "category": "LLM Frameworks",
@@ -113,19 +113,19 @@
     },
     {
       "category": "MCP",
-      "count": 671
+      "count": 672
     },
     {
       "category": "AI Agents",
-      "count": 662
+      "count": 666
     },
     {
       "category": "Local AI",
-      "count": 536
+      "count": 537
     },
     {
       "category": "RAG",
-      "count": 451
+      "count": 452
     },
     {
       "category": "AI Infrastructure",
@@ -137,7 +137,7 @@
     },
     {
       "category": "Multimodal AI",
-      "count": 50
+      "count": 51
     },
     {
       "category": "Evaluation & Benchmarks",

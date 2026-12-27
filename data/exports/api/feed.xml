@@ -5,7 +5,7 @@
     <link>https://erbharatmalhotra.github.io/open-source-ai-radar/</link>
     <description>Trending open-source AI projects ranked by velocity</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 02:21:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 04:14:21 +0000</lastBuildDate>
     <atom:link href="https://erbharatmalhotra.github.io/open-source-ai-radar/api/feed.xml"
                rel="self" type="application/rss+xml"/>
     <item>
@@ -13,7 +13,7 @@
       <link>https://github.com/walidboulanouar/freefall</link>
       <description>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-26T23:25:53Z</pubDate>
+      <pubDate>2026-12-27T02:16:58Z</pubDate>
       <guid>https://github.com/walidboulanouar/freefall</guid>
     </item>
     <item>
@@ -29,7 +29,7 @@
       <link>https://github.com/BaaRai/ARTEX</link>
       <description>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
       <category>MCP</category>
-      <pubDate>2026-12-27T02:05:33Z</pubDate>
+      <pubDate>2026-12-27T03:41:03Z</pubDate>
       <guid>https://github.com/BaaRai/ARTEX</guid>
     </item>
     <item>
@@ -61,7 +61,7 @@
       <link>https://github.com/kingcharleslzy-ai/dsh-purge</link>
       <description>dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。</description>
       <category>AI Safety & Alignment</category>
-      <pubDate>2026-12-27T02:14:29Z</pubDate>
+      <pubDate>2026-12-27T02:30:34Z</pubDate>
       <guid>https://github.com/kingcharleslzy-ai/dsh-purge</guid>
     </item>
     <item>
@@ -73,6 +73,14 @@
       <guid>https://github.com/nanocoai/nanoclaw</guid>
     </item>
     <item>
+      <title>claude-code-best/claude-code</title>
+      <link>https://github.com/claude-code-best/claude-code</link>
+      <description>原汁原昧 Claude Code 可运行,可构建, 可调试版; 生产级工程化, 企业级可靠性; 安全无毒, 内存泄露修复</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-12-14T02:20:20Z</pubDate>
+      <guid>https://github.com/claude-code-best/claude-code</guid>
+    </item>
+    <item>
       <title>awesome-dsh-plugin/awesome-dsh-plugin</title>
       <link>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</link>
       <description>A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表</description>
@@ -81,19 +89,11 @@
       <guid>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</guid>
     </item>
     <item>
-      <title>jesdga95/basalt</title>
-      <link>https://github.com/jesdga95/basalt</link>
-      <description>Local inference engine optimized for NVIDIA Blackwell</description>
-      <category>Local AI</category>
-      <pubDate>2026-12-27T01:48:43Z</pubDate>
-      <guid>https://github.com/jesdga95/basalt</guid>
-    </item>
-    <item>
       <title>tangency-labs/solidcraft</title>
       <link>https://github.com/tangency-labs/solidcraft</link>
       <description>SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.</description>
       <category>MCP</category>
-      <pubDate>2026-12-27T02:13:53Z</pubDate>
+      <pubDate>2026-12-27T04:04:56Z</pubDate>
       <guid>https://github.com/tangency-labs/solidcraft</guid>
     </item>
     <item>
@@ -103,14 +103,6 @@
       <category>Local AI</category>
       <pubDate>2026-12-26T15:24:18Z</pubDate>
       <guid>https://github.com/wangzan101/Mika</guid>
-    </item>
-    <item>
-      <title>Fei-Craft/DS-Bot</title>
-      <link>https://github.com/Fei-Craft/DS-Bot</link>
-      <description>A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.</description>
-      <category>LLM Frameworks</category>
-      <pubDate>2026-12-27T02:07:31Z</pubDate>
-      <guid>https://github.com/Fei-Craft/DS-Bot</guid>
     </item>
     <item>
       <title>Gathin23/cleanyourtv</title>
@@ -149,7 +141,7 @@
       <link>https://github.com/morluto/rea</link>
       <description>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools</description>
       <category>MCP</category>
-      <pubDate>2026-12-27T02:12:26Z</pubDate>
+      <pubDate>2026-12-27T04:01:19Z</pubDate>
       <guid>https://github.com/morluto/rea</guid>
     </item>
     <item>
@@ -161,12 +153,20 @@
       <guid>https://github.com/aden-hive/hive</guid>
     </item>
     <item>
-      <title>HKUDS/Game-Anything</title>
-      <link>https://github.com/HKUDS/Game-Anything</link>
-      <description>Game-Anything: Play Games. Learn Anything</description>
-      <category>Uncategorized</category>
-      <pubDate>2026-12-26T19:13:46Z</pubDate>
-      <guid>https://github.com/HKUDS/Game-Anything</guid>
+      <title>sgl-project/sglang</title>
+      <link>https://github.com/sgl-project/sglang</link>
+      <description>SGLang is a high-performance serving framework for large language models and multimodal models.</description>
+      <category>LLM Frameworks</category>
+      <pubDate>2026-12-27T03:31:35Z</pubDate>
+      <guid>https://github.com/sgl-project/sglang</guid>
+    </item>
+    <item>
+      <title>omnigent-ai/omnigent</title>
+      <link>https://github.com/omnigent-ai/omnigent</link>
+      <description>Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and c</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-12-27T04:10:49Z</pubDate>
+      <guid>https://github.com/omnigent-ai/omnigent</guid>
     </item>
   </channel>
 </rss>

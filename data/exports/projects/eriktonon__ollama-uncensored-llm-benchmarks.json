@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "",
+  "summary": "Empirical 14-Pt Systems Precision, Anti-Hallucination Audit, 39x10 RouterBench, Drop-In Agent Configs (RooCode/Cline/Continue/LiteLLM), GGUF THINK_LEN=0 Patcher & GPU VRAM Observatory for 52 Abliterated Ollama Models (Apache-2.0).",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -1,5 +1,5 @@
 {
-  "detected_at": "2026-12-27T02:21:31.854611+00:00",
+  "detected_at": "2026-12-27T04:14:21.240636+00:00",
   "total_anomalies": 1,
   "by_type": {
     "star_spikes": 0,
@@ -11,18 +11,18 @@
   "star_spikes": [],
   "fork_spikes": [
     {
-      "repo_full_name": "Maciek-roboblog/Claude-Code-Usage-Monitor",
-      "stars": 8840,
-      "forks": 470,
-      "language": "Python",
-      "url": "https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor",
-      "radar_score": 65.3,
+      "repo_full_name": "VoltAgent/voltagent",
+      "stars": 11243,
+      "forks": 1274,
+      "language": "TypeScript",
+      "url": "https://github.com/VoltAgent/voltagent",
+      "radar_score": 70.72,
       "metric": "forks",
-      "current_rate": 0.6,
-      "normal_rate": 0.1,
+      "current_rate": 2.9,
+      "normal_rate": 0.7,
       "deviation": 4.3,
-      "forks_7d": 4,
-      "forks_30d": 4,
+      "forks_7d": 20,
+      "forks_30d": 20,
       "anomaly_type": "fork_spikes"
     }
   ],

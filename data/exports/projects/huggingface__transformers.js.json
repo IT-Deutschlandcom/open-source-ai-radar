@@ -4,7 +4,12 @@
   "description": "State-of-the-art Machine Learning for the web. Run 🤗 Transformers directly in your browser, with no need for a server!",
   "language": "JavaScript",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "browser",
+    "javascript",
+    "transformers",
+    "webml"
+  ],
   "stars": 16534,
   "forks": 1274,
   "open_issues": 235,
@@ -13,11 +18,11 @@
   "pushed_at": "2026-12-23T16:14:30Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/huggingface.png",
-  "radar_score": 71.3,
-  "impact": 88.7,
+  "radar_score": 71.31,
+  "impact": 88.74,
   "velocity": 57.59,
   "health": 62.65,
-  "global_percentile": 34.29,
+  "global_percentile": 32.43,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "State-of-the-art Machine Learning for the web. Run 🤗 Transformers directly in your browser, with no need for a server!",
@@ -32,5 +37,5 @@
   "forks_30d": 5,
   "days_since_last_push": 3,
   "freshness_score": 0.9704455335485082,
-  "snapshot_count": 19
+  "snapshot_count": 20
 }
