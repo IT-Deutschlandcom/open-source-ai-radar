@@ -1,5 +1,5 @@
 {
-  "detected_at": "2026-12-26T22:15:23.302683+00:00",
+  "detected_at": "2026-12-27T02:21:31.854611+00:00",
   "total_anomalies": 1,
   "by_type": {
     "star_spikes": 0,
@@ -13,7 +13,7 @@
     {
       "repo_full_name": "Maciek-roboblog/Claude-Code-Usage-Monitor",
       "stars": 8840,
-      "forks": 469,
+      "forks": 470,
       "language": "Python",
       "url": "https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor",
       "radar_score": 65.3,

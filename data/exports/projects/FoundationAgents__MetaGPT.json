@@ -4,14 +4,8 @@
   "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
   "language": "Python",
   "license": "MIT",
-  "topics": [
-    "agent",
-    "gpt",
-    "llm",
-    "metagpt",
-    "multi-agent"
-  ],
-  "stars": 71873,
+  "topics": [],
+  "stars": 71870,
   "forks": 9177,
   "open_issues": 14,
   "watchers": 918,

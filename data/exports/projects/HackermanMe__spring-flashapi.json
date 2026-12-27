@@ -1,7 +1,7 @@
 {
   "full_name": "HackermanMe/spring-flashapi",
   "url": "https://github.com/HackermanMe/spring-flashapi",
-  "description": "Zero-config REST APIs from JPA entities. Annotate. Run. Done. — Spring Boot starter with CRUD, filtering, pagination,   audit, soft delete, export (CSV/Excel/PDF), bulk operations, and relation expand.",
+  "description": "Zero-config REST APIs from JPA entities. Annotate. Run. Done. Spring Boot starter with CRUD, filtering, pagination,   audit, soft delete, export (CSV/Excel/PDF), bulk operations, and relation expand.",
   "language": "Java",
   "license": "Apache-2.0",
   "topics": [],
