@@ -4,7 +4,10 @@
   "description": "A library that provides an embeddable, persistent key-value store for fast storage.",
   "language": "C++",
   "license": "GPL-2.0",
-  "topics": [],
+  "topics": [
+    "database",
+    "storage-engine"
+  ],
   "stars": 32457,
   "forks": 7087,
   "open_issues": 1029,
@@ -17,7 +20,7 @@
   "impact": 96.28,
   "velocity": 59.6,
   "health": 63.75,
-  "global_percentile": 67.14,
+  "global_percentile": 64.14,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "A library that provides an embeddable, persistent key-value store for fast storage.",
@@ -25,12 +28,12 @@
   "stars_7d": 29,
   "stars_30d": 29,
   "stars_90d": 29,
-  "star_growth_rate_7d": 4.833333333333333,
-  "star_growth_rate_30d": 4.833333333333333,
+  "star_growth_rate_7d": 4.142857142857143,
+  "star_growth_rate_30d": 4.142857142857143,
   "star_growth_acceleration": 1.0,
   "forks_7d": 14,
   "forks_30d": 14,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 23
+  "snapshot_count": 24
 }

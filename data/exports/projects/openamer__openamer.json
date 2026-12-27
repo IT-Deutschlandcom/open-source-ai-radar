@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Agents",
+  "sub_category": "coding agent",
+  "summary": "Open-source self-improving AI agent for Windows, Apache-2.0, runs local: 12 in-process tools, one heartbeat over 14 subsystems, a signed A2A transport (single-node prototype so far). Self-audited 2026-12-27: 25 of 28 capabilities working -- 2 partial, 0 broken, 1 blocked, each named with its evidenc",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

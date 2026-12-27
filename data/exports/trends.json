@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:16:25.546190+00:00",
+  "generated_at": "2026-12-27T16:13:50.700974+00:00",
   "rising_stars_count": 25,
   "hidden_gems_count": 0,
   "losing_momentum_count": 0,
@@ -7,17 +7,17 @@
   "anomalies_count": 0,
   "top_rising": [
     {
-      "id": 19081,
+      "id": 19793,
       "repo_full_name": "walidboulanouar/freefall",
-      "timestamp": "2026-12-27T10:20:36.649803+00:00",
-      "impact": 96.08,
-      "velocity": 83.87,
+      "timestamp": "2026-12-27T16:13:49.523947+00:00",
+      "impact": 96.09,
+      "velocity": 83.88,
       "health": 63.75,
-      "radar_score": 83.72,
+      "radar_score": 83.73,
       "global_percentile": 99.86,
       "category_percentile": 0.0,
-      "stars": 45066,
-      "forks": 7433,
+      "stars": 45154,
+      "forks": 7450,
       "language": "Python",
       "url": "https://github.com/walidboulanouar/freefall",
       "category": "LLM Frameworks",
@@ -25,17 +25,17 @@
       "trend_type": "rising_stars"
     },
     {
-      "id": 19001,
+      "id": 19703,
       "repo_full_name": "ZhuLinsen/daily_stock_analysis",
-      "timestamp": "2026-12-27T10:20:36.649803+00:00",
+      "timestamp": "2026-12-27T16:13:49.523947+00:00",
       "impact": 98.31,
-      "velocity": 83.42,
+      "velocity": 83.43,
       "health": 55.75,
       "radar_score": 82.46,
       "global_percentile": 99.57,
       "category_percentile": 0.0,
-      "stars": 78859,
-      "forks": 60438,
+      "stars": 78865,
+      "forks": 60439,
       "language": "Python",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "category": "MCP",
@@ -43,17 +43,17 @@
       "trend_type": "rising_stars"
     },
     {
-      "id": 19054,
+      "id": 19762,
       "repo_full_name": "BaaRai/ARTEX",
-      "timestamp": "2026-12-27T10:20:36.649803+00:00",
-      "impact": 97.7,
+      "timestamp": "2026-12-27T16:13:49.523947+00:00",
+      "impact": 97.73,
       "velocity": 82.39,
       "health": 61.15,
-      "radar_score": 83.21,
+      "radar_score": 83.22,
       "global_percentile": 99.71,
       "category_percentile": 0.0,
-      "stars": 54520,
-      "forks": 19529,
+      "stars": 54634,
+      "forks": 19565,
       "language": "Go",
       "url": "https://github.com/BaaRai/ARTEX",
       "category": "MCP",
@@ -61,39 +61,39 @@
       "trend_type": "rising_stars"
     },
     {
-      "id": 19348,
-      "repo_full_name": "NanmiCoder/cc-haha",
-      "timestamp": "2026-12-27T10:20:36.649803+00:00",
-      "impact": 90.15,
-      "velocity": 81.08,
-      "health": 57.05,
-      "radar_score": 78.7,
-      "global_percentile": 92.14,
+      "id": 20077,
+      "repo_full_name": "rocketride-org/rocketride-server",
+      "timestamp": "2026-12-27T16:13:49.523947+00:00",
+      "impact": 86.44,
+      "velocity": 80.11,
+      "health": 61.15,
+      "radar_score": 77.9,
+      "global_percentile": 87.43,
       "category_percentile": 0.0,
-      "stars": 15936,
-      "forks": 8598,
-      "language": "TypeScript",
-      "url": "https://github.com/NanmiCoder/cc-haha",
-      "category": "LLM Frameworks",
-      "sub_category": "",
+      "stars": 19782,
+      "forks": 8489,
+      "language": "Python",
+      "url": "https://github.com/rocketride-org/rocketride-server",
+      "category": "MCP",
+      "sub_category": "server",
       "trend_type": "rising_stars"
     },
     {
-      "id": 19546,
-      "repo_full_name": "saadkamal/opensky",
-      "timestamp": "2026-12-27T10:20:36.649803+00:00",
-      "impact": 83.46,
-      "velocity": 80.49,
+      "id": 19835,
+      "repo_full_name": "wrong-nebula/sculta",
+      "timestamp": "2026-12-27T16:13:49.523947+00:00",
+      "impact": 94.14,
+      "velocity": 79.52,
       "health": 63.75,
-      "radar_score": 77.49,
-      "global_percentile": 85.43,
+      "radar_score": 81.43,
+      "global_percentile": 99.43,
       "category_percentile": 0.0,
-      "stars": 9059,
-      "forks": 1359,
-      "language": "JavaScript",
-      "url": "https://github.com/saadkamal/opensky",
-      "category": "Local AI",
-      "sub_category": "local runner",
+      "stars": 40126,
+      "forks": 3094,
+      "language": "Rust",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "category": "MCP",
+      "sub_category": "server",
       "trend_type": "rising_stars"
     }
   ],
@@ -101,11 +101,11 @@
   "categories": [
     {
       "category": "Uncategorized",
-      "count": 1388
+      "count": 1391
     },
     {
       "category": "AI Coding Tools",
-      "count": 985
+      "count": 987
     },
     {
       "category": "LLM Frameworks",
@@ -113,15 +113,15 @@
     },
     {
       "category": "MCP",
-      "count": 672
+      "count": 675
     },
     {
       "category": "AI Agents",
-      "count": 666
+      "count": 667
     },
     {
       "category": "Local AI",
-      "count": 537
+      "count": 538
     },
     {
       "category": "RAG",
@@ -129,7 +129,7 @@
     },
     {
       "category": "AI Infrastructure",
-      "count": 74
+      "count": 76
     },
     {
       "category": "Generative AI",
