@@ -24,11 +24,11 @@
   "pushed_at": "2026-12-21T14:07:32Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/VoltAgent.png",
-  "radar_score": 70.09,
+  "radar_score": 70.1,
   "impact": 93.71,
   "velocity": 53.04,
   "health": 56.2,
-  "global_percentile": 25.71,
+  "global_percentile": 25.43,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
@@ -43,5 +43,5 @@
   "forks_30d": 19,
   "days_since_last_push": 6,
   "freshness_score": 0.9417645335842487,
-  "snapshot_count": 28
+  "snapshot_count": 29
 }

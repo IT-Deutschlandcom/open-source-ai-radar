@@ -30,7 +30,7 @@
   "impact": 92.13,
   "velocity": 63.71,
   "health": 63.75,
-  "global_percentile": 62.29,
+  "global_percentile": 63.57,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "Open-Source Product for Controlled Data Agents",
@@ -45,5 +45,5 @@
   "forks_30d": 18,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 20
+  "snapshot_count": 21
 }

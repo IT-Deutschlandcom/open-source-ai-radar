@@ -34,7 +34,7 @@
   "impact": 97.88,
   "velocity": 67.84,
   "health": 55.75,
-  "global_percentile": 78.0,
+  "global_percentile": 78.14,
   "category": "Multimodal AI",
   "sub_category": "vision-language",
   "summary": "Ultralytics YOLOv5 in PyTorch for object detection, instance segmentation, classification, training, and export.",
@@ -49,5 +49,5 @@
   "forks_30d": -19,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 21
+  "snapshot_count": 22
 }

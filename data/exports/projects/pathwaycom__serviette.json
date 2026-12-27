@@ -34,11 +34,11 @@
   "pushed_at": "2026-11-10T17:46:00Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/pathwaycom.png",
-  "radar_score": 64.02,
+  "radar_score": 63.97,
   "impact": 92.94,
-  "velocity": 47.16,
-  "health": 41.34,
-  "global_percentile": 6.14,
+  "velocity": 47.17,
+  "health": 41.15,
+  "global_percentile": 6.71,
   "category": "RAG",
   "sub_category": "vector database",
   "summary": "A no-code RAG server that keeps answers in sync with your documents. Works with 8 vector databases. Built on Pathway.",
@@ -51,7 +51,7 @@
   "star_growth_acceleration": 1.0,
   "forks_7d": -3,
   "forks_30d": -3,
-  "days_since_last_push": 46,
-  "freshness_score": 0.631283645506926,
-  "snapshot_count": 19
+  "days_since_last_push": 47,
+  "freshness_score": 0.6250022682827008,
+  "snapshot_count": 20
 }

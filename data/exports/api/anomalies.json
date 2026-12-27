@@ -1,5 +1,5 @@
 {
-  "detected_at": "2026-12-27T16:14:06.112861+00:00",
+  "detected_at": "2026-12-27T22:14:58.010381+00:00",
   "total_anomalies": 1,
   "by_type": {
     "star_spikes": 0,
@@ -11,18 +11,18 @@
   "star_spikes": [],
   "fork_spikes": [
     {
-      "repo_full_name": "modelcontextprotocol/inspector",
-      "stars": 11572,
-      "forks": 1622,
+      "repo_full_name": "vastsa/PI-Desktop",
+      "stars": 8774,
+      "forks": 909,
       "language": "TypeScript",
-      "url": "https://github.com/modelcontextprotocol/inspector",
-      "radar_score": 70.56,
+      "url": "https://github.com/vastsa/PI-Desktop",
+      "radar_score": 67.7,
       "metric": "forks",
-      "current_rate": 0.1,
-      "normal_rate": 0.0,
+      "current_rate": 3.9,
+      "normal_rate": 0.9,
       "deviation": 4.3,
-      "forks_7d": 1,
-      "forks_30d": 1,
+      "forks_7d": 27,
+      "forks_30d": 27,
       "anomaly_type": "fork_spikes"
     }
   ],

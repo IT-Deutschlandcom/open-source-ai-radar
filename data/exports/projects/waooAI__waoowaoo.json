@@ -26,7 +26,7 @@
   "impact": 90.12,
   "velocity": 59.62,
   "health": 41.59,
-  "global_percentile": 15.29,
+  "global_percentile": 14.71,
   "category": "Generative AI",
   "sub_category": "video",
   "summary": "首家工业级全流程 AI 影视生产平台。Industry-first professional AI Agent platform for controllable film & video production. From shorts to live-action with Hollywood-standard workflows.",
@@ -41,5 +41,5 @@
   "forks_30d": -1,
   "days_since_last_push": 97,
   "freshness_score": 0.37908303810339883,
-  "snapshot_count": 19
+  "snapshot_count": 20
 }

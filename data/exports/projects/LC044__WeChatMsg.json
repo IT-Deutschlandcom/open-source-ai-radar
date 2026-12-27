@@ -22,7 +22,7 @@
   "impact": 96.08,
   "velocity": 39.04,
   "health": 27.46,
-  "global_percentile": 0.71,
+  "global_percentile": 1.43,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "",
@@ -37,5 +37,5 @@
   "forks_30d": 1,
   "days_since_last_push": 362,
   "freshness_score": 0.026782676492638175,
-  "snapshot_count": 17
+  "snapshot_count": 18
 }

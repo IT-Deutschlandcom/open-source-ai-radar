@@ -35,7 +35,7 @@
   "impact": 92.77,
   "velocity": 58.63,
   "health": 56.89,
-  "global_percentile": 37.14,
+  "global_percentile": 38.71,
   "category": "RAG",
   "sub_category": "rag framework",
   "summary": "PDF Parser for AI-ready data. Open-source.",
@@ -50,5 +50,5 @@
   "forks_30d": 20,
   "days_since_last_push": 4,
   "freshness_score": 0.9607894391523232,
-  "snapshot_count": 26
+  "snapshot_count": 27
 }

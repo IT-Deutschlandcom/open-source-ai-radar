@@ -31,7 +31,7 @@
   "impact": 85.33,
   "velocity": 64.01,
   "health": 62.65,
-  "global_percentile": 39.14,
+  "global_percentile": 40.71,
   "category": "RAG",
   "sub_category": "vector database",
   "summary": "The all-in-one, open-source backend platform for agentic coding. InsForge gives your coding agent database, auth, storage, compute, hosting, and AI gateway to ship full-stack apps end-to-end.",
@@ -46,5 +46,5 @@
   "forks_30d": -1,
   "days_since_last_push": 3,
   "freshness_score": 0.9704455335485082,
-  "snapshot_count": 19
+  "snapshot_count": 20
 }

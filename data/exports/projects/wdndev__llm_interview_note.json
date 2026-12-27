@@ -22,7 +22,7 @@
   "impact": 87.15,
   "velocity": 43.37,
   "health": 34.07,
-  "global_percentile": 0.43,
+  "global_percentile": 1.29,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "主要记录大语言大模型（LLMs） 算法（应用）工程师相关的知识及面试题",
@@ -37,5 +37,5 @@
   "forks_30d": 1,
   "days_since_last_push": 196,
   "freshness_score": 0.140858420921045,
-  "snapshot_count": 15
+  "snapshot_count": 16
 }
