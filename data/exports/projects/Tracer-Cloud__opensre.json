@@ -29,11 +29,11 @@
   "pushed_at": "2026-12-27T01:07:13Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Tracer-Cloud.png",
-  "radar_score": 73.86,
-  "impact": 89.77,
+  "radar_score": 73.85,
+  "impact": 89.76,
   "velocity": 66.75,
   "health": 58.35,
-  "global_percentile": 52.71,
+  "global_percentile": 56.14,
   "category": "Local AI",
   "sub_category": "",
   "summary": "The open-source agent for CI/CD reliability.",
@@ -48,5 +48,5 @@
   "forks_30d": -110,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 23
+  "snapshot_count": 24
 }

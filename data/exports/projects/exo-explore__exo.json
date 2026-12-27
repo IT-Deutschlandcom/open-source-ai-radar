@@ -14,10 +14,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/exo-explore.png",
   "radar_score": 70.14,
-  "impact": 96.36,
+  "impact": 96.35,
   "velocity": 54.17,
   "health": 50.56,
-  "global_percentile": 25.29,
+  "global_percentile": 30.71,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "Run frontier AI locally.",
@@ -32,5 +32,5 @@
   "forks_30d": 18,
   "days_since_last_push": 50,
   "freshness_score": 0.6065306597126334,
-  "snapshot_count": 26
+  "snapshot_count": 27
 }

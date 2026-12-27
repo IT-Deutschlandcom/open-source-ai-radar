@@ -19,7 +19,7 @@
     "agentic-ai"
   ],
   "stars": 16196,
-  "forks": 3563,
+  "forks": 3562,
   "open_issues": 17,
   "watchers": 37,
   "created_at": "2024-08-26T12:13:15Z",
@@ -28,9 +28,9 @@
   "owner_avatar": "https://github.com/raga-ai-hub.png",
   "radar_score": 62.47,
   "impact": 88.46,
-  "velocity": 49.56,
+  "velocity": 49.57,
   "health": 38.96,
-  "global_percentile": 3.43,
+  "global_percentile": 5.43,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "Python SDK for Agent AI Observability, Monitoring and Evaluation Framework. Includes features like agent, llm and tools tracing, debugging multi-agentic system, self-hosted dashboard and advanced analytics with timeline and execution graph view ",
@@ -41,9 +41,9 @@
   "star_growth_rate_7d": 0.0,
   "star_growth_rate_30d": 0.0,
   "star_growth_acceleration": 1.0,
-  "forks_7d": -6,
-  "forks_30d": -6,
+  "forks_7d": -7,
+  "forks_30d": -7,
   "days_since_last_push": 318,
   "freshness_score": 0.04158565512117316,
-  "snapshot_count": 12
+  "snapshot_count": 13
 }

@@ -1,8 +1,8 @@
 {
-  "Python": 2038,
+  "Python": 2037,
   "TypeScript": 965,
   "Rust": 519,
-  "JavaScript": 403,
+  "JavaScript": 404,
   "Unknown": 358,
   "Go": 241,
   "Jupyter Notebook": 208,
