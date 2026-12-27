@@ -4,15 +4,8 @@
   "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
   "language": "Python",
   "license": "MIT",
-  "topics": [
-    "react-flow",
-    "chatgpt",
-    "large-language-models",
-    "generative-ai",
-    "agents",
-    "multiagent"
-  ],
-  "stars": 157540,
+  "topics": [],
+  "stars": 157543,
   "forks": 10554,
   "open_issues": 238,
   "watchers": 506,

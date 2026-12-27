@@ -1,5 +1,5 @@
 {
-  "detected_at": "2026-12-27T10:20:46.532766+00:00",
+  "detected_at": "2026-12-27T14:16:32.816193+00:00",
   "total_anomalies": 1,
   "by_type": {
     "star_spikes": 0,
@@ -12,7 +12,7 @@
   "fork_spikes": [
     {
       "repo_full_name": "EricLBuehler/mistral.rs",
-      "stars": 7978,
+      "stars": 7979,
       "forks": 810,
       "language": "Rust",
       "url": "https://github.com/EricLBuehler/mistral.rs",

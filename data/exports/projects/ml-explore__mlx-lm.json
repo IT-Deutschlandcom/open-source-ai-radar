@@ -4,12 +4,9 @@
   "description": "Run LLMs with MLX",
   "language": "Python",
   "license": "MIT",
-  "topics": [
-    "llms",
-    "mlx"
-  ],
-  "stars": 8091,
-  "forks": 1334,
+  "topics": [],
+  "stars": 8092,
+  "forks": 1335,
   "open_issues": 202,
   "watchers": 60,
   "created_at": "2025-03-11T16:38:30Z",

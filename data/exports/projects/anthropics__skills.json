@@ -4,11 +4,9 @@
   "description": "Public repository for Agent Skills",
   "language": "Python",
   "license": null,
-  "topics": [
-    "agent-skills"
-  ],
-  "stars": 212650,
-  "forks": 24798,
+  "topics": [],
+  "stars": 212709,
+  "forks": 24804,
   "open_issues": 507,
   "watchers": 1306,
   "created_at": "2025-09-22T15:53:31Z",
