@@ -1,11 +1,11 @@
 {
   "full_name": "moglearn/pronunciada",
   "url": "https://github.com/moglearn/pronunciada",
-  "description": "State-of-the-art pronunciation assessment in a 52 MB model. On-device, open source, 30 languages.",
+  "description": "State-of-the-art pronunciation assessment in a 52 MB model. On-device, open source, 35 languages.",
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 104,
+  "stars": 105,
   "forks": 16,
   "open_issues": 1,
   "watchers": 5,

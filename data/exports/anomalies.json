@@ -1,5 +1,5 @@
 {
-  "detected_at": "2026-12-27T22:14:57.601540+00:00",
+  "detected_at": "2026-12-28T02:22:20.114722+00:00",
   "total_anomalies": 1,
   "by_type": {
     "star_spikes": 0,
@@ -12,8 +12,8 @@
   "fork_spikes": [
     {
       "repo_full_name": "vastsa/PI-Desktop",
-      "stars": 8774,
-      "forks": 909,
+      "stars": 8776,
+      "forks": 910,
       "language": "TypeScript",
       "url": "https://github.com/vastsa/PI-Desktop",
       "radar_score": 67.7,
