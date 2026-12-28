@@ -13,11 +13,11 @@
   "pushed_at": "2026-12-22T01:02:54Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/openai.png",
-  "radar_score": 72.46,
-  "impact": 92.98,
-  "velocity": 58.91,
+  "radar_score": 72.47,
+  "impact": 93.0,
+  "velocity": 58.92,
   "health": 58.6,
-  "global_percentile": 40.71,
+  "global_percentile": 39.57,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.",
@@ -28,9 +28,9 @@
   "star_growth_rate_7d": 6.8,
   "star_growth_rate_30d": 6.8,
   "star_growth_acceleration": 1.0,
-  "forks_7d": 8,
-  "forks_30d": 8,
+  "forks_7d": 9,
+  "forks_30d": 9,
   "days_since_last_push": 6,
   "freshness_score": 0.9417645335842487,
-  "snapshot_count": 19
+  "snapshot_count": 20
 }
