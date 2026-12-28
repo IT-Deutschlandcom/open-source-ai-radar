@@ -705,6 +705,21 @@
       "top_project": "usestrix/strix",
       "trend": "declining",
       "momentum_score": 0.0
+    },
+    {
+      "id": 575,
+      "category": "AI Safety & Alignment",
+      "timestamp": "2026-12-28T14:19:16.399051+00:00",
+      "total_tracked": 28,
+      "new_this_period": 0,
+      "avg_stars": 6159.0,
+      "avg_growth_rate": 0.0,
+      "avg_velocity": 58.9,
+      "avg_health": 58.2,
+      "total_stars": 172441,
+      "top_project": "usestrix/strix",
+      "trend": "declining",
+      "momentum_score": 0.0
     }
   ]
 }

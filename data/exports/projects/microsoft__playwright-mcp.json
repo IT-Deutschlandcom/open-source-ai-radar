@@ -4,11 +4,8 @@
   "description": "Playwright MCP server",
   "language": "TypeScript",
   "license": "Apache-2.0",
-  "topics": [
-    "mcp",
-    "playwright"
-  ],
-  "stars": 41575,
+  "topics": [],
+  "stars": 41590,
   "forks": 3694,
   "open_issues": 0,
   "watchers": 154,

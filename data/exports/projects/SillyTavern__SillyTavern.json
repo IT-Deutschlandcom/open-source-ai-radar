@@ -4,12 +4,8 @@
   "description": "LLM Frontend for Power Users.",
   "language": "JavaScript",
   "license": "AGPL-3.0",
-  "topics": [
-    "ai",
-    "chat",
-    "llm"
-  ],
-  "stars": 37206,
+  "topics": [],
+  "stars": 37211,
   "forks": 6935,
   "open_issues": 317,
   "watchers": 168,
