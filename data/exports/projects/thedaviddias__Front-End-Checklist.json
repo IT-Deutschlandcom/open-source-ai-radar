@@ -31,9 +31,9 @@
   "owner_avatar": "https://github.com/thedaviddias.png",
   "radar_score": 70.24,
   "impact": 98.15,
-  "velocity": 51.87,
+  "velocity": 51.86,
   "health": 51.32,
-  "global_percentile": 25.57,
+  "global_percentile": 26.14,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "🗂 The essential checklist for modern web development, for humans and AI agents",
@@ -48,5 +48,5 @@
   "forks_30d": -3,
   "days_since_last_push": 22,
   "freshness_score": 0.8025187979624785,
-  "snapshot_count": 22
+  "snapshot_count": 23
 }

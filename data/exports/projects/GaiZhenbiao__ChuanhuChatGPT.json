@@ -31,11 +31,11 @@
   "pushed_at": "2026-09-16T11:44:01Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/GaiZhenbiao.png",
-  "radar_score": 63.14,
-  "impact": 89.25,
+  "radar_score": 63.13,
+  "impact": 89.24,
   "velocity": 46.84,
   "health": 44.16,
-  "global_percentile": 4.29,
+  "global_percentile": 4.86,
   "category": "LLM Frameworks",
   "sub_category": "fine-tuning",
   "summary": "GUI for ChatGPT API and many LLMs. Supports agents, file-based QA, GPT finetuning and query with web search. All with a neat UI.",
@@ -50,5 +50,5 @@
   "forks_30d": 0,
   "days_since_last_push": 102,
   "freshness_score": 0.3605949401730783,
-  "snapshot_count": 10
+  "snapshot_count": 11
 }

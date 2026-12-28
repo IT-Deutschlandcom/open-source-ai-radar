@@ -30,7 +30,7 @@
   "impact": 88.26,
   "velocity": 53.34,
   "health": 35.19,
-  "global_percentile": 3.57,
+  "global_percentile": 3.86,
   "category": "AI Coding Tools",
   "sub_category": "cli tool",
   "summary": "A curated list of practical Codex skills for automating workflows across the Codex CLI and API.",
@@ -45,5 +45,5 @@
   "forks_30d": 40,
   "days_since_last_push": 155,
   "freshness_score": 0.21224797382674304,
-  "snapshot_count": 28
+  "snapshot_count": 29
 }

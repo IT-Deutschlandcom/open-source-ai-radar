@@ -29,10 +29,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/nukeop.png",
   "radar_score": 65.95,
-  "impact": 90.64,
-  "velocity": 43.18,
+  "impact": 90.63,
+  "velocity": 43.17,
   "health": 58.35,
-  "global_percentile": 10.14,
+  "global_percentile": 11.14,
   "category": "MCP",
   "sub_category": "server",
   "summary": "Streaming music player that finds free music for you",
@@ -47,5 +47,5 @@
   "forks_30d": -2,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 27
+  "snapshot_count": 28
 }

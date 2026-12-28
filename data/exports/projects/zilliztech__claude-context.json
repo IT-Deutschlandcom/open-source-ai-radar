@@ -34,11 +34,11 @@
   "pushed_at": "2026-11-24T09:49:54Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/zilliztech.png",
-  "radar_score": 65.91,
-  "impact": 85.65,
+  "radar_score": 65.85,
+  "impact": 85.64,
   "velocity": 51.88,
-  "health": 53.99,
-  "global_percentile": 9.71,
+  "health": 53.76,
+  "global_percentile": 10.29,
   "category": "RAG",
   "sub_category": "vector database",
   "summary": "Code search MCP for Claude Code. Make entire codebase the context for any coding agent.",
@@ -51,7 +51,7 @@
   "star_growth_acceleration": 1.0,
   "forks_7d": -2,
   "forks_30d": -2,
-  "days_since_last_push": 33,
-  "freshness_score": 0.7189237334319262,
-  "snapshot_count": 16
+  "days_since_last_push": 34,
+  "freshness_score": 0.7117703227626097,
+  "snapshot_count": 17
 }

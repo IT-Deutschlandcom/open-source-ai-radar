@@ -29,7 +29,7 @@
   "impact": 92.96,
   "velocity": 47.82,
   "health": 30.37,
-  "global_percentile": 2.0,
+  "global_percentile": 2.43,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers?",
@@ -44,5 +44,5 @@
   "forks_30d": 2,
   "days_since_last_push": 462,
   "freshness_score": 0.009852796061187257,
-  "snapshot_count": 25
+  "snapshot_count": 26
 }

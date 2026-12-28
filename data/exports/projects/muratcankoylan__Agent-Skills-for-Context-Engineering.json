@@ -13,11 +13,11 @@
   "pushed_at": "2026-12-24T05:35:55Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/muratcankoylan.png",
-  "radar_score": 71.44,
-  "impact": 89.78,
-  "velocity": 60.63,
-  "health": 57.25,
-  "global_percentile": 33.29,
+  "radar_score": 70.56,
+  "impact": 89.77,
+  "velocity": 58.37,
+  "health": 56.89,
+  "global_percentile": 28.86,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, or debugging agent systems that require effective context management.",
@@ -30,7 +30,7 @@
   "star_growth_acceleration": 1.0,
   "forks_7d": 0,
   "forks_30d": 0,
-  "days_since_last_push": 3,
-  "freshness_score": 0.9704455335485082,
-  "snapshot_count": 20
+  "days_since_last_push": 4,
+  "freshness_score": 0.9607894391523232,
+  "snapshot_count": 21
 }

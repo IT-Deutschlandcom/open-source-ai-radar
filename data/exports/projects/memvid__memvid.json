@@ -35,10 +35,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/memvid.png",
   "radar_score": 63.35,
-  "impact": 89.91,
+  "impact": 89.9,
   "velocity": 49.09,
   "health": 40.82,
-  "global_percentile": 4.43,
+  "global_percentile": 5.14,
   "category": "RAG",
   "sub_category": "vector database",
   "summary": "Memory layer for AI Agents. Replace complex RAG pipelines with a serverless, single-file memory layer. Give your agents instant retrieval and long-term memory.",
@@ -53,5 +53,5 @@
   "forks_30d": 3,
   "days_since_last_push": 166,
   "freshness_score": 0.1901389801015205,
-  "snapshot_count": 21
+  "snapshot_count": 22
 }
