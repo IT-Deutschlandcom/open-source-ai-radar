@@ -17,7 +17,7 @@
   "impact": 93.48,
   "velocity": 50.83,
   "health": 44.31,
-  "global_percentile": 11.86,
+  "global_percentile": 10.71,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "Towards a More Autonomous Agent System",
@@ -32,5 +32,5 @@
   "forks_30d": 31,
   "days_since_last_push": 55,
   "freshness_score": 0.5769498103804866,
-  "snapshot_count": 32
+  "snapshot_count": 33
 }

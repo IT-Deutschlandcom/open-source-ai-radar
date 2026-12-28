@@ -29,7 +29,7 @@
   "impact": 86.64,
   "velocity": 67.47,
   "health": 59.2,
-  "global_percentile": 44.86,
+  "global_percentile": 45.71,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版",
@@ -44,5 +44,5 @@
   "forks_30d": -21,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 32
+  "snapshot_count": 33
 }

@@ -17,7 +17,7 @@
   "impact": 93.28,
   "velocity": 40.67,
   "health": 43.07,
-  "global_percentile": 3.29,
+  "global_percentile": 3.43,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "Fully open reproduction of DeepSeek-R1",
@@ -32,5 +32,5 @@
   "forks_30d": -5,
   "days_since_last_push": 63,
   "freshness_score": 0.5325918010068972,
-  "snapshot_count": 14
+  "snapshot_count": 15
 }

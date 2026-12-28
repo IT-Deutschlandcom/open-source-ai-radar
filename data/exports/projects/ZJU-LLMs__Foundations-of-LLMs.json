@@ -15,9 +15,9 @@
   "owner_avatar": "https://github.com/ZJU-LLMs.png",
   "radar_score": 62.49,
   "impact": 91.31,
-  "velocity": 48.59,
+  "velocity": 48.58,
   "health": 35.83,
-  "global_percentile": 3.57,
+  "global_percentile": 3.71,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "A book for Learning the Foundations of LLMs",
@@ -32,5 +32,5 @@
   "forks_30d": 1,
   "days_since_last_push": 381,
   "freshness_score": 0.022148178957037315,
-  "snapshot_count": 23
+  "snapshot_count": 24
 }

@@ -33,10 +33,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/modelscope.png",
   "radar_score": 72.86,
-  "impact": 88.38,
+  "impact": 88.37,
   "velocity": 61.63,
   "health": 63.75,
-  "global_percentile": 42.43,
+  "global_percentile": 43.43,
   "category": "LLM Frameworks",
   "sub_category": "fine-tuning",
   "summary": "Use PEFT or Full-parameter to CPT/SFT/DPO/GRPO 600+ LLMs (Qwen3.8, DeepSeek-V4, GLM-5.1, InternLM3, Llama4, ...) and 300+ MLLMs (Qwen3-VL, Qwen3-Omni, InternVL3.5, Ovis2.5, GLM5.3, Gemma4, Llava, Phi4, ...) (AAAI 2025).",
@@ -51,5 +51,5 @@
   "forks_30d": 16,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 29
+  "snapshot_count": 30
 }

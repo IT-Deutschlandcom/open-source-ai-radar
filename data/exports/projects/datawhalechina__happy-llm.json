@@ -18,10 +18,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/datawhalechina.png",
   "radar_score": 71.42,
-  "impact": 93.45,
+  "impact": 93.44,
   "velocity": 57.72,
   "health": 55.35,
-  "global_percentile": 33.43,
+  "global_percentile": 34.29,
   "category": "RAG",
   "sub_category": "rag framework",
   "summary": "📚 从零开始构建大模型",
@@ -36,5 +36,5 @@
   "forks_30d": 15,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 30
+  "snapshot_count": 31
 }

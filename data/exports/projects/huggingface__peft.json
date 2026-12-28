@@ -17,8 +17,8 @@
     "peft"
   ],
   "stars": 22082,
-  "forks": 2775,
-  "open_issues": 113,
+  "forks": 2776,
+  "open_issues": 114,
   "watchers": 113,
   "created_at": "2022-11-25T03:51:09Z",
   "pushed_at": "2026-12-23T11:48:36Z",
@@ -26,9 +26,9 @@
   "owner_avatar": "https://github.com/huggingface.png",
   "radar_score": 72.43,
   "impact": 91.66,
-  "velocity": 57.93,
+  "velocity": 57.94,
   "health": 61.94,
-  "global_percentile": 39.29,
+  "global_percentile": 40.71,
   "category": "LLM Frameworks",
   "sub_category": "fine-tuning",
   "summary": "🤗 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning.",
@@ -39,9 +39,9 @@
   "star_growth_rate_7d": 6.142857142857143,
   "star_growth_rate_30d": 5.5,
   "star_growth_acceleration": 1.116883116883117,
-  "forks_7d": 21,
-  "forks_30d": 22,
+  "forks_7d": 22,
+  "forks_30d": 23,
   "days_since_last_push": 5,
   "freshness_score": 0.951229424500714,
-  "snapshot_count": 30
+  "snapshot_count": 31
 }

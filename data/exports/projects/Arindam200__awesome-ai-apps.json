@@ -21,9 +21,9 @@
   "owner_avatar": "https://github.com/Arindam200.png",
   "radar_score": 72.88,
   "impact": 90.32,
-  "velocity": 61.01,
+  "velocity": 61.0,
   "health": 61.6,
-  "global_percentile": 42.86,
+  "global_percentile": 43.86,
   "category": "MCP",
   "sub_category": "",
   "summary": "A collection of projects showcasing RAG, agents, workflows, and other AI use cases",
@@ -38,5 +38,5 @@
   "forks_30d": 4,
   "days_since_last_push": 6,
   "freshness_score": 0.9417645335842487,
-  "snapshot_count": 21
+  "snapshot_count": 22
 }

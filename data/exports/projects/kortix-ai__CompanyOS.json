@@ -31,14 +31,14 @@
   "open_issues": 15,
   "watchers": 146,
   "created_at": "2024-10-05T17:01:01Z",
-  "pushed_at": "2026-12-28T15:55:08Z",
+  "pushed_at": "2026-12-28T22:07:46Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/kortix-ai.png",
-  "radar_score": 73.32,
+  "radar_score": 73.31,
   "impact": 92.51,
-  "velocity": 64.21,
+  "velocity": 64.2,
   "health": 55.35,
-  "global_percentile": 47.29,
+  "global_percentile": 47.71,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.",
@@ -53,5 +53,5 @@
   "forks_30d": -7,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 33
+  "snapshot_count": 34
 }

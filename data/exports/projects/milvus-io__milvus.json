@@ -26,17 +26,17 @@
   ],
   "stars": 46963,
   "forks": 4384,
-  "open_issues": 1281,
+  "open_issues": 1283,
   "watchers": 339,
   "created_at": "2019-09-16T06:43:43Z",
-  "pushed_at": "2026-12-28T15:40:09Z",
+  "pushed_at": "2026-12-28T16:43:34Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/milvus-io.png",
   "radar_score": 76.8,
   "impact": 96.48,
   "velocity": 63.64,
   "health": 63.75,
-  "global_percentile": 77.57,
+  "global_percentile": 77.71,
   "category": "RAG",
   "sub_category": "vector database",
   "summary": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
@@ -51,5 +51,5 @@
   "forks_30d": 3,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 32
+  "snapshot_count": 33
 }

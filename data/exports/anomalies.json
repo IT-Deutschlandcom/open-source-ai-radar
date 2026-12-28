@@ -1,5 +1,5 @@
 {
-  "detected_at": "2026-12-28T16:13:58.335038+00:00",
+  "detected_at": "2026-12-28T22:17:03.944087+00:00",
   "total_anomalies": 1,
   "by_type": {
     "star_spikes": 0,
@@ -11,18 +11,18 @@
   "star_spikes": [],
   "fork_spikes": [
     {
-      "repo_full_name": "omnigent-ai/omnigent",
-      "stars": 11964,
-      "forks": 2058,
-      "language": "Python",
-      "url": "https://github.com/omnigent-ai/omnigent",
-      "radar_score": 74.97,
+      "repo_full_name": "alchaincyf/huashu-art-motion",
+      "stars": 9236,
+      "forks": 902,
+      "language": "JavaScript",
+      "url": "https://github.com/alchaincyf/huashu-art-motion",
+      "radar_score": 70.39,
       "metric": "forks",
-      "current_rate": 3.3,
-      "normal_rate": 0.8,
+      "current_rate": 4.7,
+      "normal_rate": 1.1,
       "deviation": 4.3,
-      "forks_7d": 23,
-      "forks_30d": 23,
+      "forks_7d": 33,
+      "forks_30d": 33,
       "anomaly_type": "fork_spikes"
     }
   ],
