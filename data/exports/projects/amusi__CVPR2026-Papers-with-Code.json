@@ -34,11 +34,11 @@
   "pushed_at": "2026-03-08T07:27:34Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/amusi.png",
-  "radar_score": 58.09,
-  "impact": 93.24,
+  "radar_score": 58.07,
+  "impact": 93.21,
   "velocity": 39.65,
-  "health": 27.65,
-  "global_percentile": 0.57,
+  "health": 27.64,
+  "global_percentile": 1.29,
   "category": "Multimodal AI",
   "sub_category": "vision-language",
   "summary": "CVPR 2026 论文和开源项目合集",
@@ -51,7 +51,7 @@
   "star_growth_acceleration": 1.6666666666666667,
   "forks_7d": -4,
   "forks_30d": -4,
-  "days_since_last_push": 295,
-  "freshness_score": 0.05233970594843238,
-  "snapshot_count": 12
+  "days_since_last_push": 296,
+  "freshness_score": 0.05181891717272583,
+  "snapshot_count": 13
 }

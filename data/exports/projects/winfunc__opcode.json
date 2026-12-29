@@ -33,7 +33,7 @@
   "impact": 90.59,
   "velocity": 54.34,
   "health": 50.21,
-  "global_percentile": 17.0,
+  "global_percentile": 16.0,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "A powerful GUI app and Toolkit for Claude Code - Create custom agents, manage interactive Claude Code sessions, run secure background agents, and more.",
@@ -48,5 +48,5 @@
   "forks_30d": 1,
   "days_since_last_push": 52,
   "freshness_score": 0.5945205479701944,
-  "snapshot_count": 17
+  "snapshot_count": 18
 }

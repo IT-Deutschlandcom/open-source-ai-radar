@@ -6,7 +6,7 @@
   "license": "Apache-2.0",
   "topics": [],
   "stars": 48992,
-  "forks": 3682,
+  "forks": 3681,
   "open_issues": 220,
   "watchers": 338,
   "created_at": "2024-06-24T18:36:22Z",
@@ -15,9 +15,9 @@
   "owner_avatar": "https://github.com/exo-explore.png",
   "radar_score": 70.07,
   "impact": 96.39,
-  "velocity": 54.18,
+  "velocity": 54.19,
   "health": 50.21,
-  "global_percentile": 24.57,
+  "global_percentile": 25.0,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "Run frontier AI locally.",
@@ -28,9 +28,9 @@
   "star_growth_rate_7d": 13.571428571428571,
   "star_growth_rate_30d": 13.25,
   "star_growth_acceleration": 1.0242587601078168,
-  "forks_7d": 20,
-  "forks_30d": 22,
+  "forks_7d": 19,
+  "forks_30d": 21,
   "days_since_last_push": 52,
   "freshness_score": 0.5945205479701944,
-  "snapshot_count": 31
+  "snapshot_count": 32
 }

@@ -9,7 +9,7 @@
     "deepseek"
   ],
   "stars": 40285,
-  "forks": 4420,
+  "forks": 4421,
   "open_issues": 46,
   "watchers": 387,
   "created_at": "2024-01-11T02:43:17Z",
@@ -17,10 +17,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/deepseek-ai.png",
   "radar_score": 70.01,
-  "impact": 96.15,
-  "velocity": 53.37,
+  "impact": 96.14,
+  "velocity": 53.38,
   "health": 51.48,
-  "global_percentile": 24.0,
+  "global_percentile": 24.29,
   "category": "LLM Frameworks",
   "sub_category": "serving",
   "summary": "Integrate the DeepSeek API into popular software",
@@ -31,9 +31,9 @@
   "star_growth_rate_7d": 8.285714285714286,
   "star_growth_rate_30d": 8.125,
   "star_growth_acceleration": 1.01978021978022,
-  "forks_7d": 10,
-  "forks_30d": 11,
+  "forks_7d": 11,
+  "forks_30d": 12,
   "days_since_last_push": 45,
   "freshness_score": 0.6376281516217733,
-  "snapshot_count": 32
+  "snapshot_count": 33
 }

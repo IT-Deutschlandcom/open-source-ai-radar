@@ -29,9 +29,9 @@
   "owner_avatar": "https://github.com/voyager-crew.png",
   "radar_score": 67.47,
   "impact": 84.99,
-  "velocity": 57.74,
+  "velocity": 57.75,
   "health": 53.06,
-  "global_percentile": 16.0,
+  "global_percentile": 15.0,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "Enhancement suite for Gemini, AI Studio, Claude, ChatGPT & DeepSeek — plus a prompt manager for any website, DeepSeek Harness included. / 面向 Gemini、AI Studio、Claude、ChatGPT 与 DeepSeek 的增强套件；其中的提示词管理器可用于任意网站，如 DeepSeek Harness。",
@@ -46,5 +46,5 @@
   "forks_30d": 4,
   "days_since_last_push": 2,
   "freshness_score": 0.9801986733067553,
-  "snapshot_count": 31
+  "snapshot_count": 32
 }

@@ -24,11 +24,11 @@
   "pushed_at": "2026-12-04T10:19:18Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/wasmerio.png",
-  "radar_score": 65.21,
+  "radar_score": 65.14,
   "impact": 90.53,
-  "velocity": 45.95,
-  "health": 51.64,
-  "global_percentile": 9.14,
+  "velocity": 45.96,
+  "health": 51.38,
+  "global_percentile": 8.14,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "🚀 Fast and lightweight sandboxes for your apps and AI agents",
@@ -43,5 +43,5 @@
   "forks_30d": 6,
   "days_since_last_push": 24,
   "freshness_score": 0.7866278610665535,
-  "snapshot_count": 24
+  "snapshot_count": 25
 }
