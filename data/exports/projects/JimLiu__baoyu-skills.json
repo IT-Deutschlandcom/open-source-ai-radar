@@ -4,13 +4,8 @@
   "description": "",
   "language": "TypeScript",
   "license": "MIT",
-  "topics": [
-    "agent-skills",
-    "claude-skills",
-    "codex-skills",
-    "openclaw-skills"
-  ],
-  "stars": 28817,
+  "topics": [],
+  "stars": 28821,
   "forks": 3118,
   "open_issues": 4,
   "watchers": 112,

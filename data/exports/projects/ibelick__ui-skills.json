@@ -4,11 +4,8 @@
   "description": "Skills for Design Engineers",
   "language": "TypeScript",
   "license": "MIT",
-  "topics": [
-    "skills",
-    "ui-skills"
-  ],
-  "stars": 12776,
+  "topics": [],
+  "stars": 12777,
   "forks": 611,
   "open_issues": 8,
   "watchers": 34,

@@ -2,7 +2,7 @@
   "full_name": "hanzoai/mcp",
   "url": "https://github.com/hanzoai/mcp",
   "description": "Model Context Protocol server with 260+ tools for AI agents",
-  "language": "TypeScript",
+  "language": "Rust",
   "license": "NOASSERTION",
   "topics": [],
   "stars": 36,
