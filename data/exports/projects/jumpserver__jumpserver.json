@@ -27,9 +27,9 @@
   "owner_avatar": "https://github.com/jumpserver.png",
   "radar_score": 74.03,
   "impact": 96.03,
-  "velocity": 56.23,
+  "velocity": 56.22,
   "health": 63.75,
-  "global_percentile": 52.57,
+  "global_percentile": 53.0,
   "category": "AI Coding Tools",
   "sub_category": "cli tool",
   "summary": "JumpServer is an Open-source Privileged Access Management (PAM) platform with AI-powered capabilities, providing DevOps and IT teams a unified workspace to securely access SSH, RDP, Kubernetes, databases, websites, RemoteApp, VirtualApp, and more.",
@@ -44,5 +44,5 @@
   "forks_30d": 6,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 32
+  "snapshot_count": 33
 }

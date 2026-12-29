@@ -825,6 +825,21 @@
       "top_project": "openclaw/openclaw",
       "trend": "declining",
       "momentum_score": 0.0
+    },
+    {
+      "id": 663,
+      "category": "AI Coding Tools",
+      "timestamp": "2026-12-29T22:15:52.650280+00:00",
+      "total_tracked": 999,
+      "new_this_period": 0,
+      "avg_stars": 8771.0,
+      "avg_growth_rate": 0.0,
+      "avg_velocity": 63.6,
+      "avg_health": 57.2,
+      "total_stars": 8762723,
+      "top_project": "openclaw/openclaw",
+      "trend": "declining",
+      "momentum_score": 0.0
     }
   ]
 }

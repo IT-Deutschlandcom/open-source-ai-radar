@@ -27,11 +27,11 @@
   "pushed_at": "2026-11-17T10:53:55Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/datawhalechina.png",
-  "radar_score": 69.76,
+  "radar_score": 69.75,
   "impact": 94.15,
   "velocity": 54.51,
   "health": 52.06,
-  "global_percentile": 23.57,
+  "global_percentile": 23.29,
   "category": "LLM Frameworks",
   "sub_category": "fine-tuning",
   "summary": "《开源大模型食用指南》针对中国宝宝量身打造的基于Linux环境快速微调（全参数/Lora）、部署国内外开源大模型（LLM）/多模态大模型（MLLM）教程",
@@ -46,5 +46,5 @@
   "forks_30d": 5,
   "days_since_last_push": 42,
   "freshness_score": 0.6570468198150567,
-  "snapshot_count": 24
+  "snapshot_count": 25
 }

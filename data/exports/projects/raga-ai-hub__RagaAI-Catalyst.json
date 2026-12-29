@@ -35,15 +35,15 @@
   "sub_category": "",
   "summary": "Python SDK for Agent AI Observability, Monitoring and Evaluation Framework. Includes features like agent, llm and tools tracing, debugging multi-agentic system, self-hosted dashboard and advanced analytics with timeline and execution graph view ",
   "maturity": "Unknown",
-  "stars_7d": 0,
+  "stars_7d": 2,
   "stars_30d": 3,
   "stars_90d": 3,
-  "star_growth_rate_7d": 0.0,
+  "star_growth_rate_7d": 0.2857142857142857,
   "star_growth_rate_30d": 0.3333333333333333,
-  "star_growth_acceleration": 0.0,
-  "forks_7d": -8,
+  "star_growth_acceleration": 0.8571428571428571,
+  "forks_7d": -5,
   "forks_30d": -8,
   "days_since_last_push": 321,
   "freshness_score": 0.04035661327203115,
-  "snapshot_count": 17
+  "snapshot_count": 18
 }

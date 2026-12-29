@@ -20,7 +20,7 @@
     "distributed-training",
     "llmops"
   ],
-  "stars": 50517,
+  "stars": 50518,
   "forks": 7867,
   "open_issues": 18,
   "watchers": 1258,
@@ -37,15 +37,15 @@
   "sub_category": "model serving",
   "summary": "Learn how to develop, deploy and iterate on production-grade ML applications.",
   "maturity": "Unknown",
-  "stars_7d": 42,
-  "stars_30d": 50,
-  "stars_90d": 50,
-  "star_growth_rate_7d": 6.0,
-  "star_growth_rate_30d": 5.555555555555555,
-  "star_growth_acceleration": 1.08,
+  "stars_7d": 43,
+  "stars_30d": 51,
+  "stars_90d": 51,
+  "star_growth_rate_7d": 6.142857142857143,
+  "star_growth_rate_30d": 5.666666666666667,
+  "star_growth_acceleration": 1.084033613445378,
   "forks_7d": 6,
   "forks_30d": 7,
   "days_since_last_push": 299,
   "freshness_score": 0.050287436723591865,
-  "snapshot_count": 26
+  "snapshot_count": 27
 }

@@ -24,10 +24,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/stanford-oval.png",
   "radar_score": 65.16,
-  "impact": 94.12,
-  "velocity": 50.91,
+  "impact": 94.13,
+  "velocity": 50.92,
   "health": 38.78,
-  "global_percentile": 9.14,
+  "global_percentile": 8.57,
   "category": "RAG",
   "sub_category": "rag framework",
   "summary": "An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations.",
@@ -40,7 +40,7 @@
   "star_growth_acceleration": 1.0147058823529413,
   "forks_7d": 1,
   "forks_30d": 0,
-  "days_since_last_push": 454,
-  "freshness_score": 0.010673406553522925,
-  "snapshot_count": 22
+  "days_since_last_push": 455,
+  "freshness_score": 0.010567204383852655,
+  "snapshot_count": 23
 }
