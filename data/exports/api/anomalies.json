@@ -1,5 +1,5 @@
 {
-  "detected_at": "2026-12-28T22:17:04.296748+00:00",
+  "detected_at": "2026-12-29T02:27:53.254114+00:00",
   "total_anomalies": 1,
   "by_type": {
     "star_spikes": 0,
@@ -12,7 +12,7 @@
   "fork_spikes": [
     {
       "repo_full_name": "alchaincyf/huashu-art-motion",
-      "stars": 9236,
+      "stars": 9244,
       "forks": 902,
       "language": "JavaScript",
       "url": "https://github.com/alchaincyf/huashu-art-motion",
