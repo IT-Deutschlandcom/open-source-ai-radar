@@ -4,14 +4,9 @@
   "description": "The official TypeScript SDK for Model Context Protocol servers and clients",
   "language": "TypeScript",
   "license": "NOASSERTION",
-  "topics": [
-    "typescript",
-    "mcp",
-    "mcp-server",
-    "mcp-client"
-  ],
+  "topics": [],
   "stars": 14029,
-  "forks": 2583,
+  "forks": 2582,
   "open_issues": 282,
   "watchers": 110,
   "created_at": "2024-09-24T20:45:31Z",
