@@ -4,7 +4,10 @@
   "description": "面向开发者的 LLM 入门教程，吴恩达大模型系列课程中文版",
   "language": "Jupyter Notebook",
   "license": null,
-  "topics": [],
+  "topics": [
+    "cookbook",
+    "llm"
+  ],
   "stars": 25100,
   "forks": 3010,
   "open_issues": 5,
@@ -13,11 +16,11 @@
   "pushed_at": "2026-12-07T05:10:14Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/datawhalechina.png",
-  "radar_score": 65.8,
-  "impact": 93.05,
-  "velocity": 49.48,
+  "radar_score": 65.81,
+  "impact": 93.08,
+  "velocity": 49.47,
   "health": 45.06,
-  "global_percentile": 9.43,
+  "global_percentile": 10.57,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "面向开发者的 LLM 入门教程，吴恩达大模型系列课程中文版",
@@ -26,11 +29,11 @@
   "stars_30d": 78,
   "stars_90d": 78,
   "star_growth_rate_7d": 6.857142857142857,
-  "star_growth_rate_30d": 8.666666666666666,
-  "star_growth_acceleration": 0.7912087912087912,
+  "star_growth_rate_30d": 7.8,
+  "star_growth_acceleration": 0.8791208791208791,
   "forks_7d": 2,
   "forks_30d": 3,
   "days_since_last_push": 23,
   "freshness_score": 0.794533602503334,
-  "snapshot_count": 31
+  "snapshot_count": 32
 }
