@@ -266,6 +266,13 @@
       "forks": 45749,
       "open_issues": 281,
       "contributors": 910
+    },
+    {
+      "timestamp": "2026-12-30T04:02:52.637294+00:00",
+      "stars": 188820,
+      "forks": 45756,
+      "open_issues": 286,
+      "contributors": 910
     }
   ],
   "scores": [
@@ -533,6 +540,13 @@
       "radar_score": 79.81,
       "impact": 99.76,
       "velocity": 70.62,
+      "health": 60.75
+    },
+    {
+      "timestamp": "2026-12-30T04:13:58.883708+00:00",
+      "radar_score": 79.82,
+      "impact": 99.76,
+      "velocity": 70.65,
       "health": 60.75
     }
   ],
@@ -877,6 +891,15 @@
       "stars_90d": 179,
       "star_growth_rate_7d": 22.714285714285715,
       "star_growth_rate_30d": 19.88888888888889,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-30T04:02:52.637294+00:00",
+      "stars_7d": 154,
+      "stars_30d": 175,
+      "stars_90d": 175,
+      "star_growth_rate_7d": 22.0,
+      "star_growth_rate_30d": 19.444444444444443,
       "freshness_score": 1.0
     }
   ]
