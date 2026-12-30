@@ -10,16 +10,16 @@
     "wasm"
   ],
   "stars": 16496,
-  "forks": 517,
+  "forks": 518,
   "open_issues": 125,
   "watchers": 66,
   "created_at": "2024-02-19T14:37:38Z",
   "pushed_at": "2026-12-29T23:23:54Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/electric-sql.png",
-  "radar_score": 69.88,
-  "impact": 85.66,
-  "velocity": 59.48,
+  "radar_score": 69.89,
+  "impact": 85.67,
+  "velocity": 59.49,
   "health": 59.2,
   "global_percentile": 24.0,
   "category": "Uncategorized",
@@ -32,9 +32,9 @@
   "star_growth_rate_7d": 2.857142857142857,
   "star_growth_rate_30d": 2.5,
   "star_growth_acceleration": 1.1428571428571428,
-  "forks_7d": 12,
-  "forks_30d": 14,
+  "forks_7d": 13,
+  "forks_30d": 15,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 28
+  "snapshot_count": 29
 }

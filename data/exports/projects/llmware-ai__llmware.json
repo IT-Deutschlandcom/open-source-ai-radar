@@ -23,11 +23,11 @@
   "pushed_at": "2026-12-27T15:11:45Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/llmware-ai.png",
-  "radar_score": 72.43,
+  "radar_score": 72.42,
   "impact": 88.98,
   "velocity": 60.48,
   "health": 62.65,
-  "global_percentile": 38.43,
+  "global_percentile": 37.86,
   "category": "RAG",
   "sub_category": "rag framework",
   "summary": "Unified framework for building enterprise RAG pipelines with small, specialized models",
@@ -38,9 +38,9 @@
   "star_growth_rate_7d": -0.14285714285714285,
   "star_growth_rate_30d": 0.3,
   "star_growth_acceleration": -0.47619047619047616,
-  "forks_7d": 1,
+  "forks_7d": 0,
   "forks_30d": 0,
   "days_since_last_push": 3,
   "freshness_score": 0.9704455335485082,
-  "snapshot_count": 23
+  "snapshot_count": 24
 }

@@ -24,9 +24,9 @@
   "owner_avatar": "https://github.com/HKUSTDial.png",
   "radar_score": 65.85,
   "impact": 85.66,
-  "velocity": 54.09,
+  "velocity": 54.08,
   "health": 50.61,
-  "global_percentile": 11.29,
+  "global_percentile": 10.0,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。",
@@ -41,5 +41,5 @@
   "forks_30d": 28,
   "days_since_last_push": 14,
   "freshness_score": 0.8693582353988059,
-  "snapshot_count": 41
+  "snapshot_count": 42
 }
