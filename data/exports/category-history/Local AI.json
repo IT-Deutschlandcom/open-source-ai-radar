@@ -840,6 +840,21 @@
       "top_project": "ggml-org/llama.cpp",
       "trend": "declining",
       "momentum_score": 0.0
+    },
+    {
+      "id": 676,
+      "category": "Local AI",
+      "timestamp": "2026-12-30T02:21:02.912207+00:00",
+      "total_tracked": 550,
+      "new_this_period": 0,
+      "avg_stars": 3817.0,
+      "avg_growth_rate": 0.0,
+      "avg_velocity": 62.2,
+      "avg_health": 60.0,
+      "total_stars": 2099188,
+      "top_project": "ggml-org/llama.cpp",
+      "trend": "declining",
+      "momentum_score": 0.0
     }
   ]
 }

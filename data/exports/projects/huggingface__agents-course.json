@@ -4,16 +4,8 @@
   "description": "This repository contains the Hugging Face Agents Course. ",
   "language": "MDX",
   "license": "Apache-2.0",
-  "topics": [
-    "agentic-ai",
-    "agents",
-    "course",
-    "huggingface",
-    "langchain",
-    "llamaindex",
-    "smolagents"
-  ],
-  "stars": 37413,
+  "topics": [],
+  "stars": 37422,
   "forks": 2690,
   "open_issues": 121,
   "watchers": 236,
