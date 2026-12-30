@@ -34,11 +34,11 @@
   "pushed_at": "2026-12-14T14:01:39Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/typesense.png",
-  "radar_score": 66.35,
+  "radar_score": 66.34,
   "impact": 90.8,
-  "velocity": 47.1,
+  "velocity": 47.09,
   "health": 54.16,
-  "global_percentile": 12.29,
+  "global_percentile": 10.57,
   "category": "RAG",
   "sub_category": "vector database",
   "summary": "Open Source alternative to Algolia + Pinecone and an Easier-to-Use alternative to ElasticSearch ⚡ 🔍 ✨ Fast, typo tolerant, in-memory fuzzy Search Engine for building delightful search experiences",
@@ -53,5 +53,5 @@
   "forks_30d": 2,
   "days_since_last_push": 15,
   "freshness_score": 0.8607079764250578,
-  "snapshot_count": 22
+  "snapshot_count": 23
 }

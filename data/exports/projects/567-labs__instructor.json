@@ -24,7 +24,7 @@
   "impact": 87.37,
   "velocity": 56.49,
   "health": 63.75,
-  "global_percentile": 27.71,
+  "global_percentile": 28.71,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "structured outputs for llms ",
@@ -35,9 +35,9 @@
   "star_growth_rate_7d": 3.4285714285714284,
   "star_growth_rate_30d": 3.0,
   "star_growth_acceleration": 1.1428571428571428,
-  "forks_7d": 35,
+  "forks_7d": 33,
   "forks_30d": 39,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 26
+  "snapshot_count": 27
 }

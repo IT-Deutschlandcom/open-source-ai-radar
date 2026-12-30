@@ -36,9 +36,9 @@
   "owner_avatar": "https://github.com/qubvel-org.png",
   "radar_score": 66.78,
   "impact": 87.86,
-  "velocity": 47.11,
+  "velocity": 47.1,
   "health": 60.59,
-  "global_percentile": 13.57,
+  "global_percentile": 12.0,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "Semantic segmentation models with 500+ pretrained convolutional and transformer-based backbones.",
@@ -53,5 +53,5 @@
   "forks_30d": 5,
   "days_since_last_push": 9,
   "freshness_score": 0.9139311852712282,
-  "snapshot_count": 14
+  "snapshot_count": 15
 }
