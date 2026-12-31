@@ -4,7 +4,17 @@
   "description": "An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations.",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "large-language-models",
+    "nlp",
+    "knowledge-curation",
+    "naacl",
+    "report-generation",
+    "retrieval-augmented-generation",
+    "emnlp2024",
+    "agentic-rag",
+    "deep-research"
+  ],
   "stars": 32108,
   "forks": 3036,
   "open_issues": 74,
@@ -13,11 +23,11 @@
   "pushed_at": "2025-09-30T18:07:21Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/stanford-oval.png",
-  "radar_score": 65.19,
+  "radar_score": 65.18,
   "impact": 94.17,
   "velocity": 50.92,
   "health": 38.78,
-  "global_percentile": 9.43,
+  "global_percentile": 8.29,
   "category": "RAG",
   "sub_category": "rag framework",
   "summary": "An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations.",
@@ -30,7 +40,7 @@
   "star_growth_acceleration": 0.9920634920634921,
   "forks_7d": 0,
   "forks_30d": -1,
-  "days_since_last_push": 455,
-  "freshness_score": 0.010567204383852655,
-  "snapshot_count": 24
+  "days_since_last_push": 456,
+  "freshness_score": 0.010462058943426795,
+  "snapshot_count": 25
 }

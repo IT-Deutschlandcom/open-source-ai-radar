@@ -14,10 +14,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/Hannibal046.png",
   "radar_score": 64.14,
-  "impact": 94.07,
-  "velocity": 48.05,
+  "impact": 94.08,
+  "velocity": 48.06,
   "health": 38.76,
-  "global_percentile": 6.0,
+  "global_percentile": 5.14,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "Awesome-LLM: a curated list of Large Language Model",
@@ -30,7 +30,7 @@
   "star_growth_acceleration": 0.8571428571428571,
   "forks_7d": 21,
   "forks_30d": 20,
-  "days_since_last_push": 517,
-  "freshness_score": 0.005684568819219595,
-  "snapshot_count": 33
+  "days_since_last_push": 518,
+  "freshness_score": 0.005628006414404065,
+  "snapshot_count": 34
 }
