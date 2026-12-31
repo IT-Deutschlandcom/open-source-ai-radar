@@ -4,7 +4,10 @@
   "description": "A library that provides an embeddable, persistent key-value store for fast storage.",
   "language": "C++",
   "license": "GPL-2.0",
-  "topics": [],
+  "topics": [
+    "database",
+    "storage-engine"
+  ],
   "stars": 32471,
   "forks": 7093,
   "open_issues": 1031,
@@ -13,11 +16,11 @@
   "pushed_at": "2026-12-31T03:47:10Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/meta.png",
-  "radar_score": 75.34,
-  "impact": 96.36,
+  "radar_score": 75.35,
+  "impact": 96.37,
   "velocity": 59.6,
   "health": 63.75,
-  "global_percentile": 64.86,
+  "global_percentile": 63.86,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "A library that provides an embeddable, persistent key-value store for fast storage.",
@@ -26,11 +29,11 @@
   "stars_30d": 43,
   "stars_90d": 43,
   "star_growth_rate_7d": 3.5714285714285716,
-  "star_growth_rate_30d": 4.3,
-  "star_growth_acceleration": 0.8305647840531563,
+  "star_growth_rate_30d": 3.909090909090909,
+  "star_growth_acceleration": 0.9136212624584718,
   "forks_7d": 13,
   "forks_30d": 20,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 35
+  "snapshot_count": 36
 }

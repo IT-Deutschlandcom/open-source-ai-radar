@@ -4,7 +4,21 @@
   "description": "[NeurIPS'23 Oral] Visual Instruction Tuning (LLaVA) built towards GPT-4V level capabilities and beyond.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "gpt-4",
+    "chatbot",
+    "chatgpt",
+    "llama",
+    "multimodal",
+    "llava",
+    "foundation-models",
+    "instruction-tuning",
+    "multi-modality",
+    "visual-language-learning",
+    "llama-2",
+    "llama2",
+    "vision-language-model"
+  ],
   "stars": 25104,
   "forks": 2768,
   "open_issues": 1097,
@@ -14,10 +28,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/haotian-liu.png",
   "radar_score": 64.47,
-  "impact": 92.7,
-  "velocity": 50.57,
+  "impact": 92.72,
+  "velocity": 50.56,
   "health": 38.75,
-  "global_percentile": 6.0,
+  "global_percentile": 7.14,
   "category": "Multimodal AI",
   "sub_category": "vision-language",
   "summary": "[NeurIPS'23 Oral] Visual Instruction Tuning (LLaVA) built towards GPT-4V level capabilities and beyond.",
@@ -32,5 +46,5 @@
   "forks_30d": -2,
   "days_since_last_push": 871,
   "freshness_score": 0.00016492825447327666,
-  "snapshot_count": 27
+  "snapshot_count": 28
 }
