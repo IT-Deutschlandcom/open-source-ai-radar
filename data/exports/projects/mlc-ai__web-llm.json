@@ -21,11 +21,11 @@
   "pushed_at": "2026-12-12T07:36:43Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/mlc-ai.png",
-  "radar_score": 68.81,
+  "radar_score": 68.8,
   "impact": 90.59,
   "velocity": 51.94,
   "health": 57.55,
-  "global_percentile": 20.0,
+  "global_percentile": 20.71,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "High-performance In-browser LLM Inference Engine ",
@@ -40,5 +40,5 @@
   "forks_30d": 15,
   "days_since_last_push": 19,
   "freshness_score": 0.8269591339433623,
-  "snapshot_count": 33
+  "snapshot_count": 34
 }

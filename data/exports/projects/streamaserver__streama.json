@@ -4,7 +4,14 @@
   "description": "Self hosted streaming media server. https://docs.streama-project.com/",
   "language": "JavaScript",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "media",
+    "streaming",
+    "video-player",
+    "video-streaming",
+    "media-server",
+    "media-player"
+  ],
   "stars": 9819,
   "forks": 975,
   "open_issues": 340,
@@ -13,11 +20,11 @@
   "pushed_at": "2026-12-30T21:16:18Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/streamaserver.png",
-  "radar_score": 68.32,
-  "impact": 87.43,
+  "radar_score": 68.24,
+  "impact": 87.46,
   "velocity": 49.74,
-  "health": 63.75,
-  "global_percentile": 17.86,
+  "health": 63.38,
+  "global_percentile": 19.29,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "Self hosted streaming media server. https://docs.streama-project.com/",
@@ -30,7 +37,7 @@
   "star_growth_acceleration": 1.0,
   "forks_7d": -2,
   "forks_30d": -3,
-  "days_since_last_push": 0,
-  "freshness_score": 1.0,
-  "snapshot_count": 8
+  "days_since_last_push": 1,
+  "freshness_score": 0.9900498337491681,
+  "snapshot_count": 9
 }

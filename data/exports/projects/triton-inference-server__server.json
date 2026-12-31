@@ -4,7 +4,15 @@
   "description": "The Triton Inference Server provides an optimized cloud and edge inferencing solution. ",
   "language": "Python",
   "license": "BSD-3-Clause",
-  "topics": [],
+  "topics": [
+    "inference",
+    "gpu",
+    "machine-learning",
+    "deep-learning",
+    "cloud",
+    "datacenter",
+    "edge"
+  ],
   "stars": 11228,
   "forks": 1889,
   "open_issues": 762,
@@ -13,11 +21,11 @@
   "pushed_at": "2026-12-24T16:04:13Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/triton-inference-server.png",
-  "radar_score": 67.82,
-  "impact": 88.77,
+  "radar_score": 67.75,
+  "impact": 88.8,
   "velocity": 50.9,
-  "health": 58.0,
-  "global_percentile": 15.71,
+  "health": 57.66,
+  "global_percentile": 17.71,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "The Triton Inference Server provides an optimized cloud and edge inferencing solution. ",
@@ -30,7 +38,7 @@
   "star_growth_acceleration": 0.7142857142857142,
   "forks_7d": 2,
   "forks_30d": 1,
-  "days_since_last_push": 6,
-  "freshness_score": 0.9417645335842487,
-  "snapshot_count": 19
+  "days_since_last_push": 7,
+  "freshness_score": 0.9323938199059483,
+  "snapshot_count": 20
 }

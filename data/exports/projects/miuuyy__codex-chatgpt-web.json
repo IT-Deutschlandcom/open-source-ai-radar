@@ -24,11 +24,11 @@
   "pushed_at": "2026-12-07T11:43:19Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/miuuyy.png",
-  "radar_score": 67.4,
+  "radar_score": 67.39,
   "impact": 87.24,
-  "velocity": 56.58,
+  "velocity": 56.57,
   "health": 50.79,
-  "global_percentile": 15.86,
+  "global_percentile": 16.29,
   "category": "LLM Frameworks",
   "sub_category": "serving",
   "summary": "Use ChatGPT Web (including Pro) as a native model in Codex — with context, tools, streaming and images, without using Codex quota.",
@@ -43,5 +43,5 @@
   "forks_30d": -2,
   "days_since_last_push": 24,
   "freshness_score": 0.7866278610665535,
-  "snapshot_count": 29
+  "snapshot_count": 30
 }

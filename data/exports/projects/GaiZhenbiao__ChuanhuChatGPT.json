@@ -32,7 +32,7 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/GaiZhenbiao.png",
   "radar_score": 63.1,
-  "impact": 89.4,
+  "impact": 89.39,
   "velocity": 46.81,
   "health": 43.85,
   "global_percentile": 5.0,
@@ -50,5 +50,5 @@
   "forks_30d": -2,
   "days_since_last_push": 106,
   "freshness_score": 0.3464558103300574,
-  "snapshot_count": 17
+  "snapshot_count": 18
 }

@@ -10,7 +10,7 @@
     "wasm"
   ],
   "stars": 16500,
-  "forks": 519,
+  "forks": 520,
   "open_issues": 125,
   "watchers": 66,
   "created_at": "2024-02-19T14:37:38Z",
@@ -18,10 +18,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/electric-sql.png",
   "radar_score": 69.92,
-  "impact": 85.74,
+  "impact": 85.75,
   "velocity": 59.48,
   "health": 59.2,
-  "global_percentile": 24.29,
+  "global_percentile": 26.14,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "Embeddable Postgres with real-time, reactive bindings.",
@@ -33,8 +33,8 @@
   "star_growth_rate_30d": 2.6363636363636362,
   "star_growth_acceleration": 1.1921182266009853,
   "forks_7d": 13,
-  "forks_30d": 16,
+  "forks_30d": 17,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 32
+  "snapshot_count": 33
 }

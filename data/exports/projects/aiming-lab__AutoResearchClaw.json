@@ -27,7 +27,7 @@
   "impact": 88.14,
   "velocity": 53.09,
   "health": 36.7,
-  "global_percentile": 4.86,
+  "global_percentile": 4.71,
   "category": "AI Coding Tools",
   "sub_category": "ide extension",
   "summary": "Fully autonomous & self-evolving research from idea to paper. Chat an Idea. Get a Paper. 🦞",
@@ -42,5 +42,5 @@
   "forks_30d": 5,
   "days_since_last_push": 134,
   "freshness_score": 0.261845668580326,
-  "snapshot_count": 24
+  "snapshot_count": 25
 }

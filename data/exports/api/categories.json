@@ -1,48 +1,48 @@
 {
   "api_version": "1.0",
-  "generated_at": "2026-12-31T16:13:56.167990+00:00",
+  "generated_at": "2026-12-31T22:15:20.304854+00:00",
   "total": 11,
   "categories": [
     {
       "category": "AI Safety & Alignment",
       "tracked": 30,
       "new": 0,
-      "avg_stars": 5861.0,
-      "velocity": 66.4,
-      "health": 62.9,
+      "avg_stars": 5864.0,
+      "velocity": 66.3,
+      "health": 62.8,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "usestrix/strix"
     },
     {
-      "category": "MCP",
-      "tracked": 699,
-      "new": 0,
-      "avg_stars": 7133.0,
-      "velocity": 63.3,
-      "health": 59.3,
-      "momentum": 0.0,
-      "trend": "declining",
-      "top_project": "morluto/rea"
-    },
-    {
       "category": "AI Coding Tools",
       "tracked": 1008,
       "new": 0,
-      "avg_stars": 8736.0,
-      "velocity": 63.0,
+      "avg_stars": 8739.0,
+      "velocity": 63.4,
       "health": 56.6,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "openclaw/openclaw"
     },
     {
+      "category": "MCP",
+      "tracked": 699,
+      "new": 0,
+      "avg_stars": 7135.0,
+      "velocity": 62.8,
+      "health": 59.0,
+      "momentum": 0.0,
+      "trend": "declining",
+      "top_project": "morluto/rea"
+    },
+    {
       "category": "Local AI",
       "tracked": 560,
       "new": 0,
       "avg_stars": 3766.0,
-      "velocity": 62.9,
-      "health": 59.9,
+      "velocity": 62.7,
+      "health": 59.2,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "ggml-org/llama.cpp"
@@ -51,9 +51,9 @@
       "category": "AI Agents",
       "tracked": 683,
       "new": 0,
-      "avg_stars": 12492.0,
-      "velocity": 61.9,
-      "health": 58.5,
+      "avg_stars": 12495.0,
+      "velocity": 62.6,
+      "health": 59.2,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "obra/superpowers"
@@ -62,12 +62,23 @@
       "category": "Generative AI",
       "tracked": 58,
       "new": 0,
-      "avg_stars": 17447.0,
-      "velocity": 61.6,
-      "health": 59.0,
+      "avg_stars": 17453.0,
+      "velocity": 62.0,
+      "health": 60.6,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "Comfy-Org/ComfyUI"
+    },
+    {
+      "category": "LLM Frameworks",
+      "tracked": 868,
+      "new": 0,
+      "avg_stars": 10939.0,
+      "velocity": 60.2,
+      "health": 55.6,
+      "momentum": 0.0,
+      "trend": "declining",
+      "top_project": "affaan-m/ECC"
     },
     {
       "category": "Evaluation & Benchmarks",
@@ -85,44 +96,33 @@
       "tracked": 464,
       "new": 0,
       "avg_stars": 5278.0,
-      "velocity": 59.0,
-      "health": 55.8,
+      "velocity": 58.1,
+      "health": 55.6,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "Shubhamsaboo/awesome-llm-apps"
     },
     {
-      "category": "LLM Frameworks",
-      "tracked": 868,
+      "category": "AI Infrastructure",
+      "tracked": 78,
       "new": 0,
-      "avg_stars": 10937.0,
-      "velocity": 58.7,
-      "health": 54.1,
+      "avg_stars": 2464.0,
+      "velocity": 57.7,
+      "health": 48.9,
       "momentum": 0.0,
       "trend": "declining",
-      "top_project": "affaan-m/ECC"
+      "top_project": "GokuMohandas/Made-With-ML"
     },
     {
       "category": "Multimodal AI",
       "tracked": 52,
       "new": 0,
       "avg_stars": 7204.0,
-      "velocity": 57.6,
-      "health": 53.7,
+      "velocity": 54.8,
+      "health": 56.7,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "ultralytics/yolov5"
-    },
-    {
-      "category": "AI Infrastructure",
-      "tracked": 78,
-      "new": 0,
-      "avg_stars": 2460.0,
-      "velocity": 52.4,
-      "health": 45.7,
-      "momentum": 0.0,
-      "trend": "declining",
-      "top_project": "GokuMohandas/Made-With-ML"
     }
   ]
 }

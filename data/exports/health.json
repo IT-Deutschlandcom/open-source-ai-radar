@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T16:13:55.975565+00:00",
+  "generated_at": "2026-12-31T22:15:20.146848+00:00",
   "overall_status": "warning",
   "checks": [
     {
       "name": "Data Freshness",
       "status": "healthy",
-      "last_snapshot": "2026-12-31T16:13:41.297924+00:00",
-      "last_score": "2026-12-31T16:13:41.802771+00:00",
+      "last_snapshot": "2026-12-31T22:15:07.377538+00:00",
+      "last_score": "2026-12-31T22:15:07.881290+00:00",
       "last_discovery": "2026-12-31T14:17:38.397660+00:00",
       "issues": []
     },
@@ -14,10 +14,10 @@
       "name": "Snapshot Coverage",
       "status": "warning",
       "total_repos": 5976,
-      "snapshotted": 965,
-      "coverage_pct": 16.1,
+      "snapshotted": 966,
+      "coverage_pct": 16.2,
       "issues": [
-        "Only 16.1% of repos have snapshots"
+        "Only 16.2% of repos have snapshots"
       ]
     },
     {
@@ -43,9 +43,9 @@
       "status": "healthy",
       "table_sizes": {
         "repositories": 5976,
-        "snapshots": 31499,
-        "scores": 31500,
-        "growth_metrics": 31499,
+        "snapshots": 32199,
+        "scores": 32200,
+        "growth_metrics": 32199,
         "ai_analysis": 5976
       },
       "issues": []
@@ -54,11 +54,11 @@
       "name": "Processing Stats",
       "status": "warning",
       "total_repos": 5976,
-      "processed": 965,
-      "unprocessed": 5011,
-      "last_run": "2026-12-31T16:13:42.154009+00:00",
+      "processed": 966,
+      "unprocessed": 5010,
+      "last_run": "2026-12-31T22:15:08.169215+00:00",
       "issues": [
-        "Only 16.1% of repos have processing signatures"
+        "Only 16.2% of repos have processing signatures"
       ]
     }
   ]

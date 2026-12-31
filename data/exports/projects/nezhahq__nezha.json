@@ -17,11 +17,11 @@
   "pushed_at": "2026-12-29T17:33:12Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/nezhahq.png",
-  "radar_score": 67.14,
-  "impact": 85.14,
-  "velocity": 51.41,
-  "health": 60.38,
-  "global_percentile": 12.71,
+  "radar_score": 66.54,
+  "impact": 85.16,
+  "velocity": 49.93,
+  "health": 60.01,
+  "global_percentile": 13.86,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": ":trollface: Self-hosted, lightweight server and website monitoring and O&M tool",
@@ -34,7 +34,7 @@
   "star_growth_acceleration": 1.0158730158730158,
   "forks_7d": 3,
   "forks_30d": 5,
-  "days_since_last_push": 1,
-  "freshness_score": 0.9900498337491681,
-  "snapshot_count": 13
+  "days_since_last_push": 2,
+  "freshness_score": 0.9801986733067553,
+  "snapshot_count": 14
 }
