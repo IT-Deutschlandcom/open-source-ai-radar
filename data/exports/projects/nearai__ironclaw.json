@@ -20,10 +20,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/nearai.png",
   "radar_score": 67.64,
-  "impact": 87.55,
+  "impact": 87.54,
   "velocity": 59.78,
   "health": 46.78,
-  "global_percentile": 15.71,
+  "global_percentile": 15.0,
   "category": "AI Coding Tools",
   "sub_category": "code review",
   "summary": "IronClaw is an Agent OS focused on privacy, security and extensibility",
@@ -38,5 +38,5 @@
   "forks_30d": -2,
   "days_since_last_push": 51,
   "freshness_score": 0.6004955788122659,
-  "snapshot_count": 22
+  "snapshot_count": 23
 }
