@@ -4,15 +4,8 @@
   "description": "The best-benchmarked open-source AI memory system. And it's free.",
   "language": "Python",
   "license": "MIT",
-  "topics": [
-    "ai",
-    "chromadb",
-    "llm",
-    "mcp",
-    "memory",
-    "python"
-  ],
-  "stars": 61207,
+  "topics": [],
+  "stars": 61209,
   "forks": 7726,
   "open_issues": 238,
   "watchers": 309,

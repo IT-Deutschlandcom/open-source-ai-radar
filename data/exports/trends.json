@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:15:48.089718+00:00",
+  "generated_at": "2026-12-31T02:21:04.808854+00:00",
   "rising_stars_count": 25,
   "hidden_gems_count": 0,
   "losing_momentum_count": 0,
@@ -16,8 +16,8 @@
       "radar_score": 83.83,
       "global_percentile": 99.71,
       "category_percentile": 0.0,
-      "stars": 47698,
-      "forks": 7786,
+      "stars": 47795,
+      "forks": 7804,
       "language": "Python",
       "url": "https://github.com/walidboulanouar/freefall",
       "category": "LLM Frameworks",
@@ -34,7 +34,7 @@
       "radar_score": 80.49,
       "global_percentile": 98.29,
       "category_percentile": 0.0,
-      "stars": 23823,
+      "stars": 23826,
       "forks": 16403,
       "language": "TypeScript",
       "url": "https://github.com/claude-code-best/claude-code",
@@ -52,8 +52,8 @@
       "radar_score": 84.04,
       "global_percentile": 99.86,
       "category_percentile": 0.0,
-      "stars": 88966,
-      "forks": 58040,
+      "stars": 88965,
+      "forks": 58038,
       "language": "TypeScript",
       "url": "https://github.com/ChatGPTNextWeb/NextChat",
       "category": "LLM Frameworks",
@@ -70,8 +70,8 @@
       "radar_score": 82.01,
       "global_percentile": 99.43,
       "category_percentile": 0.0,
-      "stars": 79100,
-      "forks": 60517,
+      "stars": 79128,
+      "forks": 60528,
       "language": "Python",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "category": "MCP",
@@ -88,7 +88,7 @@
       "radar_score": 79.46,
       "global_percentile": 95.57,
       "category_percentile": 0.0,
-      "stars": 15952,
+      "stars": 15953,
       "forks": 8594,
       "language": "TypeScript",
       "url": "https://github.com/NanmiCoder/cc-haha",
@@ -101,7 +101,7 @@
   "categories": [
     {
       "category": "Uncategorized",
-      "count": 1428
+      "count": 1431
     },
     {
       "category": "AI Coding Tools",
@@ -113,23 +113,23 @@
     },
     {
       "category": "MCP",
-      "count": 694
+      "count": 695
     },
     {
       "category": "AI Agents",
-      "count": 677
+      "count": 681
     },
     {
       "category": "Local AI",
-      "count": 554
+      "count": 556
     },
     {
       "category": "RAG",
-      "count": 460
+      "count": 461
     },
     {
       "category": "AI Infrastructure",
-      "count": 76
+      "count": 78
     },
     {
       "category": "Generative AI",

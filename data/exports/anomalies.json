@@ -1,5 +1,5 @@
 {
-  "detected_at": "2026-12-30T22:16:03.649074+00:00",
+  "detected_at": "2026-12-31T02:21:15.577656+00:00",
   "total_anomalies": 1,
   "by_type": {
     "star_spikes": 0,
@@ -12,8 +12,8 @@
   "fork_spikes": [
     {
       "repo_full_name": "alphaXiv/OpenResearch",
-      "stars": 9669,
-      "forks": 717,
+      "stars": 9701,
+      "forks": 721,
       "language": "Rust",
       "url": "https://github.com/alphaXiv/OpenResearch",
       "radar_score": 72.05,

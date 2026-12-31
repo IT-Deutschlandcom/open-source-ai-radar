@@ -5,7 +5,7 @@
     <link>https://erbharatmalhotra.github.io/open-source-ai-radar/</link>
     <description>Trending open-source AI projects ranked by velocity</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 22:16:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 02:21:15 +0000</lastBuildDate>
     <atom:link href="https://erbharatmalhotra.github.io/open-source-ai-radar/api/feed.xml"
                rel="self" type="application/rss+xml"/>
     <item>
@@ -53,7 +53,7 @@
       <link>https://github.com/BaaRai/ARTEX</link>
       <description>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
       <category>MCP</category>
-      <pubDate>2026-12-30T21:57:34Z</pubDate>
+      <pubDate>2026-12-31T02:11:44Z</pubDate>
       <guid>https://github.com/BaaRai/ARTEX</guid>
     </item>
     <item>
@@ -61,7 +61,7 @@
       <link>https://github.com/saadkamal/opensky</link>
       <description>The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.</description>
       <category>Local AI</category>
-      <pubDate>2026-12-30T20:56:59Z</pubDate>
+      <pubDate>2026-12-31T00:48:45Z</pubDate>
       <guid>https://github.com/saadkamal/opensky</guid>
     </item>
     <item>
@@ -69,7 +69,7 @@
       <link>https://github.com/rocketride-org/rocketride-server</link>
       <description>RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.</description>
       <category>MCP</category>
-      <pubDate>2026-12-30T22:08:12Z</pubDate>
+      <pubDate>2026-12-31T01:31:15Z</pubDate>
       <guid>https://github.com/rocketride-org/rocketride-server</guid>
     </item>
     <item>
@@ -101,7 +101,7 @@
       <link>https://github.com/nanocoai/nanoclaw</link>
       <description>Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to </description>
       <category>AI Coding Tools</category>
-      <pubDate>2026-12-30T21:33:04Z</pubDate>
+      <pubDate>2026-12-30T23:38:42Z</pubDate>
       <guid>https://github.com/nanocoai/nanoclaw</guid>
     </item>
     <item>
@@ -109,7 +109,7 @@
       <link>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</link>
       <description>A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-30T20:08:05Z</pubDate>
+      <pubDate>2026-12-30T22:53:26Z</pubDate>
       <guid>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</guid>
     </item>
     <item>
@@ -117,7 +117,7 @@
       <link>https://github.com/jesdga95/basalt</link>
       <description>Local inference engine optimized for NVIDIA Blackwell</description>
       <category>Local AI</category>
-      <pubDate>2026-12-30T21:46:58Z</pubDate>
+      <pubDate>2026-12-31T02:07:31Z</pubDate>
       <guid>https://github.com/jesdga95/basalt</guid>
     </item>
     <item>
@@ -125,7 +125,7 @@
       <link>https://github.com/tangency-labs/solidcraft</link>
       <description>SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.</description>
       <category>MCP</category>
-      <pubDate>2026-12-30T22:10:44Z</pubDate>
+      <pubDate>2026-12-31T02:16:05Z</pubDate>
       <guid>https://github.com/tangency-labs/solidcraft</guid>
     </item>
     <item>
@@ -157,7 +157,7 @@
       <link>https://github.com/Fei-Craft/DS-Bot</link>
       <description>A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-30T22:13:40Z</pubDate>
+      <pubDate>2026-12-31T02:07:51Z</pubDate>
       <guid>https://github.com/Fei-Craft/DS-Bot</guid>
     </item>
     <item>
