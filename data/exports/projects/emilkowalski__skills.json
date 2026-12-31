@@ -4,15 +4,8 @@
   "description": "Skills for Designers and Engineers.",
   "language": "Markdown",
   "license": "MIT",
-  "topics": [
-    "agent-skills",
-    "animation",
-    "claude-code",
-    "codex",
-    "cursor",
-    "design-engineering"
-  ],
-  "stars": 69552,
+  "topics": [],
+  "stars": 69601,
   "forks": 4258,
   "open_issues": 12,
   "watchers": 238,

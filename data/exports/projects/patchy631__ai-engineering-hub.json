@@ -4,15 +4,8 @@
   "description": "In-depth tutorials on LLMs, RAGs and real-world AI agent applications.",
   "language": "Jupyter Notebook",
   "license": "MIT",
-  "topics": [
-    "agents",
-    "ai",
-    "llms",
-    "machine-learning",
-    "mcp",
-    "rag"
-  ],
-  "stars": 42561,
+  "topics": [],
+  "stars": 42563,
   "forks": 6774,
   "open_issues": 31,
   "watchers": 489,

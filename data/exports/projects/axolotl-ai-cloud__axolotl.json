@@ -4,11 +4,8 @@
   "description": "Go ahead and axolotl questions",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [
-    "fine-tuning",
-    "llm"
-  ],
-  "stars": 12837,
+  "topics": [],
+  "stars": 12838,
   "forks": 1521,
   "open_issues": 110,
   "watchers": 54,

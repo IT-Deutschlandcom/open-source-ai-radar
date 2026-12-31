@@ -4,15 +4,8 @@
   "description": "Port of OpenAI's Whisper model in C/C++",
   "language": "C++",
   "license": "MIT",
-  "topics": [
-    "openai",
-    "speech-to-text",
-    "transformer",
-    "whisper",
-    "inference",
-    "speech-recognition"
-  ],
-  "stars": 56618,
+  "topics": [],
+  "stars": 56622,
   "forks": 6482,
   "open_issues": 203,
   "watchers": 424,
