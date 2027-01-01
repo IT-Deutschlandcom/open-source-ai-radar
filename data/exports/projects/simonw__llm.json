@@ -4,7 +4,11 @@
   "description": "Access large language models from the command-line",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "llms",
+    "openai",
+    "ai"
+  ],
   "stars": 13011,
   "forks": 1248,
   "open_issues": 445,
@@ -13,11 +17,11 @@
   "pushed_at": "2026-12-14T15:48:15Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/simonw.png",
-  "radar_score": 66.86,
-  "impact": 86.83,
+  "radar_score": 66.87,
+  "impact": 86.85,
   "velocity": 50.27,
   "health": 58.12,
-  "global_percentile": 15.29,
+  "global_percentile": 13.43,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "Access large language models from the command-line",
@@ -32,5 +36,5 @@
   "forks_30d": 55,
   "days_since_last_push": 17,
   "freshness_score": 0.8436648165963837,
-  "snapshot_count": 38
+  "snapshot_count": 39
 }

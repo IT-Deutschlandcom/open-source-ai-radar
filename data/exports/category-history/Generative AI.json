@@ -1035,6 +1035,21 @@
       "top_project": "Comfy-Org/ComfyUI",
       "trend": "declining",
       "momentum_score": 0.0
+    },
+    {
+      "id": 837,
+      "category": "Generative AI",
+      "timestamp": "2027-01-01T04:14:59.998162+00:00",
+      "total_tracked": 58,
+      "new_this_period": 0,
+      "avg_stars": 17458.0,
+      "avg_growth_rate": 0.0,
+      "avg_velocity": 61.0,
+      "avg_health": 57.7,
+      "total_stars": 1012576,
+      "top_project": "Comfy-Org/ComfyUI",
+      "trend": "declining",
+      "momentum_score": 0.0
     }
   ]
 }

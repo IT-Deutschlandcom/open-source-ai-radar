@@ -1035,6 +1035,21 @@
       "top_project": "morluto/rea",
       "trend": "declining",
       "momentum_score": 0.0
+    },
+    {
+      "id": 830,
+      "category": "MCP",
+      "timestamp": "2027-01-01T04:14:59.998162+00:00",
+      "total_tracked": 700,
+      "new_this_period": 0,
+      "avg_stars": 7129.0,
+      "avg_growth_rate": 0.0,
+      "avg_velocity": 63.5,
+      "avg_health": 59.3,
+      "total_stars": 4990226,
+      "top_project": "morluto/rea",
+      "trend": "declining",
+      "momentum_score": 0.0
     }
   ]
 }
