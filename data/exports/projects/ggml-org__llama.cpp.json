@@ -7,9 +7,9 @@
   "topics": [
     "ggml"
   ],
-  "stars": 141460,
-  "forks": 28241,
-  "open_issues": 909,
+  "stars": 141488,
+  "forks": 28252,
+  "open_issues": 914,
   "watchers": 935,
   "created_at": "2023-03-10T18:58:00Z",
   "pushed_at": "2027-01-01T03:53:22Z",
@@ -24,15 +24,15 @@
   "sub_category": "",
   "summary": "LLM inference in C/C++",
   "maturity": "Unknown",
-  "stars_7d": 983,
-  "stars_30d": 1501,
-  "stars_90d": 1501,
-  "star_growth_rate_7d": 140.42857142857142,
-  "star_growth_rate_30d": 136.45454545454547,
-  "star_growth_acceleration": 1.0291234415151802,
-  "forks_7d": 491,
-  "forks_30d": 750,
+  "stars_7d": 980,
+  "stars_30d": 1529,
+  "stars_90d": 1529,
+  "star_growth_rate_7d": 140.0,
+  "star_growth_rate_30d": 139.0,
+  "star_growth_acceleration": 1.0071942446043165,
+  "forks_7d": 489,
+  "forks_30d": 761,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 47
+  "snapshot_count": 48
 }

@@ -1050,6 +1050,21 @@
       "top_project": "Shubhamsaboo/awesome-llm-apps",
       "trend": "declining",
       "momentum_score": 0.0
+    },
+    {
+      "id": 847,
+      "category": "RAG",
+      "timestamp": "2027-01-01T10:23:02.785494+00:00",
+      "total_tracked": 464,
+      "new_this_period": 0,
+      "avg_stars": 5279.0,
+      "avg_growth_rate": 0.0,
+      "avg_velocity": 59.3,
+      "avg_health": 56.8,
+      "total_stars": 2449685,
+      "top_project": "Shubhamsaboo/awesome-llm-apps",
+      "trend": "declining",
+      "momentum_score": 0.0
     }
   ]
 }
