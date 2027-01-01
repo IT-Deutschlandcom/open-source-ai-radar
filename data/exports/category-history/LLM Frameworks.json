@@ -1020,6 +1020,21 @@
       "top_project": "affaan-m/ECC",
       "trend": "declining",
       "momentum_score": 0.0
+    },
+    {
+      "id": 823,
+      "category": "LLM Frameworks",
+      "timestamp": "2027-01-01T02:21:55.662250+00:00",
+      "total_tracked": 869,
+      "new_this_period": 0,
+      "avg_stars": 10928.0,
+      "avg_growth_rate": 0.0,
+      "avg_velocity": 60.2,
+      "avg_health": 55.6,
+      "total_stars": 9496275,
+      "top_project": "affaan-m/ECC",
+      "trend": "declining",
+      "momentum_score": 0.0
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:15:08.775046+00:00",
+  "generated_at": "2027-01-01T02:21:45.782924+00:00",
   "rising_stars_count": 25,
   "hidden_gems_count": 0,
   "losing_momentum_count": 2,
@@ -34,8 +34,8 @@
       "radar_score": 83.76,
       "global_percentile": 99.71,
       "category_percentile": 0.0,
-      "stars": 48260,
-      "forks": 7861,
+      "stars": 48310,
+      "forks": 7867,
       "language": "Python",
       "url": "https://github.com/walidboulanouar/freefall",
       "category": "LLM Frameworks",
@@ -52,7 +52,7 @@
       "radar_score": 80.43,
       "global_percentile": 98.0,
       "category_percentile": 0.0,
-      "stars": 23840,
+      "stars": 23841,
       "forks": 16402,
       "language": "TypeScript",
       "url": "https://github.com/claude-code-best/claude-code",
@@ -70,8 +70,8 @@
       "radar_score": 83.95,
       "global_percentile": 99.86,
       "category_percentile": 0.0,
-      "stars": 88969,
-      "forks": 58027,
+      "stars": 88968,
+      "forks": 58026,
       "language": "TypeScript",
       "url": "https://github.com/ChatGPTNextWeb/NextChat",
       "category": "LLM Frameworks",
@@ -88,8 +88,8 @@
       "radar_score": 81.97,
       "global_percentile": 99.43,
       "category_percentile": 0.0,
-      "stars": 79221,
-      "forks": 60575,
+      "stars": 79235,
+      "forks": 60580,
       "language": "Python",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "category": "MCP",
@@ -101,27 +101,27 @@
   "categories": [
     {
       "category": "Uncategorized",
-      "count": 1436
+      "count": 1443
     },
     {
       "category": "AI Coding Tools",
-      "count": 1008
+      "count": 1009
     },
     {
       "category": "LLM Frameworks",
-      "count": 868
+      "count": 869
     },
     {
       "category": "MCP",
-      "count": 699
+      "count": 700
     },
     {
       "category": "AI Agents",
-      "count": 683
+      "count": 687
     },
     {
       "category": "Local AI",
-      "count": 560
+      "count": 564
     },
     {
       "category": "RAG",
