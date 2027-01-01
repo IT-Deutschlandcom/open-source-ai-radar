@@ -26,9 +26,9 @@
   "owner_avatar": "https://github.com/humanlayer.png",
   "radar_score": 70.43,
   "impact": 86.93,
-  "velocity": 56.87,
+  "velocity": 56.86,
   "health": 63.01,
-  "global_percentile": 26.57,
+  "global_percentile": 28.29,
   "category": "AI Coding Tools",
   "sub_category": "",
   "summary": "multiplayer coding agent workspace",
@@ -43,5 +43,5 @@
   "forks_30d": -3,
   "days_since_last_push": 2,
   "freshness_score": 0.9801986733067553,
-  "snapshot_count": 31
+  "snapshot_count": 32
 }

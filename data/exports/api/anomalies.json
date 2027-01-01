@@ -1,5 +1,5 @@
 {
-  "detected_at": "2027-01-01T16:13:42.119546+00:00",
+  "detected_at": "2027-01-01T22:15:22.512073+00:00",
   "total_anomalies": 1,
   "by_type": {
     "star_spikes": 0,
@@ -11,18 +11,18 @@
   "star_spikes": [],
   "fork_spikes": [
     {
-      "repo_full_name": "Albert-Weasker/niubigeo",
-      "stars": 11658,
-      "forks": 829,
-      "language": "TypeScript",
-      "url": "https://github.com/Albert-Weasker/niubigeo",
-      "radar_score": 73.75,
+      "repo_full_name": "vllm-project/vllm-omni",
+      "stars": 8781,
+      "forks": 2535,
+      "language": "Python",
+      "url": "https://github.com/vllm-project/vllm-omni",
+      "radar_score": 73.35,
       "metric": "forks",
-      "current_rate": 0.1,
-      "normal_rate": 0.0,
+      "current_rate": 9.4,
+      "normal_rate": 2.2,
       "deviation": 4.3,
-      "forks_7d": 1,
-      "forks_30d": 1,
+      "forks_7d": 66,
+      "forks_30d": 66,
       "anomaly_type": "fork_spikes"
     }
   ],
