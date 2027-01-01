@@ -1,5 +1,5 @@
 {
-  "detected_at": "2027-01-01T10:23:03.090317+00:00",
+  "detected_at": "2027-01-01T14:18:01.056991+00:00",
   "total_anomalies": 1,
   "by_type": {
     "star_spikes": 0,
@@ -12,7 +12,7 @@
   "fork_spikes": [
     {
       "repo_full_name": "BuilderIO/agent-native",
-      "stars": 7911,
+      "stars": 7912,
       "forks": 758,
       "language": "TypeScript",
       "url": "https://github.com/BuilderIO/agent-native",

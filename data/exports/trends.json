@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:22:55.436471+00:00",
+  "generated_at": "2027-01-01T14:17:53.259033+00:00",
   "rising_stars_count": 25,
   "hidden_gems_count": 0,
   "losing_momentum_count": 0,
@@ -16,8 +16,8 @@
       "radar_score": 80.67,
       "global_percentile": 99.0,
       "category_percentile": 0.0,
-      "stars": 10384,
-      "forks": 7585,
+      "stars": 10383,
+      "forks": 7584,
       "language": "Rust",
       "url": "https://github.com/Kuberwastaken/claurst",
       "category": "AI Coding Tools",
@@ -34,8 +34,8 @@
       "radar_score": 83.77,
       "global_percentile": 99.86,
       "category_percentile": 0.0,
-      "stars": 48451,
-      "forks": 7887,
+      "stars": 48573,
+      "forks": 7892,
       "language": "Python",
       "url": "https://github.com/walidboulanouar/freefall",
       "category": "LLM Frameworks",
@@ -52,8 +52,8 @@
       "radar_score": 82.59,
       "global_percentile": 99.43,
       "category_percentile": 0.0,
-      "stars": 79263,
-      "forks": 60585,
+      "stars": 79273,
+      "forks": 60592,
       "language": "Python",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "category": "MCP",
@@ -70,8 +70,8 @@
       "radar_score": 83.39,
       "global_percentile": 99.71,
       "category_percentile": 0.0,
-      "stars": 61282,
-      "forks": 22121,
+      "stars": 61452,
+      "forks": 22199,
       "language": "Go",
       "url": "https://github.com/BaaRai/ARTEX",
       "category": "MCP",
@@ -88,8 +88,8 @@
       "radar_score": 78.65,
       "global_percentile": 90.86,
       "category_percentile": 0.0,
-      "stars": 10196,
-      "forks": 1541,
+      "stars": 10242,
+      "forks": 1547,
       "language": "JavaScript",
       "url": "https://github.com/saadkamal/opensky",
       "category": "Local AI",
@@ -101,27 +101,27 @@
   "categories": [
     {
       "category": "Uncategorized",
-      "count": 1443
+      "count": 1446
     },
     {
       "category": "AI Coding Tools",
-      "count": 1009
+      "count": 1012
     },
     {
       "category": "LLM Frameworks",
-      "count": 869
+      "count": 870
     },
     {
       "category": "MCP",
-      "count": 700
+      "count": 701
     },
     {
       "category": "AI Agents",
-      "count": 687
+      "count": 689
     },
     {
       "category": "Local AI",
-      "count": 564
+      "count": 565
     },
     {
       "category": "RAG",
@@ -129,7 +129,7 @@
     },
     {
       "category": "AI Infrastructure",
-      "count": 78
+      "count": 79
     },
     {
       "category": "Generative AI",
@@ -145,7 +145,7 @@
     },
     {
       "category": "AI Safety & Alignment",
-      "count": 30
+      "count": 31
     }
   ]
 }
