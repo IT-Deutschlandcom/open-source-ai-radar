@@ -4,7 +4,12 @@
   "description": "",
   "language": null,
   "license": null,
-  "topics": [],
+  "topics": [
+    "wechat",
+    "pyqt",
+    "chatgpt",
+    "llms"
+  ],
   "stars": 42376,
   "forks": 5419,
   "open_issues": 0,
@@ -17,7 +22,7 @@
   "impact": 96.16,
   "velocity": 39.04,
   "health": 27.45,
-  "global_percentile": 1.29,
+  "global_percentile": 0.57,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "",
@@ -32,5 +37,5 @@
   "forks_30d": -6,
   "days_since_last_push": 367,
   "freshness_score": 0.025476469946681016,
-  "snapshot_count": 31
+  "snapshot_count": 32
 }

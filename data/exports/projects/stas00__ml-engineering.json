@@ -4,7 +4,24 @@
   "description": "Machine Learning Engineering Open Book",
   "language": "Python",
   "license": "CC-BY-SA-4.0",
-  "topics": [],
+  "topics": [
+    "pytorch",
+    "slurm",
+    "large-language-models",
+    "llm",
+    "machine-learning",
+    "scalability",
+    "transformers",
+    "machine-learning-engineering",
+    "mlops",
+    "ai",
+    "inference",
+    "training",
+    "debugging",
+    "gpus",
+    "network",
+    "storage"
+  ],
   "stars": 19926,
   "forks": 1340,
   "open_issues": 0,
@@ -17,7 +34,7 @@
   "impact": 90.64,
   "velocity": 42.43,
   "health": 55.35,
-  "global_percentile": 7.29,
+  "global_percentile": 9.29,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "Machine Learning Engineering Open Book",
@@ -32,5 +49,5 @@
   "forks_30d": 6,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 30
+  "snapshot_count": 31
 }
