@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T10:20:44.524753+00:00",
+  "generated_at": "2027-01-02T14:16:07.461914+00:00",
   "rising_stars_count": 25,
   "hidden_gems_count": 0,
   "losing_momentum_count": 1,
@@ -17,7 +17,7 @@
       "global_percentile": 98.86,
       "category_percentile": 0.0,
       "stars": 10385,
-      "forks": 7583,
+      "forks": 7582,
       "language": "Rust",
       "url": "https://github.com/Kuberwastaken/claurst",
       "category": "AI Coding Tools",
@@ -34,8 +34,8 @@
       "radar_score": 82.62,
       "global_percentile": 99.43,
       "category_percentile": 0.0,
-      "stars": 79322,
-      "forks": 60631,
+      "stars": 79335,
+      "forks": 60640,
       "language": "Python",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "category": "MCP",
@@ -52,8 +52,8 @@
       "radar_score": 83.42,
       "global_percentile": 99.86,
       "category_percentile": 0.0,
-      "stars": 62197,
-      "forks": 22471,
+      "stars": 62377,
+      "forks": 22533,
       "language": "Go",
       "url": "https://github.com/BaaRai/ARTEX",
       "category": "MCP",
@@ -70,7 +70,7 @@
       "radar_score": 79.56,
       "global_percentile": 96.14,
       "category_percentile": 0.0,
-      "stars": 15973,
+      "stars": 15974,
       "forks": 8587,
       "language": "TypeScript",
       "url": "https://github.com/NanmiCoder/cc-haha",
@@ -88,8 +88,8 @@
       "radar_score": 83.18,
       "global_percentile": 99.57,
       "category_percentile": 0.0,
-      "stars": 48970,
-      "forks": 7935,
+      "stars": 49128,
+      "forks": 7949,
       "language": "Python",
       "url": "https://github.com/walidboulanouar/freefall",
       "category": "LLM Frameworks",
@@ -101,31 +101,31 @@
   "categories": [
     {
       "category": "Uncategorized",
-      "count": 1452
+      "count": 1459
     },
     {
       "category": "AI Coding Tools",
-      "count": 1014
+      "count": 1016
     },
     {
       "category": "LLM Frameworks",
-      "count": 874
+      "count": 875
     },
     {
       "category": "MCP",
-      "count": 702
+      "count": 703
     },
     {
       "category": "AI Agents",
-      "count": 690
+      "count": 694
     },
     {
       "category": "Local AI",
-      "count": 565
+      "count": 567
     },
     {
       "category": "RAG",
-      "count": 464
+      "count": 465
     },
     {
       "category": "AI Infrastructure",

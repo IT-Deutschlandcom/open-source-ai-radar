@@ -4,15 +4,8 @@
   "description": "Search infrastructure for AI",
   "language": "Rust",
   "license": "Apache-2.0",
-  "topics": [
-    "database",
-    "rust",
-    "rust-lang",
-    "ai",
-    "agents",
-    "ai-agents"
-  ],
-  "stars": 29998,
+  "topics": [],
+  "stars": 29997,
   "forks": 2718,
   "open_issues": 415,
   "watchers": 134,

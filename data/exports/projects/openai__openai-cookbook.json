@@ -4,13 +4,9 @@
   "description": "Examples and guides for using the OpenAI API",
   "language": "Python",
   "license": "MIT",
-  "topics": [
-    "openai",
-    "chatgpt",
-    "openai-api"
-  ],
-  "stars": 78935,
-  "forks": 13267,
+  "topics": [],
+  "stars": 78937,
+  "forks": 13269,
   "open_issues": 6,
   "watchers": 1013,
   "created_at": "2022-03-11T02:08:53Z",

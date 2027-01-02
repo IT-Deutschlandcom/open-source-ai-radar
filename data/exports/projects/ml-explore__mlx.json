@@ -4,10 +4,8 @@
   "description": "MLX: An array framework for Apple silicon",
   "language": "C++",
   "license": "MIT",
-  "topics": [
-    "mlx"
-  ],
-  "stars": 29720,
+  "topics": [],
+  "stars": 29721,
   "forks": 2631,
   "open_issues": 75,
   "watchers": 213,
