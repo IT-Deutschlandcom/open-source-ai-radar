@@ -27,8 +27,8 @@
     "llm-inference"
   ],
   "stars": 44674,
-  "forks": 8512,
-  "open_issues": 2993,
+  "forks": 8516,
+  "open_issues": 2996,
   "watchers": 518,
   "created_at": "2016-10-25T19:38:30Z",
   "pushed_at": "2027-01-01T16:59:32Z",
@@ -38,7 +38,7 @@
   "impact": 97.35,
   "velocity": 63.58,
   "health": 60.15,
-  "global_percentile": 71.57,
+  "global_percentile": 73.43,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads.",
@@ -49,9 +49,9 @@
   "star_growth_rate_7d": 5.142857142857143,
   "star_growth_rate_30d": 8.833333333333334,
   "star_growth_acceleration": 0.5822102425876011,
-  "forks_7d": 47,
-  "forks_30d": 95,
+  "forks_7d": 50,
+  "forks_30d": 99,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 50
+  "snapshot_count": 51
 }

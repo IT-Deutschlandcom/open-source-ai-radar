@@ -29,11 +29,11 @@
   "pushed_at": "2026-10-07T06:55:09Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/RyanCodrai.png",
-  "radar_score": 66.31,
+  "radar_score": 66.29,
   "impact": 89.05,
   "velocity": 55.1,
-  "health": 45.63,
-  "global_percentile": 13.43,
+  "health": 45.53,
+  "global_percentile": 13.86,
   "category": "RAG",
   "sub_category": "vector database",
   "summary": "A vector index built on TurboQuant, written in Rust with Python bindings",
@@ -46,7 +46,7 @@
   "star_growth_acceleration": 1.8461538461538463,
   "forks_7d": -2,
   "forks_30d": -3,
-  "days_since_last_push": 86,
-  "freshness_score": 0.4231620823177488,
-  "snapshot_count": 30
+  "days_since_last_push": 87,
+  "freshness_score": 0.418951549247639,
+  "snapshot_count": 31
 }
