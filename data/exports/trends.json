@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:15:14.944083+00:00",
+  "generated_at": "2027-01-02T02:20:08.467861+00:00",
   "rising_stars_count": 25,
   "hidden_gems_count": 0,
   "losing_momentum_count": 0,
@@ -16,7 +16,7 @@
       "radar_score": 80.58,
       "global_percentile": 98.86,
       "category_percentile": 0.0,
-      "stars": 10385,
+      "stars": 10386,
       "forks": 7584,
       "language": "Rust",
       "url": "https://github.com/Kuberwastaken/claurst",
@@ -34,8 +34,8 @@
       "radar_score": 82.59,
       "global_percentile": 99.43,
       "category_percentile": 0.0,
-      "stars": 79293,
-      "forks": 60604,
+      "stars": 79298,
+      "forks": 60613,
       "language": "Python",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "category": "MCP",
@@ -52,8 +52,8 @@
       "radar_score": 83.41,
       "global_percentile": 99.86,
       "category_percentile": 0.0,
-      "stars": 61790,
-      "forks": 22321,
+      "stars": 61910,
+      "forks": 22371,
       "language": "Go",
       "url": "https://github.com/BaaRai/ARTEX",
       "category": "MCP",
@@ -70,8 +70,8 @@
       "radar_score": 83.16,
       "global_percentile": 99.57,
       "category_percentile": 0.0,
-      "stars": 48723,
-      "forks": 7914,
+      "stars": 48788,
+      "forks": 7921,
       "language": "Python",
       "url": "https://github.com/walidboulanouar/freefall",
       "category": "LLM Frameworks",
@@ -88,8 +88,8 @@
       "radar_score": 78.79,
       "global_percentile": 92.0,
       "category_percentile": 0.0,
-      "stars": 10299,
-      "forks": 1560,
+      "stars": 10323,
+      "forks": 1562,
       "language": "JavaScript",
       "url": "https://github.com/saadkamal/opensky",
       "category": "Local AI",
@@ -101,23 +101,23 @@
   "categories": [
     {
       "category": "Uncategorized",
-      "count": 1446
+      "count": 1452
     },
     {
       "category": "AI Coding Tools",
-      "count": 1012
+      "count": 1014
     },
     {
       "category": "LLM Frameworks",
-      "count": 870
+      "count": 874
     },
     {
       "category": "MCP",
-      "count": 701
+      "count": 702
     },
     {
       "category": "AI Agents",
-      "count": 689
+      "count": 690
     },
     {
       "category": "Local AI",

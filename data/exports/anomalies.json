@@ -1,5 +1,5 @@
 {
-  "detected_at": "2027-01-01T22:15:22.204419+00:00",
+  "detected_at": "2027-01-02T02:20:19.543069+00:00",
   "total_anomalies": 1,
   "by_type": {
     "star_spikes": 0,
@@ -12,7 +12,7 @@
   "fork_spikes": [
     {
       "repo_full_name": "vllm-project/vllm-omni",
-      "stars": 8781,
+      "stars": 8783,
       "forks": 2535,
       "language": "Python",
       "url": "https://github.com/vllm-project/vllm-omni",
