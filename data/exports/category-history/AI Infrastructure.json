@@ -1170,6 +1170,21 @@
       "top_project": "GokuMohandas/Made-With-ML",
       "trend": "declining",
       "momentum_score": 0.0
+    },
+    {
+      "id": 946,
+      "category": "AI Infrastructure",
+      "timestamp": "2027-01-02T16:13:43.203250+00:00",
+      "total_tracked": 79,
+      "new_this_period": 0,
+      "avg_stars": 2467.0,
+      "avg_growth_rate": 0.0,
+      "avg_velocity": 59.6,
+      "avg_health": 52.9,
+      "total_stars": 194894,
+      "top_project": "GokuMohandas/Made-With-ML",
+      "trend": "declining",
+      "momentum_score": 0.0
     }
   ]
 }

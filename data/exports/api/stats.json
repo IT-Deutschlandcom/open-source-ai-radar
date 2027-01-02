@@ -1,9 +1,9 @@
 {
   "repos": 6039,
-  "snapshots": 36399,
-  "scores": 36400,
+  "snapshots": 37099,
+  "scores": 37100,
   "analyzed": 6039,
-  "total_stars": 41879915,
+  "total_stars": 41885437,
   "snapshot_dates": [
     "2027-01-02",
     "2027-01-01",
@@ -26,7 +26,7 @@
   "total_repos": 6039,
   "processed": 975,
   "unprocessed": 5064,
-  "last_run": "2027-01-02T10:20:43.943041+00:00",
+  "last_run": "2027-01-02T16:13:30.531849+00:00",
   "api_version": "1.0",
-  "generated_at": "2027-01-02T14:16:21.023806+00:00"
+  "generated_at": "2027-01-02T16:13:43.688445+00:00"
 }
